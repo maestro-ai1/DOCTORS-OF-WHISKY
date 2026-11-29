@@ -80,7 +80,7 @@ export function AgeGateModal() {
             </p>
             <div className="pt-2">
               <a
-                href="https://www.drinkwise.org.au"
+                href="https://www.healthdirect.gov.au/alcohol"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block py-2.5 px-6 rounded-lg bg-neutral-900 hover:bg-neutral-800 border border-neutral-700 text-xs text-amber-400 font-medium transition-colors"

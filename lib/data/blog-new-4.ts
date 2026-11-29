@@ -176,7 +176,7 @@ export const NEW_GUIDES_4 = [
     ],
     outbound: [
       { text: 'Wikipedia: Gin', url: 'https://en.wikipedia.org/wiki/Gin' },
-      { text: 'Encyclopaedia Britannica: Gin', url: 'https://www.britannica.com/topic/gin-distilled-liquor' },
+      { text: 'Wikipedia: London dry gin', url: 'https://en.wikipedia.org/wiki/London_dry_gin' },
       { text: 'Wikipedia: Juniper', url: 'https://en.wikipedia.org/wiki/Juniper' },
     ],
   }),
@@ -423,7 +423,7 @@ export const NEW_GUIDES_4 = [
     outbound: [
       { text: 'Wikipedia: Champagne', url: 'https://en.wikipedia.org/wiki/Champagne' },
       { text: 'Champagne Bureau: How to store and serve', url: 'https://www.champagne.fr/en' },
-      { text: 'Encyclopaedia Britannica: Champagne', url: 'https://www.britannica.com/topic/champagne-wine' },
+      { text: 'Wikipedia: Champagne wine region', url: 'https://en.wikipedia.org/wiki/Champagne_(wine)' },
     ],
   }),
 
@@ -505,7 +505,7 @@ export const NEW_GUIDES_4 = [
     outbound: [
       { text: 'Wikipedia: Absolut Vodka', url: 'https://en.wikipedia.org/wiki/Absolut_Vodka' },
       { text: 'Wikipedia: Vodka', url: 'https://en.wikipedia.org/wiki/Vodka' },
-      { text: 'Encyclopaedia Britannica: Vodka', url: 'https://www.britannica.com/topic/vodka' },
+      { text: 'Wikipedia: Moscow mule', url: 'https://en.wikipedia.org/wiki/Moscow_mule' },
     ],
   }),
 

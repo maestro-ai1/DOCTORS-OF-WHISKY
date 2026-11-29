@@ -102,8 +102,8 @@ const BASE_POSTS: BlogPost[] = [
         "url": "https://www.ttb.gov/spirits/beverage-alcohol-manual"
       },
       {
-        "text": "Britannica: bourbon whiskey",
-        "url": "https://www.britannica.com/topic/bourbon-whiskey"
+        "text": "Wikipedia: Bourbon whiskey",
+        "url": "https://en.wikipedia.org/wiki/Bourbon_whiskey"
       },
       {
         "text": "VinePair: how bourbon is made",
@@ -207,8 +207,8 @@ const BASE_POSTS: BlogPost[] = [
         "url": "https://whiskyadvocate.com/"
       },
       {
-        "text": "Forbes: the rise of Japanese whisky",
-        "url": "https://www.forbes.com/"
+        "text": "Wikipedia: Japanese whisky",
+        "url": "https://en.wikipedia.org/wiki/Japanese_whisky"
       }
     ]
   },
@@ -398,8 +398,8 @@ const BASE_POSTS: BlogPost[] = [
         "url": "https://en.wikipedia.org/wiki/Mezcal"
       },
       {
-        "text": "Consejo Mexicano Regulador de la Calidad del Mezcal",
-        "url": "https://comercam.org.mx/"
+        "text": "Wikipedia: Mezcal",
+        "url": "https://en.wikipedia.org/wiki/Mezcal"
       },
       {
         "text": "Food & Wine: mezcal vs tequila",
@@ -591,8 +591,8 @@ const BASE_POSTS: BlogPost[] = [
         "url": "https://en.wikipedia.org/wiki/Baijiu"
       },
       {
-        "text": "Britannica: Chinese alcoholic beverages",
-        "url": "https://www.britannica.com/"
+        "text": "Wikipedia: Baijiu",
+        "url": "https://en.wikipedia.org/wiki/Baijiu"
       },
       {
         "text": "The Spirits Business: baijiu explained",
@@ -736,8 +736,8 @@ const BASE_POSTS: BlogPost[] = [
         "url": "https://en.wikipedia.org/wiki/Soju"
       },
       {
-        "text": "Britannica: Korean alcoholic beverages",
-        "url": "https://www.britannica.com/"
+        "text": "Wikipedia: Soju",
+        "url": "https://en.wikipedia.org/wiki/Soju"
       },
       {
         "text": "Food & Wine: soju guide",
@@ -788,8 +788,8 @@ const BASE_POSTS: BlogPost[] = [
         "url": "https://www.bjcp.org/style/2021/"
       },
       {
-        "text": "VinePair: why beer gets skunked",
-        "url": "https://vinepair.com/beer/"
+        "text": "Wikipedia: Lager",
+        "url": "https://en.wikipedia.org/wiki/Lager"
       }
     ]
   },
@@ -928,8 +928,8 @@ const BASE_POSTS: BlogPost[] = [
         "url": "https://www.wineaustralia.com/"
       },
       {
-        "text": "Wine Enthusiast: red wine buying guide",
-        "url": "https://www.winemag.com/"
+        "text": "Wikipedia: Red wine",
+        "url": "https://en.wikipedia.org/wiki/Red_wine"
       },
       {
         "text": "Decanter: understanding tannin",
@@ -973,8 +973,8 @@ const BASE_POSTS: BlogPost[] = [
     "relatedSubcategory": "white-wine",
     "outboundLinks": [
       {
-        "text": "Wine Enthusiast: white wine guide",
-        "url": "https://www.winemag.com/"
+        "text": "Wikipedia: White wine",
+        "url": "https://en.wikipedia.org/wiki/White_wine"
       },
       {
         "text": "Wikipedia: malolactic fermentation",
@@ -1025,8 +1025,8 @@ const BASE_POSTS: BlogPost[] = [
         "url": "https://en.wikipedia.org/wiki/Ros%C3%A9"
       },
       {
-        "text": "Wine Enthusiast: how rosé is made",
-        "url": "https://www.winemag.com/"
+        "text": "Wikipedia: Rosé",
+        "url": "https://en.wikipedia.org/wiki/Ros%C3%A9"
       },
       {
         "text": "Decanter: Provence rosé guide",
@@ -1077,8 +1077,8 @@ const BASE_POSTS: BlogPost[] = [
         "url": "https://www.ivdp.pt/"
       },
       {
-        "text": "Wine Enthusiast: sparkling wine guide",
-        "url": "https://www.winemag.com/"
+        "text": "Wikipedia: Sparkling wine",
+        "url": "https://en.wikipedia.org/wiki/Sparkling_wine"
       }
     ]
   },
@@ -1266,8 +1266,8 @@ const BASE_POSTS: BlogPost[] = [
     "relatedSubcategory": "scotch-whisky",
     "outboundLinks": [
       {
-        "text": "The Macallan: official cask philosophy",
-        "url": "https://www.themacallan.com/"
+        "text": "Wikipedia: The Macallan distillery",
+        "url": "https://en.wikipedia.org/wiki/Macallan_Distillery"
       },
       {
         "text": "Whisky Advocate: Macallan reviews",
@@ -1376,8 +1376,8 @@ const BASE_POSTS: BlogPost[] = [
         "url": "https://www.thespiritsbusiness.com/"
       },
       {
-        "text": "Forbes: the tequila boom",
-        "url": "https://www.forbes.com/"
+        "text": "Wikipedia: Tequila",
+        "url": "https://en.wikipedia.org/wiki/Tequila"
       }
     ]
   },
