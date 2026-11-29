@@ -50521,7 +50521,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "cognac-brandy",
     "subCategory": "Cognac & Brandy",
     "country": "",
-    "price": 75.99,
+    "price": 73.99,
     "abv": "",
     "size": "700ml",
     "images": [
@@ -52192,7 +52192,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "white-tequila",
     "subCategory": "White Tequila",
     "country": "",
-    "price": 74.99,
+    "price": 73.99,
     "abv": "",
     "size": "700ml",
     "images": [
