@@ -8976,7 +8976,7 @@ export const PRODUCTS: Product[] = [
     },
     "stock": 4,
     "sku": "WILD-TURKEY-WILD-TURKEY-3",
-    "primaryKeyword": "wild turkey masters keep",
+    "primaryKeyword": "wild turkey masters keep triumph",
     "secondaryKeywords": [
       "rye whiskey",
       "liquor rye",
@@ -9016,7 +9016,7 @@ export const PRODUCTS: Product[] = [
     "longDescription": [
       "Wild Turkey Masters Keep Triumph Rye Whiskey comes from Wild Turkey. Rye whiskey is American whiskey made from a mash of at least 51% rye grain, giving a spicier, drier profile than bourbon.",
       "Rye is the traditional base for the Manhattan and Sazerac, and also sips well neat or over a large cube. Wild Turkey Masters Keep Triumph Rye Whiskey is listed at 40.0% - 50.0% ABV in a 700ml format, from United States.",
-      "If you are looking for wild turkey masters keep, Wild Turkey Masters Keep Triumph Rye Whiskey is available from Doctors of Whisky at $310 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+      "If you are looking for Wild Turkey Rye, Wild Turkey Masters Keep Triumph Rye Whiskey is available from Doctors of Whisky at $310 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
     ],
     "tags": [
       "rye whiskey brands",
@@ -9524,7 +9524,7 @@ export const PRODUCTS: Product[] = [
     },
     "stock": 9,
     "sku": "NIKKA-NIKKA-COFFEY-GRAIN",
-    "primaryKeyword": "nikka coffey grain",
+    "primaryKeyword": "nikka coffey grain gb japanese",
     "secondaryKeywords": [
       "whisky nikka coffey",
       "nikka coffey malt whiskey",
@@ -9573,6 +9573,7 @@ export const PRODUCTS: Product[] = [
       "japanese whiskey top",
       "best whisky from japan",
       "toki japanese whiskey",
+      "nikka coffey grain",
       "japanese blend whisky",
       "japanese single malt whisky",
       "japanese malt whiskey",
@@ -9585,8 +9586,7 @@ export const PRODUCTS: Product[] = [
       "fuji single blended japanese whisky",
       "fuji single malt japanese whisky",
       "nikka from the barrel whisky",
-      "yamazaki malt whiskey",
-      "japanese whisky hibiki"
+      "yamazaki malt whiskey"
     ],
     "h1": "Nikka Coffey Grain Gb Japanese Whisky"
   },
@@ -20190,7 +20190,7 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/spiced-rum/spiced-rum--tds-bacardi-cuarto-sherry.jpg"
     ],
-    "description": "Bacardi Cuarto Sherry Spiced Rum (700ml) is a spiced rum from Bacardi, made in Caribbean. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for bacardi spiced rum? This page lists the price, size and insured delivery details.",
+    "description": "Bacardi Cuarto Sherry Spiced Rum (700ml) is a spiced rum from Bacardi, made in Caribbean. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "tastingNotes": {
       "nose": "Aromatic herbs and delicate florals.",
       "palate": "Silky texture with citrus and pepper.",
@@ -20199,7 +20199,7 @@ export const PRODUCTS: Product[] = [
     "badge": "BEST SELLER",
     "stock": 4,
     "sku": "BACARDI-BACARDI-CUARTO-SHERRY",
-    "primaryKeyword": "bacardi spiced rum",
+    "primaryKeyword": "bacardi cuarto sherry spiced rum",
     "secondaryKeywords": [
       "spiced bacardi",
       "bacardi spiced",
@@ -20218,7 +20218,7 @@ export const PRODUCTS: Product[] = [
         "answer": "Bacardi Cuarto Sherry Spiced Rum is priced at $150 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
       },
       {
-        "question": "Where do I buy bacardi gold online in Australia?",
+        "question": "Where do I buy bacardi black rum online in Australia?",
         "answer": "You can buy Bacardi Cuarto Sherry Spiced Rum from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
       },
       {
@@ -20234,10 +20234,10 @@ export const PRODUCTS: Product[] = [
         "answer": "Spiced rum is a friendly gift for anyone who likes easy-drinking spirits and mixers. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Bacardi Spiced Rum | Bacardi Cuarto Sherry Spiced Rum",
-    "metaDescription": "Bacardi Spiced Rum: Buy Bacardi Cuarto Sherry Spiced Rum (700ml) online in Australia for $150 AUD. Spiced Rum from Bacardi. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Bacardi Cuarto Sherry Spiced Rum",
+    "metaDescription": "Buy Bacardi Cuarto Sherry Spiced Rum (700ml) online in Australia for $150 AUD. Spiced Rum from Bacardi. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "longDescription": [
-      "Bacardi Cuarto Sherry Spiced Rum is Bacardi’s expression in this style. If you are searching for bacardi spiced rum, this is the listing, with price, size and insured delivery shown above. Spiced rum is rum infused with spices such as vanilla, cinnamon, clove and orange peel.",
+      "Bacardi Cuarto Sherry Spiced Rum is Bacardi’s expression in this style. Spiced rum is rum infused with spices such as vanilla, cinnamon, clove and orange peel.",
       "Mix spiced rum with cola or ginger beer, or sip it over ice. Bacardi Cuarto Sherry Spiced Rum is listed at 35.0% - 40.0% ABV in a 700ml format, from Caribbean.",
       "Bacardi Cuarto Sherry Spiced Rum is $150 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
     ],
@@ -20263,7 +20263,7 @@ export const PRODUCTS: Product[] = [
       "bundaberg spiced rum",
       "best rum"
     ],
-    "h1": "Bacardi Spiced Rum: Bacardi Cuarto Sherry Spiced Rum"
+    "h1": "Bacardi Cuarto Sherry Spiced Rum"
   },
   {
     "id": "prod-bacardi-oakheart-spiced-rum",
@@ -20373,7 +20373,7 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/spiced-rum/spiced-rum--tds-captain-morgan-1l.jpg"
     ],
-    "description": "Captain Morgan 1L Spiced Rum is a spiced rum from Captain, made in Caribbean. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for captain morgan spiced rum? This page lists the price, size and insured delivery details.",
+    "description": "Captain Morgan 1L Spiced Rum is a spiced rum from Captain, made in Caribbean. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "tastingNotes": {
       "nose": "Agave-forward sweetness with hints of pepper.",
       "palate": "Full-bodied with vanilla and caramel undertones.",
@@ -20381,7 +20381,7 @@ export const PRODUCTS: Product[] = [
     },
     "stock": 6,
     "sku": "CAPTAIN-CAPTAIN-MORGAN-1L",
-    "primaryKeyword": "captain morgan spiced rum",
+    "primaryKeyword": "captain morgan 1l spiced rum",
     "secondaryKeywords": [
       "captain morgan rum spiced",
       "captain morgan spiced gold",
@@ -20416,10 +20416,10 @@ export const PRODUCTS: Product[] = [
         "answer": "Spiced rum is a friendly gift for anyone who likes easy-drinking spirits and mixers. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Captain Morgan Spiced Rum | Captain Morgan 1L Spiced Rum",
-    "metaDescription": "Captain Morgan Spiced Rum: Buy Captain Morgan 1L Spiced Rum online in Australia for $64.99 AUD. Spiced Rum from Captain Morgan. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Captain Morgan 1L Spiced Rum",
+    "metaDescription": "Buy Captain Morgan 1L Spiced Rum online in Australia for $64.99 AUD. Spiced Rum from Captain Morgan. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "longDescription": [
-      "Captain Morgan 1L Spiced Rum sits in our spiced rum range, alongside 4 other Captain Morgan bottles. If you are searching for captain morgan spiced rum, this is the listing, with price, size and insured delivery shown above. Spiced rum is rum infused with spices such as vanilla, cinnamon, clove and orange peel.",
+      "Captain Morgan 1L Spiced Rum sits in our spiced rum range, alongside 4 other Captain Morgan bottles. Spiced rum is rum infused with spices such as vanilla, cinnamon, clove and orange peel.",
       "Mix spiced rum with cola or ginger beer, or sip it over ice. Captain Morgan 1L Spiced Rum is listed at 35.0% - 40.0% ABV in a 1L format, from Caribbean.",
       "Buy Captain Morgan 1L Spiced Rum online in Australia for $64.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
     ],
@@ -20445,7 +20445,7 @@ export const PRODUCTS: Product[] = [
       "bundaberg spiced rum",
       "best rum"
     ],
-    "h1": "Captain Morgan Spiced Rum: Captain Morgan 1L Spiced Rum"
+    "h1": "Captain Morgan 1L Spiced Rum"
   },
   {
     "id": "prod-captain-morgan-spiced-rum",
@@ -20646,7 +20646,7 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/spiced-rum/spiced-rum--tds-kraken-50ml.jpg"
     ],
-    "description": "Kraken 50ml Spiced Rum is a spiced rum from Kraken, made in Caribbean. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for the kraken spiced rum? This page lists the price, size and insured delivery details.",
+    "description": "Kraken 50ml Spiced Rum is a spiced rum from Kraken, made in Caribbean. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "tastingNotes": {
       "nose": "Agave-forward sweetness with hints of pepper.",
       "palate": "Clean, rounded, and refreshingly smooth.",
@@ -20654,7 +20654,7 @@ export const PRODUCTS: Product[] = [
     },
     "stock": 9,
     "sku": "KRAKEN-KRAKEN-50ML-SPICED",
-    "primaryKeyword": "the kraken spiced rum",
+    "primaryKeyword": "kraken 50ml spiced rum",
     "secondaryKeywords": [
       "rum",
       "spiced rum",
@@ -20685,10 +20685,10 @@ export const PRODUCTS: Product[] = [
         "answer": "Spiced rum is a friendly gift for anyone who likes easy-drinking spirits and mixers. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "The Kraken Spiced Rum | Kraken 50ml Spiced Rum",
-    "metaDescription": "The Kraken Spiced Rum: Buy Kraken 50ml Spiced Rum online in Australia for $105 AUD. Spiced Rum from Kraken. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Kraken 50ml Spiced Rum",
+    "metaDescription": "Buy Kraken 50ml Spiced Rum online in Australia for $105 AUD. Spiced Rum from Kraken. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "longDescription": [
-      "Kraken 50ml Spiced Rum sits in our spiced rum range, alongside 4 other Kraken bottles. If you are searching for the kraken spiced rum, this is the listing, with price, size and insured delivery shown above. Spiced rum is rum infused with spices such as vanilla, cinnamon, clove and orange peel.",
+      "Kraken 50ml Spiced Rum sits in our spiced rum range, alongside 4 other Kraken bottles. Spiced rum is rum infused with spices such as vanilla, cinnamon, clove and orange peel.",
       "Mix spiced rum with cola or ginger beer, or sip it over ice. Kraken 50ml Spiced Rum is listed at 35.0% - 40.0% ABV in a 50ml format, from Caribbean.",
       "Buy Kraken 50ml Spiced Rum online in Australia for $105 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
     ],
@@ -20714,7 +20714,7 @@ export const PRODUCTS: Product[] = [
       "best rum",
       "bottle of rum"
     ],
-    "h1": "The Kraken Spiced Rum: Kraken 50ml Spiced Rum"
+    "h1": "Kraken 50ml Spiced Rum"
   },
   {
     "id": "prod-kraken-94-proof-spiced-rum",
@@ -20821,7 +20821,7 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/spiced-rum/spiced-rum--tds-kraken-black-cherry-vanilla.jpg"
     ],
-    "description": "Kraken Black Cherry Vanilla Spiced Rum (700ml) is a spiced rum from Kraken, made in Caribbean. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for the kraken black spiced rum? This page lists the price, size and insured delivery details.",
+    "description": "Kraken Black Cherry Vanilla Spiced Rum (700ml) is a spiced rum from Kraken, made in Caribbean. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "tastingNotes": {
       "nose": "Agave-forward sweetness with hints of pepper.",
       "palate": "Clean, rounded, and refreshingly smooth.",
@@ -20829,7 +20829,7 @@ export const PRODUCTS: Product[] = [
     },
     "stock": 11,
     "sku": "KRAKEN-KRAKEN-BLACK-CHERRY",
-    "primaryKeyword": "the kraken black spiced rum",
+    "primaryKeyword": "kraken black cherry vanilla spiced",
     "secondaryKeywords": [
       "kraken booze",
       "rum",
@@ -20861,10 +20861,10 @@ export const PRODUCTS: Product[] = [
         "answer": "Spiced rum is a friendly gift for anyone who likes easy-drinking spirits and mixers. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "The Kraken Black Spiced Rum | Buy Online in Australia",
-    "metaDescription": "The Kraken Black Spiced Rum: Buy Kraken Black Cherry Vanilla Spiced Rum (700ml) online in Australia for $75.99 AUD. Spiced Rum from Kraken. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Kraken Black Cherry Vanilla Spiced Rum",
+    "metaDescription": "Buy Kraken Black Cherry Vanilla Spiced Rum (700ml) online in Australia for $75.99 AUD. Spiced Rum from Kraken. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "longDescription": [
-      "Kraken Black Cherry Vanilla Spiced Rum sits in our spiced rum range, alongside 4 other Kraken bottles. If you are searching for the kraken black spiced rum, this is the listing, with price, size and insured delivery shown above. Spiced rum is rum infused with spices such as vanilla, cinnamon, clove and orange peel.",
+      "Kraken Black Cherry Vanilla Spiced Rum sits in our spiced rum range, alongside 4 other Kraken bottles. Spiced rum is rum infused with spices such as vanilla, cinnamon, clove and orange peel.",
       "Mix spiced rum with cola or ginger beer, or sip it over ice. Kraken Black Cherry Vanilla Spiced Rum is listed at 35.0% - 40.0% ABV in a 700ml format, from Caribbean.",
       "Buy Kraken Black Cherry Vanilla Spiced Rum online in Australia for $75.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
     ],
@@ -20890,7 +20890,7 @@ export const PRODUCTS: Product[] = [
       "bundaberg spiced rum",
       "best rum"
     ],
-    "h1": "The Kraken Black Spiced Rum: Kraken Black Cherry Vanilla Spiced Rum"
+    "h1": "Kraken Black Cherry Vanilla Spiced Rum"
   },
   {
     "id": "prod-kraken-gold-spiced-rum",
@@ -21083,7 +21083,7 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/white-rum/white-rum--tds-bacardi-blanca-200.jpg"
     ],
-    "description": "Bacardi Blanca 200 White Rum (700ml) is a white rum from Bacardi, made in Caribbean. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for bacardi white rum? This page lists the price, size and insured delivery details.",
+    "description": "Bacardi Blanca 200 White Rum (700ml) is a white rum from Bacardi, made in Caribbean. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "tastingNotes": {
       "nose": "Crisp botanicals and clean citrus.",
       "palate": "Balanced sweetness with a warming spice note.",
@@ -21092,7 +21092,7 @@ export const PRODUCTS: Product[] = [
     "badge": "BEST SELLER",
     "stock": 4,
     "sku": "BACARDI-BACARDI-BLANCA-200",
-    "primaryKeyword": "bacardi white rum",
+    "primaryKeyword": "bacardi blanca 200 white rum",
     "secondaryKeywords": [
       "bacardi gold",
       "bacardi gold rum",
@@ -21127,10 +21127,10 @@ export const PRODUCTS: Product[] = [
         "answer": "White rum suits gifting for cocktail fans, especially alongside mixers and limes. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Bacardi White Rum | Bacardi Blanca 200 White Rum",
-    "metaDescription": "Bacardi White Rum: Buy Bacardi Blanca 200 White Rum (700ml) online in Australia for $45 AUD. White Rum from Bacardi. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Bacardi Blanca 200 White Rum",
+    "metaDescription": "Buy Bacardi Blanca 200 White Rum (700ml) online in Australia for $45 AUD. White Rum from Bacardi. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "longDescription": [
-      "Bacardi Blanca 200 White Rum sits in our white rum range, alongside 3 other Bacardi bottles. If you are searching for bacardi white rum, this is the listing, with price, size and insured delivery shown above. White rum is a light, usually unaged or lightly aged rum used in mojitos, daiquiris and piña coladas.",
+      "Bacardi Blanca 200 White Rum sits in our white rum range, alongside 3 other Bacardi bottles. White rum is a light, usually unaged or lightly aged rum used in mojitos, daiquiris and piña coladas.",
       "Use white rum in mojitos and daiquiris, or with cola and lime. Bacardi Blanca 200 White Rum is listed at 37.5% - 40.0% ABV in a 700ml format, from Caribbean.",
       "Buy Bacardi Blanca 200 White Rum online in Australia for $45 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
     ],
@@ -21156,7 +21156,7 @@ export const PRODUCTS: Product[] = [
       "rum australia",
       "rum brands"
     ],
-    "h1": "Bacardi White Rum: Bacardi Blanca 200 White Rum"
+    "h1": "Bacardi Blanca 200 White Rum"
   },
   {
     "id": "prod-bacardi-carta-blanca-white-rum",
@@ -22917,7 +22917,7 @@ export const PRODUCTS: Product[] = [
     "badge": "BEST SELLER",
     "stock": 4,
     "sku": "MARTELL-MARTELL-BLUE-SWIFT",
-    "primaryKeyword": "martell blue swift",
+    "primaryKeyword": "martell blue swift cognac brandy",
     "secondaryKeywords": [
       "martell swift blue",
       "blue swift martell",
@@ -22971,6 +22971,7 @@ export const PRODUCTS: Product[] = [
       "cognac vs martell",
       "cognac",
       "hennessy xo",
+      "martell blue swift",
       "martell swift blue",
       "black bottle brandy",
       "cherry brandy",
@@ -22983,8 +22984,7 @@ export const PRODUCTS: Product[] = [
       "cognac vsop france",
       "cognac hennessy paradis",
       "remy martin xo",
-      "cognac brandy",
-      "martell konjak"
+      "cognac brandy"
     ],
     "h1": "Martell Blue Swift Cognac & Brandy"
   },
@@ -23107,7 +23107,7 @@ export const PRODUCTS: Product[] = [
     },
     "stock": 6,
     "sku": "MARTELL-MARTELL-CORDON-BLEU",
-    "primaryKeyword": "martell cordon bleu",
+    "primaryKeyword": "martell cordon bleu cognac brandy",
     "secondaryKeywords": [
       "cordon bleu martell",
       "martell xo",
@@ -23130,7 +23130,7 @@ export const PRODUCTS: Product[] = [
         "answer": "Martell Cordon Bleu Cognac & Brandy is priced at $259.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
       },
       {
-        "question": "Where do I buy vsop martell cognac online in Australia?",
+        "question": "Where do I buy martell xo cognac online in Australia?",
         "answer": "You can buy Martell Cordon Bleu Cognac & Brandy from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
       },
       {
@@ -23165,6 +23165,7 @@ export const PRODUCTS: Product[] = [
       "cherry brandy",
       "louis xiii cognac",
       "hennessy vs cognac",
+      "martell cordon bleu",
       "brandy alcohol",
       "xo cognac",
       "hennessy xo cognac",
@@ -23172,8 +23173,7 @@ export const PRODUCTS: Product[] = [
       "cognac hennessy paradis",
       "remy martin xo",
       "cognac brandy",
-      "martell konjak",
-      "blue swift martell"
+      "martell konjak"
     ],
     "h1": "Martell Cordon Bleu Cognac & Brandy"
   },
@@ -23298,7 +23298,7 @@ export const PRODUCTS: Product[] = [
     },
     "stock": 8,
     "sku": "MARTELL-MARTELL-VSOP-30ML",
-    "primaryKeyword": "martell vsop",
+    "primaryKeyword": "martell vsop 30ml cognac brandy",
     "secondaryKeywords": [
       "martell cognac vsop",
       "vsop cognac martell",
@@ -23341,7 +23341,7 @@ export const PRODUCTS: Product[] = [
     "longDescription": [
       "Martell VSOP 30ml Cognac & Brandy comes from Martell. Martell is the oldest of the great Cognac houses, founded in 1715 by Jean Martell. Cognac is a brandy made from white grapes in the Cognac region of France, double-distilled in copper pot stills and aged in oak, with ages labelled VS, VSOP and XO.",
       "Sip cognac neat from a tulip glass, or use VS and VSOP in cocktails such as the Sidecar. Martell VSOP 30ml Cognac & Brandy is listed at 40.0% ABV in a 30ml format, from France.",
-      "If you are looking for vsop martell cognac, Martell VSOP 30ml Cognac & Brandy is available from Doctors of Whisky at $7.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+      "If you are looking for vsop cognac martell, Martell VSOP 30ml Cognac & Brandy is available from Doctors of Whisky at $7.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
     ],
     "tags": [
       "martell cognac blue",
@@ -24761,7 +24761,7 @@ export const PRODUCTS: Product[] = [
     "badge": "BEST SELLER",
     "stock": 6,
     "sku": "HENNESSY-HENNESSY-XO-COGNAC",
-    "primaryKeyword": "hennessy xo",
+    "primaryKeyword": "hennessy xo cognac brandy",
     "secondaryKeywords": [
       "hennessy xo cognac",
       "cognac xo hennessy",
@@ -26983,7 +26983,7 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/coffee-liqueur/coffee-liqueur--tds-kahlua-16abv.jpg"
     ],
-    "description": "Kahlua 16abv Coffee Liqueur (700ml) is a coffee liqueur from Kahlua, made in International. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for kahlua and coffee liqueur? This page lists the price, size and insured delivery details.",
+    "description": "Kahlua 16abv Coffee Liqueur (700ml) is a coffee liqueur from Kahlua, made in International. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "tastingNotes": {
       "nose": "Toasted oak and dried spice.",
       "palate": "Clean, rounded, and refreshingly smooth.",
@@ -26991,7 +26991,7 @@ export const PRODUCTS: Product[] = [
     },
     "stock": 5,
     "sku": "KAHLUA-KAHLUA-16ABV-COFFEE",
-    "primaryKeyword": "kahlua and coffee liqueur",
+    "primaryKeyword": "kahlua 16abv coffee liqueur",
     "secondaryKeywords": [
       "kahlua liqueur coffee",
       "kahlúa coffee liqueur",
@@ -27026,10 +27026,10 @@ export const PRODUCTS: Product[] = [
         "answer": "Coffee liqueur is a good gift for espresso martini fans. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Kahlua and Coffee Liqueur | Kahlua 16abv Coffee Liqueur",
-    "metaDescription": "Kahlua and Coffee Liqueur: Buy Kahlua 16abv Coffee Liqueur (700ml) online in Australia for $85 AUD. Coffee Liqueur from Kahlua. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Kahlua 16abv Coffee Liqueur",
+    "metaDescription": "Buy Kahlua 16abv Coffee Liqueur (700ml) online in Australia for $85 AUD. Coffee Liqueur from Kahlua. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "longDescription": [
-      "Kahlua 16abv Coffee Liqueur sits in our coffee liqueur range, alongside 2 other Kahlua bottles. If you are searching for kahlua and coffee liqueur, this is the listing, with price, size and insured delivery shown above. Coffee liqueur combines coffee flavour with sugar and spirit; Kahlúa is the best-known example.",
+      "Kahlua 16abv Coffee Liqueur sits in our coffee liqueur range, alongside 2 other Kahlua bottles. Coffee liqueur combines coffee flavour with sugar and spirit; Kahlúa is the best-known example.",
       "Use coffee liqueur in an espresso martini or White Russian, or pour it over ice cream. Kahlua 16abv Coffee Liqueur is listed at 20.0% - 26.5% ABV in a 700ml format, from International.",
       "Buy Kahlua 16abv Coffee Liqueur online in Australia for $85 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
     ],
@@ -27055,7 +27055,7 @@ export const PRODUCTS: Product[] = [
       "rum",
       "belvedere vodka"
     ],
-    "h1": "Kahlua and Coffee Liqueur: Kahlua 16abv Coffee Liqueur"
+    "h1": "Kahlua 16abv Coffee Liqueur"
   },
   {
     "id": "prod-kahlua-liqueur",
@@ -33219,7 +33219,7 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/lager/lager--tds-heinenken-500ml-96bbe14c-7af4-42d3-8623-7e23665f889a.jpg"
     ],
-    "description": "Heineken 500ml Lager is a lager from Heineken, made in International. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for heineken lager? This page lists the price, size and insured delivery details.",
+    "description": "Heineken 500ml Lager is a lager from Heineken, made in International. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "tastingNotes": {
       "nose": "Fresh hops and pale malt.",
       "palate": "Balanced fruit and refreshing acidity.",
@@ -33227,7 +33227,7 @@ export const PRODUCTS: Product[] = [
     },
     "stock": 6,
     "sku": "HEINEKEN-HEINEKEN-500ML-LAGER",
-    "primaryKeyword": "heineken lager",
+    "primaryKeyword": "heineken 500ml lager",
     "secondaryKeywords": [
       "lager heineken",
       "heineken 500ml",
@@ -33262,12 +33262,12 @@ export const PRODUCTS: Product[] = [
         "answer": "A mixed case of quality lagers is an easy gift for beer drinkers. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Heineken Lager | Heineken 500ml Lager",
-    "metaDescription": "Heineken Lager: Buy Heineken 500ml Lager online in Australia for $45 AUD. Lager from Heineken. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Heineken 500ml Lager",
+    "metaDescription": "Buy Heineken 500ml Lager online in Australia for $45 AUD. Lager from Heineken. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "longDescription": [
-      "Heineken 500ml Lager comes from Heineken. If you are searching for heineken lager, this is the listing, with price, size and insured delivery shown above. Lager is a bottom-fermented beer conditioned cold, giving a crisp, clean taste.",
+      "Heineken 500ml Lager comes from Heineken. Lager is a bottom-fermented beer conditioned cold, giving a crisp, clean taste.",
       "Serve lager cold, around 3 to 5 degrees Celsius, in a clean glass. Heineken 500ml Lager is listed at 4.2% - 5.0% ABV in a 500ml format, from International.",
-      "If you are looking for heineken lager, Heineken 500ml Lager is available from Doctors of Whisky at $45 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+      "If you are looking for heineken 500ml lager, Heineken 500ml Lager is available from Doctors of Whisky at $45 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
     ],
     "tags": [
       "heineken cans 500ml",
@@ -33291,7 +33291,7 @@ export const PRODUCTS: Product[] = [
       "best aussie beer",
       "porter beer"
     ],
-    "h1": "Heineken Lager: Heineken 500ml Lager"
+    "h1": "Heineken 500ml Lager"
   },
   {
     "id": "prod-modelo-especial-lager",
@@ -37078,7 +37078,7 @@ export const PRODUCTS: Product[] = [
     },
     "stock": 5,
     "sku": "LAURENT-LAURENT-PERRIER-BRUT",
-    "primaryKeyword": "laurent perrier brut",
+    "primaryKeyword": "laurent perrier brut nogb sparkling",
     "secondaryKeywords": [
       "champagne",
       "sparkling wine",
@@ -42648,7 +42648,7 @@ export const PRODUCTS: Product[] = [
     "stock": 6,
     "featured": false,
     "sku": "NEW-ABERLOUR12YEAROLDNONCHIL",
-    "primaryKeyword": "aberlour 12 year old",
+    "primaryKeyword": "aberlour 12 year old non",
     "secondaryKeywords": [
       "aberlour single malt scotch",
       "whisky",
@@ -42683,7 +42683,7 @@ export const PRODUCTS: Product[] = [
         "answer": "Scotch is a classic gift for whisky lovers, and age-stated single malts and blended luxury bottles suit milestone occasions. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Aberlour 12 Year Old | Buy Online in Australia",
+    "metaTitle": "Aberlour 12 Year Old Non | Buy Online in Australia",
     "metaDescription": "Buy Aberlour 12 Year Old Non-Chill Filtered Single Malt Scotch Whisky (700ml) online in Australia for $109.99 AUD. Scotch Whisky from Aberlour. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "tags": [
       "macallan whisky",
@@ -43168,11 +43168,11 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/bourbon/woodford-reserve-double-oaked-kentucky-straight-bourbon-whiskey.jpg"
     ],
-    "description": "Woodford Reserve Double Oaked Kentucky Straight Bourbon Whiskey (700ml) is an american whiskey from Woodford Reserve, made in the United States. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for woodford reserve kentucky straight bourbon whiskey? This page lists the price, size and insured delivery details.",
+    "description": "Woodford Reserve Double Oaked Kentucky Straight Bourbon Whiskey (700ml) is an american whiskey from Woodford Reserve, made in the United States. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "stock": 6,
     "featured": false,
     "sku": "NEW-WOODFORDRESERVEDOUBLEOAK",
-    "primaryKeyword": "woodford reserve kentucky straight bourbon whiskey",
+    "primaryKeyword": "woodford reserve double oaked kentucky",
     "secondaryKeywords": [
       "bourbon",
       "bourbon brands",
@@ -43207,8 +43207,8 @@ export const PRODUCTS: Product[] = [
         "answer": "Bourbon suits gifting for both cocktail fans and neat sippers, and small-batch and single-barrel bottles are popular choices. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Woodford Reserve Kentucky Straight Bourbon Whiskey",
-    "metaDescription": "Woodford Reserve Kentucky Straight Bourbon Whiskey: Buy Woodford Reserve Double Oaked Kentucky Straight Bourbon Whiskey (700ml) online in Australia for $94.99 AUD. American Whiskey from Woodford Reserve. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Woodford Reserve Double Oaked Kentucky | Doctors of Whisky",
+    "metaDescription": "Buy Woodford Reserve Double Oaked Kentucky Straight Bourbon Whiskey (700ml) online in Australia for $94.99 AUD. American Whiskey from Woodford Reserve. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "tags": [
       "australian bourbon",
       "kentucky bourbon",
@@ -43232,11 +43232,11 @@ export const PRODUCTS: Product[] = [
       "nice bourbon whiskey"
     ],
     "longDescription": [
-      "Woodford Reserve Double Oaked Kentucky Straight Bourbon Whiskey is Woodford Reserve’s expression in this style. If you are searching for woodford reserve kentucky straight bourbon whiskey, this is the listing, with price, size and insured delivery shown above. Bourbon is American whiskey made from a mash of at least 51% corn and aged in new charred oak containers, which gives its vanilla and caramel character.",
+      "Woodford Reserve Double Oaked Kentucky Straight Bourbon Whiskey is Woodford Reserve’s expression in this style. Bourbon is American whiskey made from a mash of at least 51% corn and aged in new charred oak containers, which gives its vanilla and caramel character.",
       "Enjoy bourbon neat, over ice, or in classics such as the Old Fashioned, Manhattan and Whiskey Sour. Woodford Reserve Double Oaked Kentucky Straight Bourbon Whiskey is sold in a 700ml format, from United States.",
       "Woodford Reserve Double Oaked Kentucky Straight Bourbon Whiskey is $94.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
     ],
-    "h1": "Woodford Reserve Kentucky Straight Bourbon Whiskey: Woodford Reserve Double Oaked Kentucky Straight Bourbon Whiskey"
+    "h1": "Woodford Reserve Double Oaked Kentucky Straight Bourbon Whiskey"
   },
   {
     "id": "prod-woodford-reserve-rare-release-double-xo-blend-kentucky-straight-b",
@@ -43428,11 +43428,11 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/japanese-whisky/hibiki-harmony-suntory-japanese-blended-whisky.jpg"
     ],
-    "description": "Hibiki Harmony Suntory Japanese Blended Whisky (700ml) is a japanese whisky from Hibiki, made in Japan. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for hibiki suntory whisky? This page lists the price, size and insured delivery details.",
+    "description": "Hibiki Harmony Suntory Japanese Blended Whisky (700ml) is a japanese whisky from Hibiki, made in Japan. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "stock": 6,
     "featured": false,
     "sku": "NEW-HIBIKIHARMONYSUNTORYJAPA",
-    "primaryKeyword": "hibiki suntory whisky",
+    "primaryKeyword": "hibiki harmony suntory japanese blended",
     "secondaryKeywords": [
       "hibiki suntory whisky japanese harmony",
       "hibiki japanese harmony whisky",
@@ -43467,8 +43467,8 @@ export const PRODUCTS: Product[] = [
         "answer": "Japanese whisky is a prestigious gift, and age-stated and limited releases are especially sought after. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Hibiki Suntory Whisky | Buy Online in Australia",
-    "metaDescription": "Hibiki Suntory Whisky: Buy Hibiki Harmony Suntory Japanese Blended Whisky (700ml) online in Australia for $159.99 AUD. Japanese Whisky from Hibiki. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Hibiki Harmony Suntory Japanese Blended Whisky",
+    "metaDescription": "Buy Hibiki Harmony Suntory Japanese Blended Whisky (700ml) online in Australia for $159.99 AUD. Japanese Whisky from Hibiki. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "tags": [
       "yamazaki whisky",
       "best japanese whisky",
@@ -43492,11 +43492,11 @@ export const PRODUCTS: Product[] = [
       "yamazaki malt whiskey"
     ],
     "longDescription": [
-      "Hibiki Harmony Suntory Japanese Blended Whisky is Hibiki’s expression in this style. If you are searching for hibiki suntory whisky, this is the listing, with price, size and insured delivery shown above. Japanese whisky follows Scottish production methods but is made in Japan, with distilleries such as Yoichi and Miyagikyo (Nikka) known for careful blending and a wide range of malts.",
+      "Hibiki Harmony Suntory Japanese Blended Whisky is Hibiki’s expression in this style. Japanese whisky follows Scottish production methods but is made in Japan, with distilleries such as Yoichi and Miyagikyo (Nikka) known for careful blending and a wide range of malts.",
       "Japanese whisky is often enjoyed neat, over a large ice sphere, or as a highball with chilled soda water. Hibiki Harmony Suntory Japanese Blended Whisky is sold in a 700ml format, from Japan.",
       "Hibiki Harmony Suntory Japanese Blended Whisky is $159.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
     ],
-    "h1": "Hibiki Suntory Whisky: Hibiki Harmony Suntory Japanese Blended Whisky"
+    "h1": "Hibiki Harmony Suntory Japanese Blended Whisky"
   },
   {
     "id": "prod-hibiki-blossom-harmony-limited-edition-2021-suntory-whisky",
@@ -43515,11 +43515,11 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/japanese-whisky/hibiki-blossom-harmony-limited-edition-2021-suntory-whisky.jpg"
     ],
-    "description": "Hibiki Blossom Harmony Limited Edition 2021 Suntory Whisky (700ml) is a japanese whisky from Hibiki, made in Japan. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for hibiki harmony whisky? This page lists the price, size and insured delivery details.",
+    "description": "Hibiki Blossom Harmony Limited Edition 2021 Suntory Whisky (700ml) is a japanese whisky from Hibiki, made in Japan. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "stock": 6,
     "featured": false,
     "sku": "NEW-HIBIKIBLOSSOMHARMONYLIMI",
-    "primaryKeyword": "hibiki harmony whisky",
+    "primaryKeyword": "hibiki blossom harmony limited edition",
     "secondaryKeywords": [
       "hibiki blossom harmony",
       "hibiki suntory whisky japanese harmony",
@@ -43538,7 +43538,7 @@ export const PRODUCTS: Product[] = [
         "answer": "Hibiki Blossom Harmony Limited Edition 2021 Suntory Whisky is priced at $649.99 AUD (down from $749.99) at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
       },
       {
-        "question": "Where do I buy hibiki japanese harmony whisky online in Australia?",
+        "question": "Where do I buy japanese whiskey hibiki harmony online in Australia?",
         "answer": "You can buy Hibiki Blossom Harmony Limited Edition 2021 Suntory Whisky from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
       },
       {
@@ -43554,8 +43554,8 @@ export const PRODUCTS: Product[] = [
         "answer": "Japanese whisky is a prestigious gift, and age-stated and limited releases are especially sought after. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Hibiki Harmony Whisky | Buy Online in Australia",
-    "metaDescription": "Hibiki Harmony Whisky: Buy Hibiki Blossom Harmony Limited Edition 2021 Suntory Whisky (700ml) online in Australia for $649.99 AUD. Japanese Whisky from Hibiki. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Hibiki Blossom Harmony Limited Edition 2021 Suntory Whisky",
+    "metaDescription": "Buy Hibiki Blossom Harmony Limited Edition 2021 Suntory Whisky (700ml) online in Australia for $649.99 AUD. Japanese Whisky from Hibiki. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "tags": [
       "hibiki japanese whiskey",
       "yamazaki whisky",
@@ -43568,6 +43568,7 @@ export const PRODUCTS: Product[] = [
       "japanese blend whisky",
       "japanese single malt whisky",
       "japanese malt whiskey",
+      "hibiki harmony whisky",
       "nikka whiskey from the barrel",
       "japanese bourbon",
       "japanese whiskey brands",
@@ -43575,15 +43576,14 @@ export const PRODUCTS: Product[] = [
       "best japanese scotch",
       "fuji single blended japanese whisky",
       "fuji single malt japanese whisky",
-      "nikka from the barrel whisky",
-      "yamazaki malt whiskey"
+      "nikka from the barrel whisky"
     ],
     "longDescription": [
-      "Hibiki Blossom Harmony Limited Edition 2021 Suntory Whisky is Hibiki’s expression in this style. If you are searching for hibiki harmony whisky, this is the listing, with price, size and insured delivery shown above. Japanese whisky follows Scottish production methods but is made in Japan, with distilleries such as Yoichi and Miyagikyo (Nikka) known for careful blending and a wide range of malts.",
+      "Hibiki Blossom Harmony Limited Edition 2021 Suntory Whisky is Hibiki’s expression in this style. Japanese whisky follows Scottish production methods but is made in Japan, with distilleries such as Yoichi and Miyagikyo (Nikka) known for careful blending and a wide range of malts.",
       "Japanese whisky is often enjoyed neat, over a large ice sphere, or as a highball with chilled soda water. Hibiki Blossom Harmony Limited Edition 2021 Suntory Whisky is sold in a 700ml format, from Japan.",
       "Hibiki Blossom Harmony Limited Edition 2021 Suntory Whisky is $649.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
     ],
-    "h1": "Hibiki Harmony Whisky: Hibiki Blossom Harmony Limited Edition 2021 Suntory Whisky"
+    "h1": "Hibiki Blossom Harmony Limited Edition 2021 Suntory Whisky"
   },
   {
     "id": "prod-hibiki-30-year-old-blended-japanese-suntory-whisky",
@@ -43953,7 +43953,7 @@ export const PRODUCTS: Product[] = [
     "stock": 6,
     "featured": false,
     "sku": "NEW-REDBREAST12YEAROLDSINGLE",
-    "primaryKeyword": "redbreast 12 year",
+    "primaryKeyword": "redbreast 12 year old single",
     "secondaryKeywords": [
       "redbreast 12 year old",
       "redbreast irish whiskey",
@@ -45424,7 +45424,7 @@ export const PRODUCTS: Product[] = [
     "stock": 6,
     "featured": false,
     "sku": "NEW-LAURENTPERRIERLACUVEEBRU",
-    "primaryKeyword": "laurent perrier la cuvee",
+    "primaryKeyword": "laurent perrier la cuvee brut",
     "secondaryKeywords": [
       "champagne",
       "cheap champagne",
@@ -45443,7 +45443,7 @@ export const PRODUCTS: Product[] = [
         "answer": "Laurent-Perrier La Cuvee Brut Champagne NV is priced at $74.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
       },
       {
-        "question": "Where do I buy laurent perrier la cuvee online in Australia?",
+        "question": "Where do I buy Laurent-Perrier Champagne online in Australia?",
         "answer": "You can buy Laurent-Perrier La Cuvee Brut Champagne NV from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
       },
       {
@@ -49194,11 +49194,11 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/champagne/taittinger-brut-reserve-champagne-nv.jpg"
     ],
-    "description": "Taittinger Brut Reserve Champagne NV (750ml) is a champagne from Taittinger. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for taittinger champagne brut reserve? This page lists the price, size and insured delivery details.",
+    "description": "Taittinger Brut Reserve Champagne NV (750ml) is a champagne from Taittinger. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "stock": 6,
     "featured": false,
     "sku": "SMR-TAITTINGERBRUTRESERVECHA",
-    "primaryKeyword": "taittinger champagne brut reserve",
+    "primaryKeyword": "taittinger brut reserve champagne nv",
     "secondaryKeywords": [
       "champagne",
       "veuve champagne",
@@ -49233,8 +49233,8 @@ export const PRODUCTS: Product[] = [
         "answer": "Champagne is a classic gift for celebrations. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Taittinger Champagne Brut Reserve | Buy Online in Australia",
-    "metaDescription": "Taittinger Champagne Brut Reserve: Buy Taittinger Brut Reserve Champagne NV (750ml) online in Australia for $103.99 AUD. Champagne from Taittinger. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Taittinger Brut Reserve Champagne NV",
+    "metaDescription": "Buy Taittinger Brut Reserve Champagne NV (750ml) online in Australia for $103.99 AUD. Champagne from Taittinger. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "tags": [
       "french champagne specials",
       "champagne wine bottle",
@@ -49255,11 +49255,11 @@ export const PRODUCTS: Product[] = [
       "wine champagne"
     ],
     "longDescription": [
-      "Taittinger Brut Reserve Champagne NV comes from Taittinger. If you are searching for taittinger champagne brut reserve, this is the listing, with price, size and insured delivery shown above. Champagne is sparkling wine from the Champagne region of France, made by the traditional method with a second fermentation in the bottle.",
+      "Taittinger Brut Reserve Champagne NV comes from Taittinger. Champagne is sparkling wine from the Champagne region of France, made by the traditional method with a second fermentation in the bottle.",
       "Serve Champagne well chilled in a tulip or flute glass. Taittinger Brut Reserve Champagne NV is sold in a 750ml format.",
-      "If you are looking for taittinger champagne brut reserve, Taittinger Brut Reserve Champagne NV is available from Doctors of Whisky at $103.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+      "If you are looking for Taittinger, Taittinger Brut Reserve Champagne NV is available from Doctors of Whisky at $103.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
     ],
-    "h1": "Taittinger Champagne Brut Reserve: Taittinger Brut Reserve Champagne NV"
+    "h1": "Taittinger Brut Reserve Champagne NV"
   },
   {
     "id": "prod-taittinger-cuvee-brut-prestige-nv-champagne",
@@ -49276,11 +49276,11 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/champagne/taittinger-cuvee-brut-prestige-nv-champagne.jpg"
     ],
-    "description": "Taittinger Cuvee Brut Prestige NV Champagne (750ml) is a champagne from Taittinger. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for taittinger brut? This page lists the price, size and insured delivery details.",
+    "description": "Taittinger Cuvee Brut Prestige NV Champagne (750ml) is a champagne from Taittinger. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "stock": 6,
     "featured": false,
     "sku": "SMR-TAITTINGERCUVEEBRUTPREST",
-    "primaryKeyword": "taittinger brut",
+    "primaryKeyword": "taittinger cuvee brut prestige nv",
     "secondaryKeywords": [
       "champagne",
       "veuve champagne",
@@ -49315,8 +49315,8 @@ export const PRODUCTS: Product[] = [
         "answer": "Champagne is a classic gift for celebrations. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Taittinger Brut | Buy Online in Australia",
-    "metaDescription": "Taittinger Brut: Buy Taittinger Cuvee Brut Prestige NV Champagne (750ml) online in Australia for $103.99 AUD. Champagne from Taittinger. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Taittinger Cuvee Brut Prestige NV Champagne",
+    "metaDescription": "Buy Taittinger Cuvee Brut Prestige NV Champagne (750ml) online in Australia for $103.99 AUD. Champagne from Taittinger. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "tags": [
       "champagne wine bottle",
       "moet & chandon champagne",
@@ -49336,11 +49336,11 @@ export const PRODUCTS: Product[] = [
       "wine champagne"
     ],
     "longDescription": [
-      "Taittinger Cuvee Brut Prestige NV Champagne sits in our champagne range, alongside 2 other Taittinger bottles. If you are searching for taittinger brut, this is the listing, with price, size and insured delivery shown above. Champagne is sparkling wine from the Champagne region of France, made by the traditional method with a second fermentation in the bottle.",
+      "Taittinger Cuvee Brut Prestige NV Champagne sits in our champagne range, alongside 2 other Taittinger bottles. Champagne is sparkling wine from the Champagne region of France, made by the traditional method with a second fermentation in the bottle.",
       "Serve Champagne well chilled in a tulip or flute glass. Taittinger Cuvee Brut Prestige NV Champagne is sold in a 750ml format.",
       "Buy Taittinger Cuvee Brut Prestige NV Champagne online in Australia for $103.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
     ],
-    "h1": "Taittinger Brut: Taittinger Cuvee Brut Prestige NV Champagne"
+    "h1": "Taittinger Cuvee Brut Prestige NV Champagne"
   },
   {
     "id": "prod-taittinger-nocturne-nv-champagne",
@@ -49948,9 +49948,8 @@ export const PRODUCTS: Product[] = [
     "stock": 6,
     "featured": false,
     "sku": "SMR-MUMMGRANDCORDONROSE",
-    "primaryKeyword": "mumm grand cordon",
+    "primaryKeyword": "mumm grand cordon rose",
     "secondaryKeywords": [
-      "mumm grand cordon rose",
       "champagne",
       "veuve champagne",
       "moet and chandon champagne",
@@ -50112,7 +50111,7 @@ export const PRODUCTS: Product[] = [
     "stock": 6,
     "featured": false,
     "sku": "SMR-VEUVECLICQUOTROSENV",
-    "primaryKeyword": "veuve clicquot rose",
+    "primaryKeyword": "veuve clicquot rose nv",
     "secondaryKeywords": [
       "buy veuve clicquot champagne",
       "veuve champagne",
@@ -50191,11 +50190,11 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/champagne/veuve-clicquot-vintage-brut-champagne.jpg"
     ],
-    "description": "Veuve Clicquot Vintage Brut Champagne (750ml) is a champagne from Veuve Clicquot. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for veuve clicquot brut? This page lists the price, size and insured delivery details.",
+    "description": "Veuve Clicquot Vintage Brut Champagne (750ml) is a champagne from Veuve Clicquot. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "stock": 6,
     "featured": false,
     "sku": "SMR-VEUVECLICQUOTVINTAGEBRUT",
-    "primaryKeyword": "veuve clicquot brut",
+    "primaryKeyword": "veuve clicquot vintage brut champagne",
     "secondaryKeywords": [
       "price veuve clicquot brut",
       "buy veuve clicquot champagne",
@@ -50212,7 +50211,7 @@ export const PRODUCTS: Product[] = [
         "answer": "Veuve Clicquot Vintage Brut Champagne is priced at $161.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
       },
       {
-        "question": "Where do I buy buy veuve clicquot champagne online in Australia?",
+        "question": "Where do I buy veuve champagne price online in Australia?",
         "answer": "You can buy Veuve Clicquot Vintage Brut Champagne from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
       },
       {
@@ -50228,8 +50227,8 @@ export const PRODUCTS: Product[] = [
         "answer": "Champagne is a classic gift for celebrations. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Veuve Clicquot Brut | Veuve Clicquot Vintage Brut Champagne",
-    "metaDescription": "Veuve Clicquot Brut: Buy Veuve Clicquot Vintage Brut Champagne (750ml) online in Australia for $161.99 AUD. Champagne from Veuve Clicquot. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Veuve Clicquot Vintage Brut Champagne",
+    "metaDescription": "Buy Veuve Clicquot Vintage Brut Champagne (750ml) online in Australia for $161.99 AUD. Champagne from Veuve Clicquot. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "tags": [
       "sweet champagne",
       "nice champagne",
@@ -50253,11 +50252,11 @@ export const PRODUCTS: Product[] = [
       "wine and champagne"
     ],
     "longDescription": [
-      "Veuve Clicquot Vintage Brut Champagne is Veuve Clicquot’s expression in this style. If you are searching for veuve clicquot brut, this is the listing, with price, size and insured delivery shown above. Champagne is sparkling wine from the Champagne region of France, made by the traditional method with a second fermentation in the bottle.",
+      "Veuve Clicquot Vintage Brut Champagne is Veuve Clicquot’s expression in this style. Champagne is sparkling wine from the Champagne region of France, made by the traditional method with a second fermentation in the bottle.",
       "Serve Champagne well chilled in a tulip or flute glass. Veuve Clicquot Vintage Brut Champagne is sold in a 750ml format.",
       "Veuve Clicquot Vintage Brut Champagne is $161.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
     ],
-    "h1": "Veuve Clicquot Brut: Veuve Clicquot Vintage Brut Champagne"
+    "h1": "Veuve Clicquot Vintage Brut Champagne"
   },
   {
     "id": "prod-chandon-garden-spritz-nv",
@@ -50363,7 +50362,7 @@ export const PRODUCTS: Product[] = [
     "stock": 6,
     "featured": false,
     "sku": "SMR-CHANDONROSENV",
-    "primaryKeyword": "chandon rose",
+    "primaryKeyword": "chandon rose nv",
     "secondaryKeywords": [
       "chandon sparkling rose",
       "chandon rose sparkling",
@@ -50382,7 +50381,7 @@ export const PRODUCTS: Product[] = [
         "answer": "Chandon Rosé NV is priced at $30.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
       },
       {
-        "question": "Where do I buy chandon rose online in Australia?",
+        "question": "Where do I buy chandon rose nv online in Australia?",
         "answer": "You can buy Chandon Rosé NV from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
       },
       {
@@ -50532,9 +50531,8 @@ export const PRODUCTS: Product[] = [
     "stock": 6,
     "featured": false,
     "sku": "SMR-HENNESSYVSCOGNAC",
-    "primaryKeyword": "hennessy vs",
+    "primaryKeyword": "hennessy vs cognac",
     "secondaryKeywords": [
-      "hennessy vs cognac",
       "vs hennessy",
       "hennessy vs cognac 700ml",
       "hennessy cognac cost",
@@ -50549,7 +50547,7 @@ export const PRODUCTS: Product[] = [
         "answer": "Hennessy VS Cognac is priced at $75.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
       },
       {
-        "question": "Where do I buy hennessy vs cognac online in Australia?",
+        "question": "Where do I buy price hennessy online in Australia?",
         "answer": "You can buy Hennessy VS Cognac from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
       },
       {
@@ -51950,11 +51948,11 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/white-tequila/casamigos-tequila-blanco-tequila.jpg"
     ],
-    "description": "Casamigos Tequila Blanco Tequila (700ml) is a white tequila from Casamigos. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for casamigos blanco? This page lists the price, size and insured delivery details.",
+    "description": "Casamigos Tequila Blanco Tequila (700ml) is a white tequila from Casamigos. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "stock": 6,
     "featured": false,
     "sku": "SMR-CASAMIGOSTEQUILABLANCOTE",
-    "primaryKeyword": "casamigos blanco",
+    "primaryKeyword": "casamigos tequila blanco tequila",
     "secondaryKeywords": [
       "tequila from tequila",
       "clase azul tequila",
@@ -51987,8 +51985,8 @@ export const PRODUCTS: Product[] = [
         "answer": "A quality blanco tequila is a good gift for cocktail lovers. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Casamigos Blanco | Casamigos Tequila Blanco Tequila",
-    "metaDescription": "Casamigos Blanco: Buy Casamigos Tequila Blanco Tequila (700ml) online in Australia for $86.99 AUD. White Tequila from Casamigos. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Casamigos Tequila Blanco Tequila",
+    "metaDescription": "Buy Casamigos Tequila Blanco Tequila (700ml) online in Australia for $86.99 AUD. White Tequila from Casamigos. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "tags": [
       "1942 tequila anejo",
       "tequila reposado",
@@ -52011,11 +52009,11 @@ export const PRODUCTS: Product[] = [
       "blue tequila"
     ],
     "longDescription": [
-      "Casamigos Tequila Blanco Tequila sits in our white tequila range, alongside 2 other Casamigos bottles. If you are searching for casamigos blanco, this is the listing, with price, size and insured delivery shown above. Blanco (white or silver) tequila is unaged or aged for no more than two months, and tastes of fresh agave, citrus and pepper.",
+      "Casamigos Tequila Blanco Tequila sits in our white tequila range, alongside 2 other Casamigos bottles. Blanco (white or silver) tequila is unaged or aged for no more than two months, and tastes of fresh agave, citrus and pepper.",
       "Use blanco tequila in margaritas, palomas and tequila sodas, or sip it neat. Casamigos Tequila Blanco Tequila is sold in a 700ml format.",
       "Buy Casamigos Tequila Blanco Tequila online in Australia for $86.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
     ],
-    "h1": "Casamigos Blanco: Casamigos Tequila Blanco Tequila"
+    "h1": "Casamigos Tequila Blanco Tequila"
   },
   {
     "id": "prod-casamigos-tequila-reposado",
@@ -52032,11 +52030,11 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/gold-tequila/casamigos-tequila-reposado.jpg"
     ],
-    "description": "Casamigos Tequila Reposado (700ml) is a gold tequila from Casamigos. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for casamigos reposado tequila? This page lists the price, size and insured delivery details.",
+    "description": "Casamigos Tequila Reposado (700ml) is a gold tequila from Casamigos. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "stock": 6,
     "featured": false,
     "sku": "SMR-CASAMIGOSTEQUILAREPOSADO",
-    "primaryKeyword": "casamigos reposado tequila",
+    "primaryKeyword": "casamigos tequila reposado",
     "secondaryKeywords": [
       "reposado casamigos",
       "tequila from tequila",
@@ -52070,8 +52068,8 @@ export const PRODUCTS: Product[] = [
         "answer": "Gold tequila suits party gifts and casual celebrations. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Casamigos Reposado Tequila | Casamigos Tequila Reposado",
-    "metaDescription": "Casamigos Reposado Tequila: Buy Casamigos Tequila Reposado (700ml) online in Australia for $98.99 AUD. Gold Tequila from Casamigos. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Casamigos Tequila Reposado",
+    "metaDescription": "Buy Casamigos Tequila Reposado (700ml) online in Australia for $98.99 AUD. Gold Tequila from Casamigos. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "tags": [
       "patrón tequila",
       "patron silver tequila",
@@ -52095,11 +52093,11 @@ export const PRODUCTS: Product[] = [
       "patron tequila silver"
     ],
     "longDescription": [
-      "Casamigos Tequila Reposado comes from Casamigos. If you are searching for casamigos reposado tequila, this is the listing, with price, size and insured delivery shown above. Gold tequila (joven) is often a blend of unaged tequila with aged tequila or added colouring and flavouring, and is popular for mixing.",
+      "Casamigos Tequila Reposado comes from Casamigos. Gold tequila (joven) is often a blend of unaged tequila with aged tequila or added colouring and flavouring, and is popular for mixing.",
       "Gold tequila works well in margaritas, tequila sunrises and shots with lime. Casamigos Tequila Reposado is sold in a 700ml format.",
       "If you are looking for reposado casamigos, Casamigos Tequila Reposado is available from Doctors of Whisky at $98.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
     ],
-    "h1": "Casamigos Reposado Tequila: Casamigos Tequila Reposado"
+    "h1": "Casamigos Tequila Reposado"
   },
   {
     "id": "prod-casamigos-anejo-tequila",
@@ -52200,11 +52198,11 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/white-tequila/espolon-blanco.jpg"
     ],
-    "description": "Espolòn Blanco (700ml) is a white tequila from Espolon. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for espolon tequila blanco? This page lists the price, size and insured delivery details.",
+    "description": "Espolòn Blanco (700ml) is a white tequila from Espolon. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "stock": 6,
     "featured": false,
     "sku": "SMR-ESPOLONBLANCO",
-    "primaryKeyword": "espolon tequila blanco",
+    "primaryKeyword": "espolon blanco",
     "secondaryKeywords": [
       "espolòn blanco",
       "espolon blanco tequila",
@@ -52238,8 +52236,8 @@ export const PRODUCTS: Product[] = [
         "answer": "A quality blanco tequila is a good gift for cocktail lovers. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Espolon Tequila Blanco | Espolòn Blanco",
-    "metaDescription": "Espolon Tequila Blanco: Buy Espolòn Blanco (700ml) online in Australia for $74.99 AUD. White Tequila from Espolon. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Espolòn Blanco",
+    "metaDescription": "Buy Espolòn Blanco (700ml) online in Australia for $74.99 AUD. White Tequila from Espolon. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "tags": [
       "patron silver tequila",
       "1942 tequila anejo",
@@ -52262,11 +52260,11 @@ export const PRODUCTS: Product[] = [
       "blue tequila"
     ],
     "longDescription": [
-      "Espolòn Blanco sits in our white tequila range, alongside 2 other Espolon bottles. If you are searching for espolon tequila blanco, this is the listing, with price, size and insured delivery shown above. Blanco (white or silver) tequila is unaged or aged for no more than two months, and tastes of fresh agave, citrus and pepper.",
+      "Espolòn Blanco sits in our white tequila range, alongside 2 other Espolon bottles. Blanco (white or silver) tequila is unaged or aged for no more than two months, and tastes of fresh agave, citrus and pepper.",
       "Use blanco tequila in margaritas, palomas and tequila sodas, or sip it neat. Espolòn Blanco is sold in a 700ml format.",
       "Buy Espolòn Blanco online in Australia for $74.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
     ],
-    "h1": "Espolon Tequila Blanco: Espolòn Blanco"
+    "h1": "Espolòn Blanco"
   },
   {
     "id": "prod-espolon-reposado",
@@ -52283,11 +52281,11 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/gold-tequila/espolon-reposado.jpg"
     ],
-    "description": "Espolòn Reposado (700ml) is a gold tequila from Espolon. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for espolon tequila reposado? This page lists the price, size and insured delivery details.",
+    "description": "Espolòn Reposado (700ml) is a gold tequila from Espolon. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "stock": 6,
     "featured": false,
     "sku": "SMR-ESPOLONREPOSADO",
-    "primaryKeyword": "espolon tequila reposado",
+    "primaryKeyword": "espolon reposado",
     "secondaryKeywords": [
       "espolon reposado tequila",
       "tequila from tequila",
@@ -52321,8 +52319,8 @@ export const PRODUCTS: Product[] = [
         "answer": "Gold tequila suits party gifts and casual celebrations. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Espolon Tequila Reposado | Espolòn Reposado",
-    "metaDescription": "Espolon Tequila Reposado: Buy Espolòn Reposado (700ml) online in Australia for $78.99 AUD. Gold Tequila from Espolon. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Espolòn Reposado",
+    "metaDescription": "Buy Espolòn Reposado (700ml) online in Australia for $78.99 AUD. Gold Tequila from Espolon. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "tags": [
       "patrón tequila",
       "patron silver tequila",
@@ -52346,11 +52344,11 @@ export const PRODUCTS: Product[] = [
       "patron tequila silver"
     ],
     "longDescription": [
-      "Espolòn Reposado comes from Espolon. If you are searching for espolon tequila reposado, this is the listing, with price, size and insured delivery shown above. Gold tequila (joven) is often a blend of unaged tequila with aged tequila or added colouring and flavouring, and is popular for mixing.",
+      "Espolòn Reposado comes from Espolon. Gold tequila (joven) is often a blend of unaged tequila with aged tequila or added colouring and flavouring, and is popular for mixing.",
       "Gold tequila works well in margaritas, tequila sunrises and shots with lime. Espolòn Reposado is sold in a 700ml format.",
-      "If you are looking for espolon tequila reposado, Espolòn Reposado is available from Doctors of Whisky at $78.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+      "If you are looking for espolon reposado, Espolòn Reposado is available from Doctors of Whisky at $78.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
     ],
-    "h1": "Espolon Tequila Reposado: Espolòn Reposado"
+    "h1": "Espolòn Reposado"
   },
   {
     "id": "prod-espolon-anejo-tequila",
@@ -52535,11 +52533,11 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/orange-liqueur/cointreau-triple-sec-liqueur-1l.jpg"
     ],
-    "description": "Cointreau Triple Sec Liqueur 1L is an orange liqueur from Cointreau. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for triple sec cointreau? This page lists the price, size and insured delivery details.",
+    "description": "Cointreau Triple Sec Liqueur 1L is an orange liqueur from Cointreau. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "stock": 6,
     "featured": false,
     "sku": "SMR-COINTREAUTRIPLESECLIQUEU",
-    "primaryKeyword": "triple sec cointreau",
+    "primaryKeyword": "cointreau triple sec liqueur 1l",
     "secondaryKeywords": [
       "cointreau specials",
       "buy cointreau liqueur",
@@ -52573,8 +52571,8 @@ export const PRODUCTS: Product[] = [
         "answer": "A quality orange liqueur is a useful gift for home bartenders. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Triple Sec Cointreau | Cointreau Triple Sec Liqueur 1L",
-    "metaDescription": "Triple Sec Cointreau: Buy Cointreau Triple Sec Liqueur 1L online in Australia for $102.99 AUD. Orange Liqueur from Cointreau. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Cointreau Triple Sec Liqueur 1L",
+    "metaDescription": "Buy Cointreau Triple Sec Liqueur 1L online in Australia for $102.99 AUD. Orange Liqueur from Cointreau. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "tags": [
       "chandon orange spritz",
       "cointreau 1 ltr",
@@ -52598,11 +52596,11 @@ export const PRODUCTS: Product[] = [
       "cointreau on special"
     ],
     "longDescription": [
-      "Cointreau Triple Sec Liqueur 1L comes from Cointreau. If you are searching for triple sec cointreau, this is the listing, with price, size and insured delivery shown above. Orange liqueurs such as Cointreau and Grand Marnier are flavoured with orange peel and are essential in margaritas, cosmopolitans and Sidecars.",
+      "Cointreau Triple Sec Liqueur 1L comes from Cointreau. Orange liqueurs such as Cointreau and Grand Marnier are flavoured with orange peel and are essential in margaritas, cosmopolitans and Sidecars.",
       "Use orange liqueur in margaritas and cosmopolitans, or sip Grand Marnier neat after dinner. Cointreau Triple Sec Liqueur 1L is sold in a 1L format.",
-      "If you are looking for price cointreau, Cointreau Triple Sec Liqueur 1L is available from Doctors of Whisky at $102.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+      "If you are looking for cointreau specials, Cointreau Triple Sec Liqueur 1L is available from Doctors of Whisky at $102.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
     ],
-    "h1": "Triple Sec Cointreau: Cointreau Triple Sec Liqueur 1L"
+    "h1": "Cointreau Triple Sec Liqueur 1L"
   },
   {
     "id": "prod-kahlua-coffee-liqueur-1l",
@@ -52623,7 +52621,7 @@ export const PRODUCTS: Product[] = [
     "stock": 6,
     "featured": false,
     "sku": "SMR-KAHLUACOFFEELIQUEUR1L",
-    "primaryKeyword": "kahlua coffee liqueur",
+    "primaryKeyword": "kahlua coffee liqueur 1l",
     "secondaryKeywords": [
       "kahlua liqueur coffee",
       "kahlúa coffee liqueur",
@@ -52703,11 +52701,11 @@ export const PRODUCTS: Product[] = [
     "images": [
       "/images/products/spiced-rum/captain-morgan-black-spiced.jpg"
     ],
-    "description": "Captain Morgan Black Spiced (700ml) is a spiced rum from Captain Morgan. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for captain morgan black rum? This page lists the price, size and insured delivery details.",
+    "description": "Captain Morgan Black Spiced (700ml) is a spiced rum from Captain Morgan. Buy it online from Doctors of Whisky with insured delivery across Australia.",
     "stock": 6,
     "featured": false,
     "sku": "SMR-CAPTAINMORGANBLACKSPICED",
-    "primaryKeyword": "captain morgan black rum",
+    "primaryKeyword": "captain morgan black spiced",
     "secondaryKeywords": [
       "rum spiced black captain morgan",
       "captain morgan rum spiced",
@@ -52724,7 +52722,7 @@ export const PRODUCTS: Product[] = [
         "answer": "Captain Morgan Black Spiced is priced at $69.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
       },
       {
-        "question": "Where do I buy captain morgan black rum online in Australia?",
+        "question": "Where do I buy captain morgan black spiced online in Australia?",
         "answer": "You can buy Captain Morgan Black Spiced from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
       },
       {
@@ -52740,8 +52738,8 @@ export const PRODUCTS: Product[] = [
         "answer": "Spiced rum is a friendly gift for anyone who likes easy-drinking spirits and mixers. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
       }
     ],
-    "metaTitle": "Captain Morgan Black Rum | Captain Morgan Black Spiced",
-    "metaDescription": "Captain Morgan Black Rum: Buy Captain Morgan Black Spiced (700ml) online in Australia for $69.99 AUD. Spiced Rum from Captain Morgan. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "metaTitle": "Captain Morgan Black Spiced",
+    "metaDescription": "Buy Captain Morgan Black Spiced (700ml) online in Australia for $69.99 AUD. Spiced Rum from Captain Morgan. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
     "tags": [
       "dark rum",
       "caribbean rum",
@@ -52765,11 +52763,11 @@ export const PRODUCTS: Product[] = [
       "bottle of rum"
     ],
     "longDescription": [
-      "Captain Morgan Black Spiced is Captain Morgan’s expression in this style. If you are searching for captain morgan black rum, this is the listing, with price, size and insured delivery shown above. Spiced rum is rum infused with spices such as vanilla, cinnamon, clove and orange peel.",
+      "Captain Morgan Black Spiced is Captain Morgan’s expression in this style. Spiced rum is rum infused with spices such as vanilla, cinnamon, clove and orange peel.",
       "Mix spiced rum with cola or ginger beer, or sip it over ice. Captain Morgan Black Spiced is sold in a 700ml format.",
       "Captain Morgan Black Spiced is $69.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
     ],
-    "h1": "Captain Morgan Black Rum: Captain Morgan Black Spiced"
+    "h1": "Captain Morgan Black Spiced"
   },
   {
     "id": "prod-absolut-vanilla-vodka",

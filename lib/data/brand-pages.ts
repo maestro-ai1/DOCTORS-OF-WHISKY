@@ -25,6 +25,12 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "intent": "Commercial"
    },
    {
+    "kw": "jack daniels 10 pack",
+    "vol": 1900,
+    "kd": 13,
+    "intent": "Commercial"
+   },
+   {
     "kw": "jack daniels 1l",
     "vol": 1600,
     "kd": 12,
@@ -34,12 +40,6 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "kw": "jack daniels whiskey",
     "vol": 1300,
     "kd": 25,
-    "intent": "Commercial"
-   },
-   {
-    "kw": "700ml jack daniels",
-    "vol": 480,
-    "kd": 14,
     "intent": "Commercial"
    }
   ]
@@ -95,7 +95,14 @@ export const BRAND_PAGES: BrandPageSeo[] = [
    "kd": 24,
    "intent": "Transactional"
   },
-  "secondary": []
+  "secondary": [
+   {
+    "kw": "fireball whisky",
+    "vol": 2900,
+    "kd": 24,
+    "intent": "Transactional"
+   }
+  ]
  },
  {
   "slug": "veuve-clicquot",
@@ -107,6 +114,18 @@ export const BRAND_PAGES: BrandPageSeo[] = [
    "intent": "Commercial"
   },
   "secondary": [
+   {
+    "kw": "veuve clicquot brut",
+    "vol": 4400,
+    "kd": 19,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "veuve clicquot champagne",
+    "vol": 1300,
+    "kd": 17,
+    "intent": "Commercial"
+   },
    {
     "kw": "veuve clicquot price",
     "vol": 390,
@@ -120,10 +139,10 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "intent": "Transactional"
    },
    {
-    "kw": "clicquot veuve price",
-    "vol": 140,
-    "kd": 8,
-    "intent": "Transactional"
+    "kw": "veuve clicquot rose",
+    "vol": 210,
+    "kd": 19,
+    "intent": "Commercial"
    }
   ]
  },
@@ -138,33 +157,33 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   },
   "secondary": [
    {
-    "kw": "hennessy cognac price",
-    "vol": 320,
-    "kd": 9,
-    "intent": "Transactional"
-   },
-   {
-    "kw": "hennessy and cognac",
-    "vol": 320,
-    "kd": 16,
+    "kw": "hennessy xo",
+    "vol": 2400,
+    "kd": 15,
     "intent": "Commercial"
    },
    {
-    "kw": "hennessy whiskey",
-    "vol": 320,
-    "kd": 17,
+    "kw": "hennessy vs",
+    "vol": 880,
+    "kd": 19,
     "intent": "Commercial"
    },
    {
-    "kw": "cognac hennessy price",
-    "vol": 210,
-    "kd": 11,
-    "intent": "Transactional"
+    "kw": "hennessy vs cognac",
+    "vol": 590,
+    "kd": 12,
+    "intent": "Commercial"
    },
    {
-    "kw": "cognac hennessy",
-    "vol": 110,
-    "kd": 11,
+    "kw": "hennessy xo cognac",
+    "vol": 480,
+    "kd": 13,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "cognac hennessy paradis",
+    "vol": 480,
+    "kd": 12,
     "intent": "Commercial"
    }
   ]
@@ -192,6 +211,12 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "intent": "Transactional"
    },
    {
+    "kw": "kahlua coffee liqueur",
+    "vol": 720,
+    "kd": 13,
+    "intent": "Commercial"
+   },
+   {
     "kw": "kahlua 1 litre",
     "vol": 320,
     "kd": 14,
@@ -202,12 +227,6 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "vol": 260,
     "kd": 11,
     "intent": "Transactional"
-   },
-   {
-    "kw": "kahlua 1l",
-    "vol": 260,
-    "kd": 14,
-    "intent": "Commercial"
    }
   ]
  },
@@ -246,9 +265,9 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "intent": "Commercial"
    },
    {
-    "kw": "jim beam 700ml",
-    "vol": 1000,
-    "kd": 11,
+    "kw": "jim beam black",
+    "vol": 1300,
+    "kd": 17,
     "intent": "Commercial"
    }
   ]
@@ -262,7 +281,20 @@ export const BRAND_PAGES: BrandPageSeo[] = [
    "kd": 19,
    "intent": "Informational"
   },
-  "secondary": []
+  "secondary": [
+   {
+    "kw": "mumm grand cordon",
+    "vol": 140,
+    "kd": 20,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "mumm grand cordon rose",
+    "vol": 50,
+    "kd": 13,
+    "intent": "Commercial"
+   }
+  ]
  },
  {
   "slug": "johnnie-walker",
@@ -275,33 +307,33 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   },
   "secondary": [
    {
-    "kw": "johnnie walker scotch",
-    "vol": 480,
-    "kd": 15,
+    "kw": "johnnie walker blue label",
+    "vol": 6600,
+    "kd": 25,
     "intent": "Commercial"
    },
    {
-    "kw": "johnnie walker 1 litre",
-    "vol": 480,
-    "kd": 8,
+    "kw": "johnnie walker black label",
+    "vol": 5400,
+    "kd": 20,
     "intent": "Commercial"
    },
    {
-    "kw": "johnnie walker scotch whisky",
-    "vol": 390,
-    "kd": 12,
-    "intent": "Transactional"
-   },
-   {
-    "kw": "johnnie walker whiskey",
-    "vol": 390,
-    "kd": 16,
+    "kw": "blue label johnnie walker",
+    "vol": 3600,
+    "kd": 23,
     "intent": "Commercial"
    },
    {
-    "kw": "johnnie walker 18",
-    "vol": 390,
-    "kd": 16,
+    "kw": "gold label johnnie walker",
+    "vol": 2400,
+    "kd": 17,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "johnnie walker red label",
+    "vol": 2400,
+    "kd": 20,
     "intent": "Commercial"
    }
   ]
@@ -315,7 +347,26 @@ export const BRAND_PAGES: BrandPageSeo[] = [
    "kd": 24,
    "intent": "Transactional"
   },
-  "secondary": []
+  "secondary": [
+   {
+    "kw": "kraken coffee rum",
+    "vol": 390,
+    "kd": 10,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "kraken premix",
+    "vol": 260,
+    "kd": 10,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "price of kraken rum",
+    "vol": 70,
+    "kd": 10,
+    "intent": "Transactional"
+   }
+  ]
  },
  {
   "slug": "chandon",
@@ -328,22 +379,34 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   },
   "secondary": [
    {
+    "kw": "chandon brut",
+    "vol": 6600,
+    "kd": 20,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "chandon california brut",
+    "vol": 4400,
+    "kd": 24,
+    "intent": "Commercial"
+   },
+   {
     "kw": "chandon champagne",
     "vol": 1900,
     "kd": 28,
     "intent": "Commercial"
    },
    {
-    "kw": "chandon champagne price",
-    "vol": 320,
-    "kd": 10,
-    "intent": "Transactional"
+    "kw": "chandon australia",
+    "vol": 1600,
+    "kd": 29,
+    "intent": "Commercial"
    },
    {
-    "kw": "chandon specials",
-    "vol": 110,
-    "kd": 10,
-    "intent": "Commercial"
+    "kw": "chandon california champagne",
+    "vol": 1300,
+    "kd": 25,
+    "intent": "Transactional"
    }
   ]
  },
@@ -364,16 +427,28 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "intent": "Commercial"
    },
    {
-    "kw": "cost moet champagne",
-    "vol": 390,
-    "kd": 10,
+    "kw": "moet chandon champagne imperial",
+    "vol": 2400,
+    "kd": 13,
     "intent": "Commercial"
    },
    {
-    "kw": "champagne moet",
-    "vol": 170,
-    "kd": 21,
+    "kw": "moet chandon champagne",
+    "vol": 1600,
+    "kd": 18,
     "intent": "Commercial"
+   },
+   {
+    "kw": "moet chandon imperial",
+    "vol": 1300,
+    "kd": 17,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "chandon moet brut",
+    "vol": 880,
+    "kd": 17,
+    "intent": "Transactional"
    }
   ]
  },
@@ -388,8 +463,20 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   },
   "secondary": [
    {
+    "kw": "bacardi white rum",
+    "vol": 1900,
+    "kd": 14,
+    "intent": "Commercial"
+   },
+   {
     "kw": "bacardi rum",
     "vol": 1300,
+    "kd": 18,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "bacardi spiced rum",
+    "vol": 590,
     "kd": 18,
     "intent": "Commercial"
    },
@@ -400,16 +487,10 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "intent": "Commercial"
    },
    {
-    "kw": "bacardi sale",
-    "vol": 260,
-    "kd": 13,
-    "intent": "Transactional"
-   },
-   {
-    "kw": "bacardi cost",
-    "vol": 110,
-    "kd": 10,
-    "intent": "Transactional"
+    "kw": "bacardi rum superior white",
+    "vol": 320,
+    "kd": 8,
+    "intent": "Commercial"
    }
   ]
  },
@@ -424,34 +505,34 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   },
   "secondary": [
    {
+    "kw": "heineken silver",
+    "vol": 1600,
+    "kd": 17,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "heineken zero",
+    "vol": 1300,
+    "kd": 16,
+    "intent": "Commercial"
+   },
+   {
     "kw": "heineken beer price",
     "vol": 480,
     "kd": 14,
     "intent": "Transactional"
    },
    {
-    "kw": "heineken 3",
+    "kw": "heineken 500ml",
+    "vol": 320,
+    "kd": 8,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "heineken lager",
     "vol": 260,
-    "kd": 14,
-    "intent": "Commercial"
-   },
-   {
-    "kw": "beer heineken",
-    "vol": 170,
-    "kd": 17,
+    "kd": 16,
     "intent": "Transactional"
-   },
-   {
-    "kw": "buy heineken",
-    "vol": 140,
-    "kd": 13,
-    "intent": "Transactional"
-   },
-   {
-    "kw": "heineken beer bottle",
-    "vol": 140,
-    "kd": 20,
-    "intent": "Commercial"
    }
   ]
  },
@@ -478,21 +559,21 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "intent": "Commercial"
    },
    {
-    "kw": "jameson 1 litre",
-    "vol": 590,
+    "kw": "jameson black barrel",
+    "vol": 1600,
     "kd": 17,
     "intent": "Commercial"
    },
    {
-    "kw": "jameson 700ml",
-    "vol": 480,
-    "kd": 11,
-    "intent": "Commercial"
+    "kw": "jameson irish whiskey",
+    "vol": 1300,
+    "kd": 17,
+    "intent": "Transactional"
    },
    {
-    "kw": "jameson whiskey price",
-    "vol": 390,
-    "kd": 14,
+    "kw": "jameson black cask",
+    "vol": 1300,
+    "kd": 13,
     "intent": "Transactional"
    }
   ]
@@ -550,27 +631,33 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   },
   "secondary": [
    {
+    "kw": "wild turkey rare breed",
+    "vol": 1600,
+    "kd": 13,
+    "intent": "Commercial"
+   },
+   {
     "kw": "wild turkey bourbon",
     "vol": 1300,
     "kd": 16,
     "intent": "Commercial"
    },
    {
+    "kw": "wild turkey masters keep",
+    "vol": 320,
+    "kd": 10,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "wild turkey kentucky spirit",
+    "vol": 210,
+    "kd": 18,
+    "intent": "Commercial"
+   },
+   {
     "kw": "wild turkey bourbon australia",
     "vol": 170,
     "kd": 15,
-    "intent": "Commercial"
-   },
-   {
-    "kw": "wild turkey 101 bourbon whiskey",
-    "vol": 140,
-    "kd": 16,
-    "intent": "Commercial"
-   },
-   {
-    "kw": "wild turkey 4 pack",
-    "vol": 140,
-    "kd": 9,
     "intent": "Commercial"
    }
   ]
@@ -586,15 +673,33 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   },
   "secondary": [
    {
+    "kw": "captain morgan spiced rum",
+    "vol": 2400,
+    "kd": 16,
+    "intent": "Commercial"
+   },
+   {
     "kw": "captain morgan rum",
     "vol": 720,
     "kd": 15,
     "intent": "Commercial"
    },
    {
+    "kw": "captain morgan spiced gold",
+    "vol": 390,
+    "kd": 11,
+    "intent": "Commercial"
+   },
+   {
     "kw": "captain morgan 700ml",
     "vol": 320,
     "kd": 9,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "captain morgan black rum",
+    "vol": 320,
+    "kd": 11,
     "intent": "Commercial"
    }
   ]
@@ -634,10 +739,10 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "intent": "Commercial"
    },
    {
-    "kw": "chivas regal price",
-    "vol": 480,
+    "kw": "chivas regal 18 year old",
+    "vol": 720,
     "kd": 11,
-    "intent": "Transactional"
+    "intent": "Commercial"
    }
   ]
  },
@@ -652,10 +757,10 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   },
   "secondary": [
    {
-    "kw": "glenmorangie 12",
-    "vol": 2400,
-    "kd": 17,
-    "intent": "Informational"
+    "kw": "glenmorangie signet",
+    "vol": 1600,
+    "kd": 14,
+    "intent": "Transactional"
    },
    {
     "kw": "glenmorangie 10",
@@ -684,6 +789,36 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   ]
  },
  {
+  "slug": "woodford-reserve",
+  "brand": "Woodford Reserve",
+  "primary": {
+   "kw": "woodford reserve",
+   "vol": 4400,
+   "kd": 11,
+   "intent": "Commercial"
+  },
+  "secondary": [
+   {
+    "kw": "woodford reserve bourbon",
+    "vol": 1000,
+    "kd": 12,
+    "intent": "Transactional"
+   },
+   {
+    "kw": "woodford reserve whiskey",
+    "vol": 590,
+    "kd": 16,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "woodford reserve kentucky straight bourbon whiskey",
+    "vol": 260,
+    "kd": 14,
+    "intent": "Commercial"
+   }
+  ]
+ },
+ {
   "slug": "hibiki",
   "brand": "Hibiki",
   "primary": {
@@ -700,21 +835,57 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "intent": "Commercial"
    },
    {
+    "kw": "hibiki harmony",
+    "vol": 1600,
+    "kd": 21,
+    "intent": "Commercial"
+   },
+   {
     "kw": "hibiki whisky",
     "vol": 1000,
     "kd": 11,
     "intent": "Commercial"
    },
    {
-    "kw": "hibiki scotch",
-    "vol": 140,
-    "kd": 16,
+    "kw": "hibiki suntory whisky",
+    "vol": 590,
+    "kd": 15,
     "intent": "Commercial"
    },
    {
-    "kw": "hibiki whiskey price",
-    "vol": 110,
+    "kw": "hibiki japanese whiskey",
+    "vol": 390,
+    "kd": 15,
+    "intent": "Commercial"
+   }
+  ]
+ },
+ {
+  "slug": "victoria-bitter",
+  "brand": "Victoria Bitter",
+  "primary": {
+   "kw": "victoria bitter",
+   "vol": 3600,
+   "kd": 25,
+   "intent": "Transactional"
+  },
+  "secondary": [
+   {
+    "kw": "victoria bitter beer",
+    "vol": 720,
+    "kd": 29,
+    "intent": "Transactional"
+   },
+   {
+    "kw": "victoria bitter bottles",
+    "vol": 170,
     "kd": 9,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "buy victoria bitter",
+    "vol": 70,
+    "kd": 29,
     "intent": "Transactional"
    }
   ]
@@ -730,10 +901,16 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   },
   "secondary": [
    {
-    "kw": "starward",
-    "vol": 1900,
-    "kd": 19,
-    "intent": "Navigational"
+    "kw": "starward two fold",
+    "vol": 880,
+    "kd": 18,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "starward honeycomb",
+    "vol": 390,
+    "kd": 14,
+    "intent": "Transactional"
    },
    {
     "kw": "starward single malt",
@@ -760,6 +937,18 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "intent": "Commercial"
    },
    {
+    "kw": "laphroaig ten",
+    "vol": 1300,
+    "kd": 16,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "laphroaig 10 islay",
+    "vol": 1300,
+    "kd": 12,
+    "intent": "Commercial"
+   },
+   {
     "kw": "laphroaig whiskey",
     "vol": 880,
     "kd": 17,
@@ -770,18 +959,6 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "vol": 480,
     "kd": 27,
     "intent": "Transactional"
-   },
-   {
-    "kw": "laphroaig whisky price",
-    "vol": 320,
-    "kd": 10,
-    "intent": "Transactional"
-   },
-   {
-    "kw": "laphroaig scotch",
-    "vol": 210,
-    "kd": 16,
-    "intent": "Commercial"
    }
   ]
  },
@@ -814,16 +991,64 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "intent": "Commercial"
    },
    {
+    "kw": "royal salute 21 year old",
+    "vol": 590,
+    "kd": 9,
+    "intent": "Commercial"
+   },
+   {
     "kw": "royal salute 53",
     "vol": 480,
     "kd": 11,
     "intent": "Commercial"
+   }
+  ]
+ },
+ {
+  "slug": "pol-roger",
+  "brand": "Pol Roger",
+  "primary": {
+   "kw": "pol roger champagne",
+   "vol": 2400,
+   "kd": 22,
+   "intent": "Commercial"
+  },
+  "secondary": [
+   {
+    "kw": "pol roger",
+    "vol": 1300,
+    "kd": 11,
+    "intent": "Commercial"
+   }
+  ]
+ },
+ {
+  "slug": "taittinger",
+  "brand": "Taittinger",
+  "primary": {
+   "kw": "taittinger champagne",
+   "vol": 2400,
+   "kd": 11,
+   "intent": "Commercial"
+  },
+  "secondary": [
+   {
+    "kw": "taittinger",
+    "vol": 1000,
+    "kd": 17,
+    "intent": "Commercial"
    },
    {
-    "kw": "royal salute 21 price",
-    "vol": 320,
-    "kd": 9,
-    "intent": "Transactional"
+    "kw": "taittinger champagne brut reserve",
+    "vol": 50,
+    "kd": 10,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "taittinger brut",
+    "vol": 50,
+    "kd": 6,
+    "intent": "Commercial"
    }
   ]
  },
@@ -838,8 +1063,32 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   },
   "secondary": [
    {
+    "kw": "espolon tequila blanco",
+    "vol": 320,
+    "kd": 10,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "espolon sparkling margarita",
+    "vol": 260,
+    "kd": 10,
+    "intent": "Commercial"
+   },
+   {
     "kw": "tequila espolon",
     "vol": 170,
+    "kd": 13,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "espolon tequila reposado",
+    "vol": 140,
+    "kd": 10,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "espolon reposado tequila",
+    "vol": 140,
     "kd": 13,
     "intent": "Commercial"
    }
@@ -856,15 +1105,33 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   },
   "secondary": [
    {
-    "kw": "martell cognac",
-    "vol": 480,
-    "kd": 15,
-    "intent": "Transactional"
+    "kw": "martell blue swift",
+    "vol": 1900,
+    "kd": 12,
+    "intent": "Commercial"
    },
    {
-    "kw": "cognac martell",
-    "vol": 110,
-    "kd": 14,
+    "kw": "martell swift blue",
+    "vol": 1600,
+    "kd": 11,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "martell vsop",
+    "vol": 880,
+    "kd": 13,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "martell xo",
+    "vol": 880,
+    "kd": 12,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "martell cordon bleu",
+    "vol": 590,
+    "kd": 11,
     "intent": "Commercial"
    }
   ]
@@ -884,6 +1151,30 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "vol": 1900,
     "kd": 17,
     "intent": "Commercial"
+   },
+   {
+    "kw": "casamigos reposado tequila",
+    "vol": 590,
+    "kd": 17,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "reposado casamigos",
+    "vol": 320,
+    "kd": 12,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "casamigos blanco",
+    "vol": 320,
+    "kd": 12,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "casamigos mezcal",
+    "vol": 170,
+    "kd": 11,
+    "intent": "Commercial"
    }
   ]
  },
@@ -898,9 +1189,27 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   },
   "secondary": [
    {
+    "kw": "balvenie 12",
+    "vol": 1000,
+    "kd": 18,
+    "intent": "Transactional"
+   },
+   {
+    "kw": "balvenie doublewood 12",
+    "vol": 880,
+    "kd": 21,
+    "intent": "Commercial"
+   },
+   {
     "kw": "balvenie whisky 12",
     "vol": 720,
     "kd": 10,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "balvenie doublewood",
+    "vol": 390,
+    "kd": 11,
     "intent": "Commercial"
    },
    {
@@ -908,31 +1217,92 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "vol": 320,
     "kd": 15,
     "intent": "Transactional"
-   },
+   }
+  ]
+ },
+ {
+  "slug": "the-dalmore",
+  "brand": "The Dalmore",
+  "primary": {
+   "kw": "dalmore whisky",
+   "vol": 1300,
+   "kd": 13,
+   "intent": "Commercial"
+  },
+  "secondary": [
    {
-    "kw": "balvenie scotch",
-    "vol": 260,
-    "kd": 14,
+    "kw": "dalmore",
+    "vol": 1300,
+    "kd": 20,
     "intent": "Commercial"
    },
    {
-    "kw": "balvenie 21",
+    "kw": "dalmore 18",
+    "vol": 320,
+    "kd": 10,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "dalmore cold stores",
     "vol": 260,
-    "kd": 9,
+    "kd": 19,
+    "intent": "Transactional"
+   },
+   {
+    "kw": "dalmore whiskey",
+    "vol": 170,
+    "kd": 11,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "dalmore single malt",
+    "vol": 140,
+    "kd": 13,
     "intent": "Commercial"
    }
   ]
  },
  {
-  "slug": "pol-roger",
-  "brand": "Pol Roger",
+  "slug": "aberlour",
+  "brand": "Aberlour",
   "primary": {
-   "kw": "pol roger",
+   "kw": "aberlour 12",
    "vol": 1300,
-   "kd": 11,
+   "kd": 10,
    "intent": "Commercial"
   },
-  "secondary": []
+  "secondary": [
+   {
+    "kw": "aberlour",
+    "vol": 1000,
+    "kd": 18,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "aberlour single malt 12",
+    "vol": 880,
+    "kd": 8,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "aberlour whiskey",
+    "vol": 390,
+    "kd": 11,
+    "intent": "Transactional"
+   },
+   {
+    "kw": "aberlour 18",
+    "vol": 320,
+    "kd": 11,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "aberlour whisky",
+    "vol": 320,
+    "kd": 13,
+    "intent": "Transactional"
+   }
+  ]
  },
  {
   "slug": "glendronach",
@@ -961,6 +1331,12 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "vol": 260,
     "kd": 16,
     "intent": "Commercial"
+   },
+   {
+    "kw": "glendronach ode to the dark",
+    "vol": 110,
+    "kd": 7,
+    "intent": "Commercial"
    }
   ]
  },
@@ -978,6 +1354,18 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "kw": "ardbeg whiskey",
     "vol": 140,
     "kd": 11,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "islay whisky ardbeg",
+    "vol": 140,
+    "kd": 17,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "ardbeg whisky ten",
+    "vol": 90,
+    "kd": 17,
     "intent": "Commercial"
    }
   ]
@@ -1013,30 +1401,6 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   ]
  },
  {
-  "slug": "woodford-reserve",
-  "brand": "Woodford Reserve",
-  "primary": {
-   "kw": "woodford reserve bourbon",
-   "vol": 1000,
-   "kd": 12,
-   "intent": "Transactional"
-  },
-  "secondary": [
-   {
-    "kw": "woodford reserve whiskey",
-    "vol": 590,
-    "kd": 16,
-    "intent": "Commercial"
-   },
-   {
-    "kw": "bourbon reserve woodford",
-    "vol": 210,
-    "kd": 14,
-    "intent": "Commercial"
-   }
-  ]
- },
- {
   "slug": "redbreast",
   "brand": "Redbreast",
   "primary": {
@@ -1047,34 +1411,30 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   },
   "secondary": [
    {
+    "kw": "redbreast 12",
+    "vol": 1000,
+    "kd": 25,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "redbreast irish whiskey",
+    "vol": 590,
+    "kd": 11,
+    "intent": "Commercial"
+   },
+   {
     "kw": "redbreast whisky",
     "vol": 110,
     "kd": 14,
     "intent": "Commercial"
+   },
+   {
+    "kw": "redbreast 12 year",
+    "vol": 110,
+    "kd": 22,
+    "intent": "Commercial"
    }
   ]
- },
- {
-  "slug": "taittinger",
-  "brand": "Taittinger",
-  "primary": {
-   "kw": "taittinger",
-   "vol": 1000,
-   "kd": 17,
-   "intent": "Commercial"
-  },
-  "secondary": []
- },
- {
-  "slug": "the-dalmore",
-  "brand": "The Dalmore",
-  "primary": {
-   "kw": "whisky the dalmore",
-   "vol": 720,
-   "kd": 12,
-   "intent": "Commercial"
-  },
-  "secondary": []
  },
  {
   "slug": "laurent-perrier",
@@ -1091,23 +1451,17 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "vol": 1300,
     "kd": 13,
     "intent": "Commercial"
-   }
-  ]
- },
- {
-  "slug": "victoria-bitter",
-  "brand": "Victoria Bitter",
-  "primary": {
-   "kw": "victoria bitter beer",
-   "vol": 720,
-   "kd": 29,
-   "intent": "Transactional"
-  },
-  "secondary": [
+   },
    {
-    "kw": "victoria bitter bottles",
-    "vol": 170,
-    "kd": 9,
+    "kw": "laurent perrier brut",
+    "vol": 320,
+    "kd": 11,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "laurent perrier la cuvee",
+    "vol": 260,
+    "kd": 10,
     "intent": "Commercial"
    }
   ]
@@ -1123,9 +1477,33 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   },
   "secondary": [
    {
+    "kw": "nikka from the barrel",
+    "vol": 1300,
+    "kd": 18,
+    "intent": "Commercial"
+   },
+   {
     "kw": "nikka whisky",
     "vol": 720,
     "kd": 22,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "nikka whisky from the barrel",
+    "vol": 590,
+    "kd": 17,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "black nikka",
+    "vol": 480,
+    "kd": 12,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "nikka coffey grain",
+    "vol": 390,
+    "kd": 13,
     "intent": "Commercial"
    }
   ]
@@ -1159,57 +1537,15 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "intent": "Commercial"
    },
    {
-    "kw": "buy cointreau",
-    "vol": 320,
-    "kd": 10,
-    "intent": "Transactional"
-   },
-   {
-    "kw": "cointreau cost",
-    "vol": 320,
-    "kd": 9,
-    "intent": "Transactional"
-   }
-  ]
- },
- {
-  "slug": "aberlour",
-  "brand": "Aberlour",
-  "primary": {
-   "kw": "aberlour whiskey",
-   "vol": 390,
-   "kd": 11,
-   "intent": "Transactional"
-  },
-  "secondary": [
-   {
-    "kw": "aberlour 18",
-    "vol": 320,
-    "kd": 11,
-    "intent": "Commercial"
-   },
-   {
-    "kw": "aberlour whisky",
-    "vol": 320,
+    "kw": "triple sec cointreau",
+    "vol": 390,
     "kd": 13,
     "intent": "Transactional"
    },
    {
-    "kw": "aberlour malt whiskey",
-    "vol": 260,
-    "kd": 9,
-    "intent": "Commercial"
-   },
-   {
-    "kw": "aberlour scotch",
-    "vol": 210,
-    "kd": 12,
-    "intent": "Commercial"
-   },
-   {
-    "kw": "aberlour single malt whiskey",
-    "vol": 170,
-    "kd": 9,
+    "kw": "buy cointreau",
+    "vol": 320,
+    "kd": 10,
     "intent": "Transactional"
    }
   ]

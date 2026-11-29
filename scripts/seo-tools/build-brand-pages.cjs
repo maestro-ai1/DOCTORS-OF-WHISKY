@@ -27,6 +27,34 @@ const K = fs.readFileSync(BANK, 'utf8').replace(/^﻿/, '').split(/\r?\n/).slice
   .map((k) => ({ ...k, w: k.kw.split(' ') }))
   .filter((k) => new Set(k.w).size === k.w.length);
 
+// WIDE_SECONDARY: also read the live Semrush exports (header-based) so secondaries use recent keywords
+const BANKDIR = path.resolve(ROOT, '..', 'Whisky Keywords Bank');
+for (const f of fs.readdirSync(BANKDIR).filter((x) => /^Live-Semrush.*\.csv$/i.test(x))) {
+  const L = fs.readFileSync(path.join(BANKDIR, f), 'utf8').replace(/^\uFEFF/, '').split(/\r?\n/);
+  const H = parse(L[0]).map((x) => x.toLowerCase());
+  const ki = H.indexOf('keyword'), ii = H.indexOf('intent'), vi = H.indexOf('volume'), di = H.findIndex((x) => x.startsWith('keyword difficulty') || x === 'kd');
+  for (const l of L.slice(1)) {
+    if (!l) continue; const p = parse(l);
+    const k = { kw: p[ki], raw: p[ii], intent: /Transactional/.test(p[ii] || '') ? 'Transactional' : /Commercial/.test(p[ii] || '') ? 'Commercial' : p[ii], vol: +p[vi], kd: p[di] === '' || p[di] == null ? null : +p[di] };
+    if (!k.kw || k.kd == null || k.kd > 29 || !/^(Transactional|Commercial)$/.test(k.intent) || !/^[a-z0-9 ]+$/.test(k.kw) || BLOCK.test(k.kw)) continue;
+    k.w = k.kw.split(' '); if (new Set(k.w).size !== k.w.length) continue;
+    if (!K.some((x) => x.kw === k.kw)) K.push(k);
+  }
+}
+
+// COMPETITOR_GAP: merge the Semrush Keyword Gap export (2026-11-27) when present (fresh keywords, KD <= 29, Transactional/Commercial)
+const GAP = path.join(ROOT, '.image-work', 'recv-gap1.json');
+if (fs.existsSync(GAP)) {
+  const V = (x) => { x = String(x).replace(/,/g, ''); return /K$/i.test(x) ? Math.round(parseFloat(x) * 1000) : +x; };
+  for (const r of JSON.parse(fs.readFileSync(GAP, 'utf8'))) {
+    const kw = (r[1] || '').toLowerCase(); const it = r[2] || '';
+    const intent = /\bT\b/.test(it) ? 'Transactional' : /\bC\b/.test(it) ? 'Commercial' : null;
+    const kd = +r[9];
+    if (!kw || !intent || !(kd <= 29) || !/^[a-z0-9 ]+$/.test(kw) || BLOCK.test(kw)) continue;
+    const k = { kw, raw: it, intent, vol: V(r[8]), kd, w: kw.split(' ') };
+    if (new Set(k.w).size === k.w.length && !K.some((x) => x.kw === kw)) K.push(k);
+  }
+}
 // every primary already owned by another page
 const used = new Set();
 // (product-level primaries do not block a brand hub: the hub takes the brand head term and the product falls back to its own name)
@@ -60,15 +88,17 @@ const EXTRA = {
   'Pol Roger': [{ kw: 'pol roger', raw: 'Commercial', intent: 'Commercial', vol: 1300, kd: 11 }],
   'Captain Morgan': [{ kw: 'captain morgan', raw: 'Commercial', intent: 'Commercial', vol: 5400, kd: 14 }],
 };
-const SKIP = new Set(['Baileys', 'Patron', 'Don Julio', 'Grey Goose', 'Belvedere', 'Smirnoff', 'Absolut', 'Jose Cuervo', 'Lark', 'Absinthe', 'Russian Vodka', 'Vodka Premix', 'Little', 'Penfolds', 'Sheridans', 'Courvoisier']);
+const SKIP = new Set(['Amaro', 'Baileys', 'Patron', 'Don Julio', 'Grey Goose', 'Belvedere', 'Smirnoff', 'Absolut', 'Jose Cuervo', 'Lark', 'Absinthe', 'Russian Vodka', 'Vodka Premix', 'Little', 'Penfolds', 'Sheridans', 'Courvoisier']);
 const by = {};
 for (const p of products) (by[p.brand] ||= []).push(p);
 const slugify = (x) => x.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
+// model keywords stay on their product page: a hub secondary must not be a product primary
+const prodPrim = new Set((map.products || []).map((e) => e.primary && e.primary.kw).filter(Boolean));
 const rows = [];
 for (const [brand, list] of Object.entries(by)) {
   if (SKIP.has(brand) || list.filter((p) => !p.images[0].endsWith(".svg")).length < 3) continue; // hub needs 3+ real-photo products
-  const bt = ({ 'Moet & Chandon': ['moet'] }[brand]) || norm(brand).split(' ').filter((x) => x.length > 2); // the searched head term is just 'moet'
+  const bt = ({ 'Moet & Chandon': ['moet'] }[brand]) || norm(brand).split(' ').filter((x) => x.length > 2 && x !== 'the'); // the searched head term is just 'moet'; 'the' is filler
   if (!bt.length) continue;
   const cand = [...(EXTRA[brand] || []).map((k) => ({ ...k, w: k.kw.split(' ') })), ...K].filter((k) => bt.every((x) => k.w.includes(x)) && k.w.every((x) => bt.includes(x) || MOD.has(x) || /^\d+$/.test(x)));
   { const seenKw = new Set(); for (let i = 0; i < cand.length; i++) { if (seenKw.has(cand[i].kw)) cand.splice(i--, 1); else seenKw.add(cand[i].kw); } } // EXTRA (fresh Semrush) wins over the bank
@@ -83,7 +113,13 @@ for (const [brand, list] of Object.entries(by)) {
   if (I0 && I0.vol >= 5000 && (!primary || I0.vol >= primary.vol * 2.5)) primary = I0;
   if (N[0] && N[0].vol >= 1000 && (!primary || N[0].vol >= primary.vol * 2.5)) primary = N[0]; // brand head term exception
   if (!primary || primary.vol < 300) continue;
-  const rest = best(cand.filter((k) => k.kw !== primary.kw && !used.has(k.kw) && k.vol >= 100)).slice(0, 5);
+  const btS = bt.filter((x) => x !== 'the');
+  const pool = [...cand, ...K.filter((k) => btS.length && btS.every((x) => k.w.includes(x)))];
+  const seenS = new Set();
+  const wide = pool.filter((k) => { if (seenS.has(k.kw)) return false; seenS.add(k.kw); return true; });
+  const JUNK_SEC = /\b(winery|vineyard|ron|gh|booze|liquor|cellar door|tour|tours|jobs|stock price|share price|logo|wikipedia|company|costume|vx|moet an|drink price|champagne moet|reserve woodford)\b|\b(and|a|the|for|of|in)$|^whisky the |^heineken \d$|^(and|drink|the) |champagner|moet at|uisque|(spiced|black) rum kraken$| and (coffee|chandon)|^kraken whiskey/;
+  const rest = best(wide.filter((k) => !JUNK_SEC.test(k.kw) && k.kw !== primary.kw && !used.has(k.kw) && !prodPrim.has(k.kw) && !(brand === 'Chandon' && /moet/.test(k.kw)) && k.vol >= 100 && /^(Transactional|Commercial)$/.test(k.intent))).slice(0, 5);
+  if (rest.length < 3) { const more = best(wide.filter((k) => !JUNK_SEC.test(k.kw) && k.kw !== primary.kw && !used.has(k.kw) && !prodPrim.has(k.kw) && !(brand === 'Chandon' && /moet/.test(k.kw)) && k.vol >= 50 && k.vol < 100 && /^(Transactional|Commercial)$/.test(k.intent))); rest.push(...more.slice(0, 3 - rest.length)); }
   rows.push({ brand, slug: slugify(brand), n: list.length, primary, secondary: rest });
 }
 rows.sort((a, b) => b.primary.vol - a.primary.vol);
