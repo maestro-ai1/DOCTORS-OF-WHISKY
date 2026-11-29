@@ -44,6 +44,7 @@ export function CheckoutForm() {
   const [fallbackWhatsapp, setFallbackWhatsapp] = useState('');
   const [website, setWebsite] = useState(''); // honeypot: hidden from people, filled by bots
 
+  const bottleCount = items.reduce((n, i) => n + i.quantity, 0);
   const currentPayment =
     PAYMENT_METHODS.find((p) => p.id === paymentMethod) || PAYMENT_METHODS[0];
 
@@ -359,7 +360,7 @@ export function CheckoutForm() {
           <div className="lg:col-span-5 flex flex-col justify-between space-y-6 bg-neutral-900/40 p-6 rounded-2xl border border-neutral-800/80">
             <div className="space-y-4">
               <h3 className="font-serif font-bold text-base text-neutral-100 pb-2 border-b border-neutral-800">
-                Order Summary ({items.length} {items.length === 1 ? 'bottle' : 'bottles'})
+                Order Summary ({bottleCount} {bottleCount === 1 ? 'bottle' : 'bottles'})
               </h3>
 
               <div className="max-h-48 overflow-y-auto space-y-2 pr-1">
