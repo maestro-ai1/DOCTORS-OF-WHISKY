@@ -29,6 +29,11 @@ const SEMRUSH = [ // [keyword, volume, kd, intent] read from Semrush AU on 2026-
   ['moet and chandon price', 170, 13, 'Transactional'], ['champagne', 18100, 33, 'Informational'],
 ];
 for (const [k, v, kd, i] of SEMRUSH) info.set(k, { vol: v, kd, intent: i });
+// BRAND_PAGES_LIVE: brand-hub numbers (live Semrush exports and 27-29 Nov gap data) override the older bank rows
+{ const bp = fs.readFileSync(path.join(ROOT, 'lib', 'data', 'brand-pages.ts'), 'utf8');
+  for (const m of bp.matchAll(/"kw": "([^"]+)",\s*"vol": (\d+),\s*"kd": (\d+),\s*"intent": "([^"]+)"/g)) info.set(m[1], { vol: +m[2], kd: +m[3], intent: m[4] }); }
+// Semrush refresh 29 Nov 2026 (Update metrics, AU)
+for (const [k, v, kd, i] of [['limoncello', 18100, 40, 'Transactional'], ['malibu', 12100, 20, 'Transactional'], ['kraken rum', 9900, 32, 'Transactional'], ['frangelico', 8100, 26, 'Transactional'], ['ouzo', 6600, 30, 'Commercial'], ['southern comfort', 6600, 16, 'Informational'], ['gentleman jack', 5400, 28, 'Commercial'], ['pisco', 4400, 17, 'Transactional']]) info.set(k, { vol: v, kd, intent: i });
 
 // ---- crawl the served site ----
 const locs = (x) => [...x.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
