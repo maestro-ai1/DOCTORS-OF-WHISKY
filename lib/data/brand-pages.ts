@@ -315,6 +315,36 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   ]
  },
  {
+  "slug": "kraken",
+  "brand": "Kraken",
+  "primary": {
+   "kw": "kraken rum",
+   "vol": 9900,
+   "kd": 32,
+   "intent": "Transactional"
+  },
+  "secondary": [
+   {
+    "kw": "kraken coffee rum",
+    "vol": 390,
+    "kd": 10,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "kraken premix",
+    "vol": 260,
+    "kd": 10,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "price of kraken rum",
+    "vol": 70,
+    "kd": 10,
+    "intent": "Transactional"
+   }
+  ]
+ },
+ {
   "slug": "kahlua",
   "brand": "Kahlua",
   "primary": {
@@ -461,36 +491,6 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "vol": 2400,
     "kd": 20,
     "intent": "Commercial"
-   }
-  ]
- },
- {
-  "slug": "kraken",
-  "brand": "Kraken",
-  "primary": {
-   "kw": "kraken rum",
-   "vol": 8100,
-   "kd": 24,
-   "intent": "Transactional"
-  },
-  "secondary": [
-   {
-    "kw": "kraken coffee rum",
-    "vol": 390,
-    "kd": 10,
-    "intent": "Commercial"
-   },
-   {
-    "kw": "kraken premix",
-    "vol": 260,
-    "kd": 10,
-    "intent": "Commercial"
-   },
-   {
-    "kw": "price of kraken rum",
-    "vol": 70,
-    "kd": 10,
-    "intent": "Transactional"
    }
   ]
  },

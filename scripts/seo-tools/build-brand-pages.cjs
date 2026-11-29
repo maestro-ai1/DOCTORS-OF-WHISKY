@@ -19,11 +19,14 @@ const home = JSON.parse(fs.readFileSync(path.join(A, 'home-seo.json'), 'utf8'));
 const norm = (x) => x.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
 const MOD = new Set('buy online price prices cost cheap cheapest australia australian au sale order shop delivery deal deals specials best bottle bottles pack the of and 1l 700ml 750ml litre 1 700 750 ml l for gift whisky whiskey vodka gin rum tequila wine beer champagne cognac liqueur scotch bourbon single malt'.split(' '));
 function parse(line) { const o = []; let c = '', q = false; for (let i = 0; i < line.length; i++) { const ch = line[i]; if (q) { if (ch === '"') { if (line[i + 1] === '"') { c += '"'; i++; } else q = false; } else c += ch; } else if (ch === '"') q = true; else if (ch === ',') { o.push(c); c = ''; } else c += ch; } o.push(c); return o; }
-const BLOCK = /\b(bws|liquorland|dan murphy|murphys?|coles|aldi|iga|woolworths|near me|pizza|menu|hotel|recipe|recipes|calories|percentage|alcohol content)\b/;
+const BLOCK = /( and| or| with| for| the| of| to)$|\b(bws|liquorland|dan murphy|murphys?|coles|aldi|iga|woolworths|near me|pizza|menu|hotel|recipe|recipes|calories|percentage|alcohol content)\b/;
+// STALE_KD: keywords whose refreshed Semrush KD (29 Nov 2026) is above 29, so the older bank row no longer qualifies
+const STALE_KD = new Set(['kraken rum', 'ouzo', 'limoncello']);
 const K = fs.readFileSync(BANK, 'utf8').replace(/^﻿/, '').split(/\r?\n/).slice(1).filter(Boolean).map((l) => {
   const p = parse(l);
   return { kw: p[0], raw: p[1], intent: p[2], vol: +p[3], kd: p[4] === '' ? null : +p[4] };
 }).filter((k) => k.kd != null && k.kd <= 29 && /^(Transactional|Commercial)$/.test(k.intent) && /^[a-z0-9 ]+$/.test(k.kw) && !BLOCK.test(k.kw))
+  .filter((k) => !STALE_KD.has(k.kw))
   .map((k) => ({ ...k, w: k.kw.split(' ') }))
   .filter((k) => new Set(k.w).size === k.w.length);
 
@@ -86,6 +89,8 @@ const EXTRA = {
   Mumm: [{ kw: 'mumm champagne', raw: 'Informational', intent: 'Informational', vol: 9900, kd: 19 }],
   'Canadian Club': [{ kw: 'canadian club', raw: 'Informational', intent: 'Informational', vol: 14800, kd: 20 }],
   Glenlivet: [{ kw: 'glenlivet', raw: 'Navigational', intent: 'Navigational', vol: 2900, kd: 22 }],
+  // Kraken: live hub since Oct. Refreshed 29 Nov 2026: 9,900 / KD 32 (just over 29). Kept to avoid a dead URL; owner decision pending.
+  Kraken: [{ kw: 'kraken rum', raw: 'Transactional', intent: 'Transactional', vol: 9900, kd: 32 }],
   Taittinger: [{ kw: 'taittinger', raw: 'Commercial', intent: 'Commercial', vol: 1000, kd: 17 }],
   'Pol Roger': [{ kw: 'pol roger', raw: 'Commercial', intent: 'Commercial', vol: 1300, kd: 11 }],
   'Captain Morgan': [{ kw: 'captain morgan', raw: 'Commercial', intent: 'Commercial', vol: 5400, kd: 14 }],
