@@ -123,3 +123,6 @@ Product pages: start with brands that have hubs (Glenfiddich, Macallan, Johnnie 
 
 ## 2026-11-29 (gap batch)
 Next GSC top-5 when quota allows: /brands/beefeater/, /brands/fortaleza/, /shop/whisky/monkey-shoulder-batch-27-blended-malt-scotch-whisky-700ml/ (check slug), /brands/malibu/, /brands/jagermeister/. IndexNow sent for 865 URLs.
+
+## 2026-11-29
+GSC requests done by the owner in the morning; next session 2026-11-30 (top-5 from the lists above).
