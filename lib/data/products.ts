@@ -48945,7 +48945,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "champagne",
     "subCategory": "Champagne",
     "country": "",
-    "price": 113.99,
+    "price": 107.49,
     "abv": "",
     "size": "750ml",
     "images": [
@@ -49026,7 +49026,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "champagne",
     "subCategory": "Champagne",
     "country": "",
-    "price": 124.99,
+    "price": 117.49,
     "abv": "",
     "size": "750ml",
     "images": [
@@ -49188,7 +49188,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "champagne",
     "subCategory": "Champagne",
     "country": "",
-    "price": 103.99,
+    "price": 97.99,
     "abv": "",
     "size": "750ml",
     "images": [
@@ -49513,7 +49513,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "champagne",
     "subCategory": "Champagne",
     "country": "",
-    "price": 107.99,
+    "price": 101.99,
     "abv": "",
     "size": "750ml",
     "images": [
@@ -50018,7 +50018,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "champagne",
     "subCategory": "Champagne",
     "country": "",
-    "price": 102.99,
+    "price": 96.99,
     "abv": "",
     "size": "750ml",
     "images": [
@@ -50685,7 +50685,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "irish-whiskey",
     "subCategory": "Irish Whiskey",
     "country": "",
-    "price": 58.99,
+    "price": 55.49,
     "abv": "",
     "size": "700mL",
     "images": [
@@ -51286,7 +51286,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "australian-whisky",
     "subCategory": "Australian Whisky",
     "country": "",
-    "price": 79.99,
+    "price": 76.99,
     "abv": "",
     "size": "700ml",
     "images": [
@@ -51942,7 +51942,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "white-tequila",
     "subCategory": "White Tequila",
     "country": "",
-    "price": 86.99,
+    "price": 81.99,
     "abv": "",
     "size": "700ml",
     "images": [
@@ -52024,7 +52024,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "gold-tequila",
     "subCategory": "Gold Tequila",
     "country": "",
-    "price": 98.99,
+    "price": 92.99,
     "abv": "",
     "size": "700ml",
     "images": [
@@ -52442,7 +52442,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "orange-liqueur",
     "subCategory": "Orange Liqueur",
     "country": "",
-    "price": 75.99,
+    "price": 71.49,
     "abv": "",
     "size": "700ml",
     "images": [
@@ -52527,7 +52527,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "orange-liqueur",
     "subCategory": "Orange Liqueur",
     "country": "",
-    "price": 102.99,
+    "price": 96.99,
     "abv": "",
     "size": "1L",
     "images": [
@@ -52611,7 +52611,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "coffee-liqueur",
     "subCategory": "Coffee Liqueur",
     "country": "",
-    "price": 60.99,
+    "price": 57.49,
     "abv": "",
     "size": "1L",
     "images": [
@@ -52695,7 +52695,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "spiced-rum",
     "subCategory": "Spiced Rum",
     "country": "",
-    "price": 69.99,
+    "price": 65.49,
     "abv": "",
     "size": "700ml",
     "images": [
@@ -53375,7 +53375,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "liqueur",
     "subCategory": "Liqueurs",
     "country": "",
-    "price": 60.99,
+    "price": 57.49,
     "abv": "",
     "size": "700ml",
     "images": [
@@ -53645,7 +53645,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "rum",
     "subCategory": "Rum",
     "country": "",
-    "price": 43.99,
+    "price": 40.99,
     "abv": "",
     "size": "700ml",
     "images": [
@@ -54884,7 +54884,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "gin",
     "subCategory": "Gin",
     "country": "",
-    "price": 69.99,
+    "price": 65.49,
     "abv": "",
     "size": "700ml",
     "images": [
@@ -55319,7 +55319,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "scotch-whisky",
     "subCategory": "Scotch Whisky",
     "country": "",
-    "price": 88.99,
+    "price": 83.99,
     "age": "12 Years",
     "abv": "",
     "size": "700ml",
@@ -55589,7 +55589,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "scotch-whisky",
     "subCategory": "Scotch Whisky",
     "country": "",
-    "price": 68.99,
+    "price": 64.49,
     "abv": "",
     "size": "700ml",
     "images": [
@@ -56538,7 +56538,7 @@ export const PRODUCTS: Product[] = [
     "subCategorySlug": "gin",
     "subCategory": "Gin",
     "country": "",
-    "price": 59.99,
+    "price": 56.49,
     "abv": "",
     "size": "700ml",
     "images": [
