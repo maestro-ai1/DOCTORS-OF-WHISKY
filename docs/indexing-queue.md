@@ -116,3 +116,7 @@ Product pages: start with brands that have hubs (Glenfiddich, Macallan, Johnnie 
 ## 2026-11-28 session
 - Batch 1 pushed (d0608de). Google Search Console in the built-in pane was signed out (landing page), so no Google requests were made; IndexNow sent to Bing/Yandex for all URLs.
 - **Priority queue when GSC is signed in again (new or re-keyed pages):** /brands/fireball/ (fireball 14,800), /brands/mumm/ (mumm champagne 9,900), /shop/other/collection/soju/ (soju 22,200), /brands/chandon/ (chandon 8,100), /brands/bacardi/ (bacardi 6,600), /brands/wild-turkey/ (wild turkey 5,400), /brands/hibiki/ (hibiki 3,600), /shop/spirit/collection/orange-liqueur/ (triple sec 9,900). Then the earlier queue above (skip URLs already indexed).
+
+## 2026-11-29 session
+- Requested in Google today (quota then exhausted): /brands/fireball/, /brands/mumm/, /shop/other/collection/soju/ (soju was already indexed, re-requested after the new primary).
+- **Next session, in this order:** /brands/chandon/ (already indexed, refresh), /brands/bacardi/, /brands/wild-turkey/, /brands/hibiki/, /shop/spirit/collection/orange-liqueur/, then the new hubs from batch 2: /brands/jagermeister/ (12,100), /brands/malibu/ (12,100), /brands/chartreuse/ (9,900), /brands/canadian-club/ (14,800), /brands/glenlivet/, /brands/roku/.

@@ -160,6 +160,11 @@ for (const p of products) sameBrandCount[p.brand] = (sameBrandCount[p.brand] || 
 
 // one keyword = one URL: product primaries must be unique and must not take a landing-page keyword
 const OWNED = new Set(['absolut vodka', 'buy absolut vodka', 'buy tequila online', 'smirnoff liquor', 'gin gifts australia', 'whisky gift pack', 'whisky sale']);
+// HUB_PRIMARIES: a brand hub's primary keyword belongs to the hub, so a product named exactly like the brand gets a longer unique primary
+try {
+  const bp = fs.readFileSync(new URL('../lib/data/brand-pages.ts', import.meta.url), 'utf8');
+  for (const m of bp.matchAll(/"primary": \{\s*"kw": "([^"]+)"/g)) OWNED.add(m[1]);
+} catch {}
 const usedPrimary = new Set(OWNED);
 for (const p of products) {
   const sub = subBySlug[p.subCategorySlug];

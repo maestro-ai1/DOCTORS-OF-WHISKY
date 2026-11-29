@@ -5,7 +5,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "scotch-whisky",
     "name": "Scotch Whisky",
     "category": "whisky",
-    "description": "Buy Scotch Whisky online in Australia: 91 bottles from Macallan and Laphroaig, $6.99 to $14,999.99 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Buy Scotch Whisky online in Australia: 94 bottles from Macallan and Laphroaig, $6.99 to $14,999.99 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/scotch-whisky/macallan--tds-macallan-12-sherry-oak-new.jpg",
     "primaryKeyword": "scotch whisky",
     "secondaryKeywords": [
@@ -36,7 +36,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       },
       {
         "question": "Which scotch whisky brands do you sell?",
-        "answer": "Our scotch whisky range includes Macallan (25), Laphroaig (11), Royal Salute (10), GlenDronach (6), Glenfiddich (6), Johnnie Walker (4), Chivas Regal (3) and Glenmorangie (3). Open any brand or bottle for size, strength and price."
+        "answer": "Our scotch whisky range includes Macallan (25), Laphroaig (11), Royal Salute (10), GlenDronach (6), Glenfiddich (6), Glenlivet (5), Johnnie Walker (4) and Chivas Regal (3). Open any brand or bottle for size, strength and price."
       },
       {
         "question": "What is scotch whisky?",
@@ -52,7 +52,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Scotch whisky is whisky made in Scotland from malted barley and other cereals, distilled and matured in oak casks for at least three years under the Scotch Whisky Regulations 2009. Doctors of Whisky lists 91 scotch whisky bottles across 19 brands, including Macallan, Laphroaig, Royal Salute and GlenDronach, priced from $6.99 to $14,999.99 AUD.",
+      "Scotch whisky is whisky made in Scotland from malted barley and other cereals, distilled and matured in oak casks for at least three years under the Scotch Whisky Regulations 2009. Doctors of Whisky lists 94 scotch whisky bottles across 19 brands, including Macallan, Laphroaig, Royal Salute and GlenDronach, priced from $6.99 to $14,999.99 AUD.",
       "The Macallan is a Speyside single malt distillery in Craigellachie, Scotland, licensed in 1824 and known for maturing its whisky in sherry-seasoned oak casks. Laphroaig is an Islay single malt distillery, founded in 1815 and famous for its peat-smoke and seaweed character. Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball.",
       "To buy scotch whisky online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ],
@@ -161,7 +161,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "rye-whiskey",
     "name": "Rye Whiskey",
     "category": "whisky",
-    "description": "Whiskey & Rye: 12 Rye Whiskey bottles from Redwood, Crown Royal and Elijah Craig, $69.99 to $475 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Whiskey & Rye: 16 Rye Whiskey bottles from Canadian Club, Redwood and Crown Royal, $53.99 to $475 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/rye-whiskey/rye-whiskey--tds-elijah-craig-rye.jpg",
     "primaryKeyword": "whiskey & rye",
     "secondaryKeywords": [
@@ -184,7 +184,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "faqs": [
       {
         "question": "How much does rye whiskey cost in Australia?",
-        "answer": "Rye Whiskey at Doctors of Whisky ranges from $69.99 AUD (Elijah Craig Rye Whiskey) to $475 AUD (Sazerac Rye Whiskey). Paying with Bitcoin or USDT takes 12% off, and orders of $500 AUD or more ship free."
+        "answer": "Rye Whiskey at Doctors of Whisky ranges from $53.99 AUD (Canadian Club 1858 Whisky) to $475 AUD (Sazerac Rye Whiskey). Paying with Bitcoin or USDT takes 12% off, and orders of $500 AUD or more ship free."
       },
       {
         "question": "Where can I buy rye whiskey online in Australia?",
@@ -192,7 +192,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       },
       {
         "question": "Which rye whiskey brands do you sell?",
-        "answer": "Our rye whiskey range includes Redwood (2), Crown Royal (2), Elijah Craig (1), High (1), Jack Daniels (1), Michters (1), Pikesville (1) and Sagamore (1). Open any brand or bottle for size, strength and price."
+        "answer": "Our rye whiskey range includes Canadian Club (4), Redwood (2), Crown Royal (2), Elijah Craig (1), High (1), Jack Daniels (1), Michters (1) and Pikesville (1). Open any brand or bottle for size, strength and price."
       },
       {
         "question": "What is rye whiskey?",
@@ -208,7 +208,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Rye whiskey is American whiskey made from a mash of at least 51% rye grain, giving a spicier, drier profile than bourbon. Doctors of Whisky lists 12 rye whiskey bottles across 10 brands, including Redwood, Crown Royal, Elijah Craig and High, priced from $69.99 to $475 AUD.",
+      "Rye whiskey is American whiskey made from a mash of at least 51% rye grain, giving a spicier, drier profile than bourbon. Doctors of Whisky lists 16 rye whiskey bottles across 11 brands, including Canadian Club, Redwood, Crown Royal and Elijah Craig, priced from $53.99 to $475 AUD.",
       "Rye is the traditional base for the Manhattan and Sazerac, and also sips well neat or over a large cube.",
       "To buy rye whiskey online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ],
@@ -1433,7 +1433,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "gin",
     "name": "Gin",
     "category": "spirit",
-    "description": "Buy Gin Online: 10 Gin bottles from Gordons, Hendricks and Bombay, $55 to $155 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Buy Gin Online: 13 Gin bottles from Roku, Gordons and Hendricks, $55 to $155 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/gin/gin--tds-bombay-sapphire-be97ac0d-3a44-4d13-b66c-ecd440264060.jpg",
     "primaryKeyword": "buy gin online",
     "secondaryKeywords": [
@@ -1464,7 +1464,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       },
       {
         "question": "Which gin brands do you sell?",
-        "answer": "Our gin range includes Gordons (2), Hendricks (2), Bombay (1), Def (1), Ghost (1), Hickson (1), Malfy (1) and Tanqueray (1). Open any brand or bottle for size, strength and price."
+        "answer": "Our gin range includes Roku (3), Gordons (2), Hendricks (2), Bombay (1), Def (1), Ghost (1), Hickson (1) and Malfy (1). Open any brand or bottle for size, strength and price."
       },
       {
         "question": "What is gin?",
@@ -1480,7 +1480,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Gin is a spirit flavoured mainly with juniper berries alongside other botanicals such as coriander, citrus peel and angelica. Doctors of Whisky lists 10 gin bottles across 8 brands, including Gordons, Hendricks, Bombay and Def, priced from $55 to $155 AUD.",
+      "Gin is a spirit flavoured mainly with juniper berries alongside other botanicals such as coriander, citrus peel and angelica. Doctors of Whisky lists 13 gin bottles across 9 brands, including Roku, Gordons, Hendricks and Bombay, priced from $55 to $155 AUD.",
       "Serve gin with tonic and a citrus twist, or in a martini, Negroni or Gimlet.",
       "To buy gin online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ],
@@ -1749,7 +1749,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "coffee-liqueur",
     "name": "Coffee Liqueur",
     "category": "spirit",
-    "description": "Kahlua Liquor: 11 Coffee Liqueur bottles from Patron, Kahlua and Sheridans, $34.99 to $85 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Kahlua Liquor: 12 Coffee Liqueur bottles from Patron, Kahlua and Sheridans, $34.99 to $85 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/coffee-liqueur/coffee-liqueur--tds-avion-espresso-tequila.jpg",
     "primaryKeyword": "kahlua liquor",
     "secondaryKeywords": [
@@ -1780,7 +1780,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       },
       {
         "question": "Which coffee liqueur brands do you sell?",
-        "answer": "Our coffee liqueur range includes Patron (4), Kahlua (3), Sheridans (3) and Avion (1). Open any brand or bottle for size, strength and price."
+        "answer": "Our coffee liqueur range includes Patron (4), Kahlua (3), Sheridans (3), Avion (1) and Jagermeister (1). Open any brand or bottle for size, strength and price."
       },
       {
         "question": "What is coffee liqueur?",
@@ -1796,7 +1796,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Coffee liqueur combines coffee flavour with sugar and spirit; Kahlúa is the best-known example. Doctors of Whisky lists 11 coffee liqueur bottles across 4 brands, including Patron, Kahlua, Sheridans and Avion, priced from $34.99 to $85 AUD.",
+      "Coffee liqueur combines coffee flavour with sugar and spirit; Kahlúa is the best-known example. Doctors of Whisky lists 12 coffee liqueur bottles across 5 brands, including Patron, Kahlua, Sheridans and Avion, priced from $34.99 to $85 AUD.",
       "Patrón is a premium tequila made in Jalisco, Mexico from 100% Weber blue agave. Use coffee liqueur in an espresso martini or White Russian, or pour it over ice cream.",
       "To buy coffee liqueur online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ],
@@ -1987,7 +1987,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "amaro",
     "name": "Amaro",
     "category": "spirit",
-    "description": "Jagermeister Price: 10 Amaro bottles from Amaro, Chartreuse and Caffo, $50 to $580 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Jagermeister Price: 13 Amaro bottles from Chartreuse, Amaro and Caffo, $50 to $580 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/amaro/amaro--tds-amaro-averna.jpg",
     "primaryKeyword": "jagermeister price",
     "secondaryKeywords": [
@@ -2018,7 +2018,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       },
       {
         "question": "Which amaro brands do you sell?",
-        "answer": "Our amaro range includes Amaro (3), Chartreuse (1), Caffo (1), Cocchi (1), Fernet (1), Lark (1), Lucano (1) and Vecchio (1). Open any brand or bottle for size, strength and price."
+        "answer": "Our amaro range includes Chartreuse (4), Amaro (3), Caffo (1), Cocchi (1), Fernet (1), Lark (1), Lucano (1) and Vecchio (1). Open any brand or bottle for size, strength and price."
       },
       {
         "question": "What is amaro?",
@@ -2034,7 +2034,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Amaro is an Italian bittersweet herbal liqueur, traditionally sipped after a meal; Aperol and Campari belong to the wider Italian bitter family. Doctors of Whisky lists 10 amaro bottles across 8 brands, including Amaro, Chartreuse, Caffo and Cocchi, priced from $50 to $580 AUD.",
+      "Amaro is an Italian bittersweet herbal liqueur, traditionally sipped after a meal; Aperol and Campari belong to the wider Italian bitter family. Doctors of Whisky lists 13 amaro bottles across 8 brands, including Chartreuse, Amaro, Caffo and Cocchi, priced from $50 to $580 AUD.",
       "Sip amaro neat or over ice, or lengthen bitters such as Aperol and Campari with prosecco or soda.",
       "To buy amaro online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ],
@@ -3567,7 +3567,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "rum",
     "name": "Rum",
     "category": "spirit",
-    "description": "Malibu Rum Liquor: 2 Rum bottles from Malibu, $35.99 to $49.99 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Malibu Rum Liquor: 5 Rum bottles from Malibu, $35.99 to $85.99 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/rum/malibu-caribbean-rum-with-pineapple-liqueur.jpg",
     "primaryKeyword": "malibu rum liquor",
     "secondaryKeywords": [
@@ -3612,7 +3612,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "faqs": [
       {
         "question": "How much does rum cost in Australia?",
-        "answer": "Rum at Doctors of Whisky ranges from $35.99 AUD (Malibu Caribbean Rum With Coconut Liqueur) to $49.99 AUD (Malibu Caribbean Rum With Pineapple Liqueur). Paying with Bitcoin or USDT takes 12% off, and orders of $500 AUD or more ship free."
+        "answer": "Rum at Doctors of Whisky ranges from $35.99 AUD (Malibu Caribbean Rum With Coconut Liqueur) to $85.99 AUD (Malibu Coconut Rum Liqueur 1L). Paying with Bitcoin or USDT takes 12% off, and orders of $500 AUD or more ship free."
       },
       {
         "question": "Where can I buy rum online in Australia?",
@@ -3620,7 +3620,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       },
       {
         "question": "Which rum bottles do you stock?",
-        "answer": "Our rum range includes Malibu (2). Open any brand or bottle for size, strength and price."
+        "answer": "Our rum range includes Malibu (5). Open any brand or bottle for size, strength and price."
       },
       {
         "question": "What is rum?",
@@ -3636,7 +3636,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Rum is a spirit distilled from sugarcane juice or molasses. Doctors of Whisky lists 2 rum bottles across 1 brand, including Malibu, priced from $35.99 to $49.99 AUD.",
+      "Rum is a spirit distilled from sugarcane juice or molasses. Doctors of Whisky lists 5 rum bottles across 1 brand, including Malibu, priced from $35.99 to $85.99 AUD.",
       "Serve rum neat or over ice, or use it in a mojito, daiquiri or rum and cola.",
       "To buy rum online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ]
@@ -3727,7 +3727,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "liqueur",
     "name": "Liqueurs",
     "category": "spirit",
-    "description": "Kahlua Liqueur Price: 5 Liqueurs bottles from Wet Pussy and Licor 43, $20.99 to $54.99 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Kahlua Liqueur Price: 13 Liqueurs bottles from Wet Pussy, Licor 43 and Jagermeister, $20.99 to $96.99 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/liqueur/licor-43-spanish-liqueur.jpg",
     "primaryKeyword": "kahlua liqueur price",
     "secondaryKeywords": [
@@ -3772,7 +3772,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "faqs": [
       {
         "question": "How much does liqueurs cost in Australia?",
-        "answer": "Liqueurs at Doctors of Whisky ranges from $20.99 AUD (Sour Puss Apple Blended Liqueur) to $54.99 AUD (Licor 43 Spanish Liqueur). Paying with Bitcoin or USDT takes 12% off, and orders of $500 AUD or more ship free."
+        "answer": "Liqueurs at Doctors of Whisky ranges from $20.99 AUD (Sour Puss Apple Blended Liqueur) to $96.99 AUD (Jagermeister Herbal Liqueur 1L). Paying with Bitcoin or USDT takes 12% off, and orders of $500 AUD or more ship free."
       },
       {
         "question": "Where can I buy limoncello liqueur in Australia?",
@@ -3780,7 +3780,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       },
       {
         "question": "Which liqueurs brands do you sell?",
-        "answer": "Our liqueurs range includes Wet Pussy (3) and Licor 43 (2). Open any brand or bottle for size, strength and price."
+        "answer": "Our liqueurs range includes Wet Pussy (3), Licor 43 (2), Jagermeister (2), Southern Comfort (2), Frangelico (1), Disaronno (1), Drambuie (1) and St Germain (1). Open any brand or bottle for size, strength and price."
       },
       {
         "question": "What is liqueurs?",
@@ -3796,7 +3796,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Liqueurs are sweetened spirits flavoured with fruit, herbs, spices, cream or other ingredients. Doctors of Whisky lists 5 liqueurs bottles across 2 brands, including Wet Pussy and Licor 43, priced from $20.99 to $54.99 AUD.",
+      "Liqueurs are sweetened spirits flavoured with fruit, herbs, spices, cream or other ingredients. Doctors of Whisky lists 13 liqueurs bottles across 8 brands, including Wet Pussy, Licor 43, Jagermeister and Southern Comfort, priced from $20.99 to $96.99 AUD.",
       "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient.",
       "To buy liqueurs online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ]

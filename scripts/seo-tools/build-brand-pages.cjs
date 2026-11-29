@@ -84,6 +84,8 @@ const EXTRA = {
   Bacardi: [{ kw: 'bacardi', raw: 'Navigational', intent: 'Navigational', vol: 6600, kd: 26 }],
   Chandon: [{ kw: 'chandon', raw: 'Transactional', intent: 'Transactional', vol: 8100, kd: 28 }],
   Mumm: [{ kw: 'mumm champagne', raw: 'Informational', intent: 'Informational', vol: 9900, kd: 19 }],
+  'Canadian Club': [{ kw: 'canadian club', raw: 'Informational', intent: 'Informational', vol: 14800, kd: 20 }],
+  Glenlivet: [{ kw: 'glenlivet', raw: 'Navigational', intent: 'Navigational', vol: 2900, kd: 22 }],
   Taittinger: [{ kw: 'taittinger', raw: 'Commercial', intent: 'Commercial', vol: 1000, kd: 17 }],
   'Pol Roger': [{ kw: 'pol roger', raw: 'Commercial', intent: 'Commercial', vol: 1300, kd: 11 }],
   'Captain Morgan': [{ kw: 'captain morgan', raw: 'Commercial', intent: 'Commercial', vol: 5400, kd: 14 }],
@@ -117,7 +119,7 @@ for (const [brand, list] of Object.entries(by)) {
   const pool = [...cand, ...K.filter((k) => btS.length && btS.every((x) => k.w.includes(x)))];
   const seenS = new Set();
   const wide = pool.filter((k) => { if (seenS.has(k.kw)) return false; seenS.add(k.kw); return true; });
-  const JUNK_SEC = /\b(winery|vineyard|ron|gh|booze|liquor|cellar door|tour|tours|jobs|stock price|share price|logo|wikipedia|company|costume|vx|moet an|drink price|champagne moet|reserve woodford)\b|\b(and|a|the|for|of|in)$|^whisky the |^heineken \d$|^(and|drink|the) |champagner|moet at|uisque|(spiced|black) rum kraken$| and (coffee|chandon)|^kraken whiskey/;
+  const JUNK_SEC = /\b(winery|vineyard|ron|gh|booze|liquor|cellar door|tour|tours|jobs|stock price|share price|logo|wikipedia|company|costume|vx|moet an|drink price|champagne moet|reserve woodford)\b|\b(and|a|the|for|of|in)$|^whisky the |^heineken \d$|^(and|drink|the) |champagner|moet at|uisque|(spiced|black) rum kraken$| and (coffee|chandon)|^kraken whiskey|alkohol|alcohol volume|chartreuse wine|alcohol$/;
   const rest = best(wide.filter((k) => !JUNK_SEC.test(k.kw) && k.kw !== primary.kw && !used.has(k.kw) && !prodPrim.has(k.kw) && !(brand === 'Chandon' && /moet/.test(k.kw)) && k.vol >= 100 && /^(Transactional|Commercial)$/.test(k.intent))).slice(0, 5);
   if (rest.length < 3) { const more = best(wide.filter((k) => !JUNK_SEC.test(k.kw) && k.kw !== primary.kw && !used.has(k.kw) && !prodPrim.has(k.kw) && !(brand === 'Chandon' && /moet/.test(k.kw)) && k.vol >= 50 && k.vol < 100 && /^(Transactional|Commercial)$/.test(k.intent))); rest.push(...more.slice(0, 3 - rest.length)); }
   rows.push({ brand, slug: slugify(brand), n: list.length, primary, secondary: rest });

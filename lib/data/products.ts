@@ -44445,7 +44445,7 @@ export const PRODUCTS: Product[] = [
       "bambu rum"
     ],
     "longDescription": [
-      "Malibu Caribbean Rum With Coconut Liqueur sits in our rum range, alongside 1 other Malibu bottle. If you are searching for coconut malibu rum, this is the listing, with price, size and insured delivery shown above. Rum is a spirit distilled from sugarcane juice or molasses.",
+      "Malibu Caribbean Rum With Coconut Liqueur sits in our rum range, alongside 4 other Malibu bottles. If you are searching for coconut malibu rum, this is the listing, with price, size and insured delivery shown above. Rum is a spirit distilled from sugarcane juice or molasses.",
       "Serve rum neat or over ice, or use it in a mojito, daiquiri or rum and cola. Malibu Caribbean Rum With Coconut Liqueur is sold in a 750ml format.",
       "Buy Malibu Caribbean Rum With Coconut Liqueur online in Australia for $35.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
     ],
@@ -53365,6 +53365,2220 @@ export const PRODUCTS: Product[] = [
       "Mumm Tasmania Brut Prestige NV is $46.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
     ],
     "h1": "Mumm Tasmania Brut Prestige NV"
+  },
+  {
+    "id": "prod-jagermeister-herbal-liqueur",
+    "slug": "jagermeister-herbal-liqueur",
+    "name": "Jagermeister Herbal Liqueur",
+    "brand": "Jagermeister",
+    "category": "spirit",
+    "subCategorySlug": "liqueur",
+    "subCategory": "Liqueurs",
+    "country": "",
+    "price": 60.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/liqueur/jagermeister-herbal-liqueur.jpg"
+    ],
+    "description": "Jagermeister Herbal Liqueur (700ml) is a liqueurs from Jagermeister. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-JAGERMEISTERHERBALLIQUEU",
+    "primaryKeyword": "jagermeister herbal liqueur",
+    "secondaryKeywords": [
+      "jagermeister cost",
+      "jagermeister 700ml",
+      "jagermeister australia",
+      "price jagermeister",
+      "buy jagermeister",
+      "coffee liqueur",
+      "orange liqueur",
+      "germain liqueur",
+      "liqueurs",
+      "hazelnut liqueur",
+      "kahlua coffee liqueur",
+      "banana liqueur",
+      "sour apple liqueur",
+      "peach liqueur",
+      "baileys irish cream liqueur 1 litre"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Jagermeister Herbal Liqueur cost in Australia?",
+        "answer": "Jagermeister Herbal Liqueur is priced at $60.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy buy jagermeister online in Australia?",
+        "answer": "You can buy Jagermeister Herbal Liqueur from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Jagermeister Herbal Liqueur?",
+        "answer": "Jagermeister Herbal Liqueur is sold in a 700ml format. It is a liqueurs. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Jagermeister Herbal Liqueur?",
+        "answer": "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient."
+      },
+      {
+        "question": "Is Jagermeister Herbal Liqueur a good gift?",
+        "answer": "A liqueur is a thoughtful gift for anyone who likes after-dinner drinks and cocktails. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Jagermeister Herbal Liqueur",
+    "metaDescription": "Buy Jagermeister Herbal Liqueur (700ml) online in Australia for $60.99 AUD. Liqueurs from Jagermeister. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "baileys liqueur 1l",
+      "cream liqueur",
+      "orange flavoured liqueur",
+      "whiskey liqueur",
+      "cream liqueur liqueurs",
+      "disaronno amaretto liqueur",
+      "ginger liqueur",
+      "kahlua liqueur coffee",
+      "caramel liqueur",
+      "blood orange liqueur",
+      "liqueur coffee",
+      "best limoncello liqueur",
+      "chartreuse green liqueur",
+      "bols curacao liqueur",
+      "chocolate mint liqueur",
+      "whisky liqueur",
+      "amarula cream liqueur",
+      "amaretto disaronno liqueur",
+      "aperitif liqueur",
+      "blue coloured liqueur"
+    ],
+    "longDescription": [
+      "Jagermeister Herbal Liqueur is Jagermeister’s expression in this style. Liqueurs are sweetened spirits flavoured with fruit, herbs, spices, cream or other ingredients.",
+      "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient. Jagermeister Herbal Liqueur is sold in a 700ml format.",
+      "Jagermeister Herbal Liqueur is $60.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Jagermeister Herbal Liqueur"
+  },
+  {
+    "id": "prod-jagermeister-herbal-liqueur-1l",
+    "slug": "jagermeister-herbal-liqueur-1l",
+    "name": "Jagermeister Herbal Liqueur 1L",
+    "brand": "Jagermeister",
+    "category": "spirit",
+    "subCategorySlug": "liqueur",
+    "subCategory": "Liqueurs",
+    "country": "",
+    "price": 96.99,
+    "abv": "",
+    "size": "1L",
+    "images": [
+      "/images/products/liqueur/jagermeister-herbal-liqueur-1l.jpg"
+    ],
+    "description": "Jagermeister Herbal Liqueur 1L is a liqueurs from Jagermeister. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-JAGERMEISTERHERBALLIQUEU",
+    "primaryKeyword": "jagermeister herbal liqueur 1l",
+    "secondaryKeywords": [
+      "jagermeister cost",
+      "jagermeister australia",
+      "price jagermeister",
+      "buy jagermeister",
+      "coffee liqueur",
+      "orange liqueur",
+      "germain liqueur",
+      "liqueurs",
+      "hazelnut liqueur",
+      "kahlua coffee liqueur",
+      "banana liqueur",
+      "sour apple liqueur",
+      "peach liqueur",
+      "baileys irish cream liqueur 1 litre",
+      "baileys liqueur 1l"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Jagermeister Herbal Liqueur 1L cost in Australia?",
+        "answer": "Jagermeister Herbal Liqueur 1L is priced at $96.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy jagermeister herbal liqueur 1l online in Australia?",
+        "answer": "You can buy Jagermeister Herbal Liqueur 1L from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Jagermeister Herbal Liqueur 1L?",
+        "answer": "Jagermeister Herbal Liqueur 1L is sold in a 1L format. It is a liqueurs. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Jagermeister Herbal Liqueur 1L?",
+        "answer": "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient."
+      },
+      {
+        "question": "Is Jagermeister Herbal Liqueur 1L a good gift?",
+        "answer": "A liqueur is a thoughtful gift for anyone who likes after-dinner drinks and cocktails. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Jagermeister Herbal Liqueur 1L",
+    "metaDescription": "Buy Jagermeister Herbal Liqueur 1L online in Australia for $96.99 AUD. Liqueurs from Jagermeister. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "cream liqueur",
+      "orange flavoured liqueur",
+      "whiskey liqueur",
+      "cream liqueur liqueurs",
+      "disaronno amaretto liqueur",
+      "ginger liqueur",
+      "kahlua liqueur coffee",
+      "caramel liqueur",
+      "blood orange liqueur",
+      "liqueur coffee",
+      "best limoncello liqueur",
+      "chartreuse green liqueur",
+      "bols curacao liqueur",
+      "chocolate mint liqueur",
+      "whisky liqueur",
+      "amarula cream liqueur",
+      "amaretto disaronno liqueur",
+      "aperitif liqueur",
+      "blue coloured liqueur",
+      "strawberry and cream liqueur"
+    ],
+    "longDescription": [
+      "Jagermeister Herbal Liqueur 1L is Jagermeister’s expression in this style. Liqueurs are sweetened spirits flavoured with fruit, herbs, spices, cream or other ingredients.",
+      "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient. Jagermeister Herbal Liqueur 1L is sold in a 1L format.",
+      "Jagermeister Herbal Liqueur 1L is $96.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Jagermeister Herbal Liqueur 1L"
+  },
+  {
+    "id": "prod-jagermeister-cold-brew-coffee-liqueur-1l",
+    "slug": "jagermeister-cold-brew-coffee-liqueur-1l",
+    "name": "Jagermeister Cold Brew Coffee Liqueur 1L",
+    "brand": "Jagermeister",
+    "category": "spirit",
+    "subCategorySlug": "coffee-liqueur",
+    "subCategory": "Coffee Liqueur",
+    "country": "",
+    "price": 66.99,
+    "abv": "",
+    "size": "1L",
+    "images": [
+      "/images/products/coffee-liqueur/jagermeister-cold-brew-coffee-liqueur-1l.jpg"
+    ],
+    "description": "Jagermeister Cold Brew Coffee Liqueur 1L is a coffee liqueur from Jagermeister. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-JAGERMEISTERCOLDBREWCOFF",
+    "primaryKeyword": "jagermeister cold brew coffee liqueur",
+    "secondaryKeywords": [
+      "jagermeister cost",
+      "jagermeister australia",
+      "price jagermeister",
+      "buy jagermeister",
+      "tequila",
+      "gin",
+      "kahlua",
+      "coffee liqueur",
+      "kahlua coffee liqueur",
+      "coffee and liqueur",
+      "kahlua and coffee liqueur",
+      "coffee tequila",
+      "coffee whiskey",
+      "kahlua 1 litre",
+      "best coffee liqueur"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Jagermeister Cold Brew Coffee Liqueur 1L cost in Australia?",
+        "answer": "Jagermeister Cold Brew Coffee Liqueur 1L is priced at $66.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Jagermeister Cold Brew Coffee Liqueur 1L online in Australia?",
+        "answer": "You can buy Jagermeister Cold Brew Coffee Liqueur 1L from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Jagermeister Cold Brew Coffee Liqueur 1L?",
+        "answer": "Jagermeister Cold Brew Coffee Liqueur 1L is sold in a 1L format. It is a coffee liqueur. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Jagermeister Cold Brew Coffee Liqueur 1L?",
+        "answer": "Use coffee liqueur in an espresso martini or White Russian, or pour it over ice cream."
+      },
+      {
+        "question": "Is Jagermeister Cold Brew Coffee Liqueur 1L a good gift?",
+        "answer": "Coffee liqueur is a good gift for espresso martini fans. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Jagermeister Cold Brew Coffee Liqueur 1L",
+    "metaDescription": "Buy Jagermeister Cold Brew Coffee Liqueur 1L online in Australia for $66.99 AUD. Coffee Liqueur from Jagermeister. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "kahlua liqueur coffee",
+      "kahlua 1l",
+      "liqueur coffee",
+      "coffee liquour",
+      "mr black coffee liqueur 700ml",
+      "alcohol percentage kahlua",
+      "kahlua liqueur alcohol content",
+      "kahlua 1 litre best price",
+      "kahlua espresso martini cans",
+      "percent alcohol kahlua",
+      "coffee liqueurs",
+      "premium coffee liqueur",
+      "coffee flavored liqueur",
+      "good coffee liqueur",
+      "kahlúa coffee liqueur",
+      "kahlua on special",
+      "1 litre kahlua",
+      "coffee liquier",
+      "coffee whisky",
+      "vodka coffee"
+    ],
+    "longDescription": [
+      "Jagermeister Cold Brew Coffee Liqueur 1L sits in our coffee liqueur range, alongside 3 other Jagermeister bottles. Coffee liqueur combines coffee flavour with sugar and spirit; Kahlúa is the best-known example.",
+      "Use coffee liqueur in an espresso martini or White Russian, or pour it over ice cream. Jagermeister Cold Brew Coffee Liqueur 1L is sold in a 1L format.",
+      "Buy Jagermeister Cold Brew Coffee Liqueur 1L online in Australia for $66.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Jagermeister Cold Brew Coffee Liqueur 1L"
+  },
+  {
+    "id": "prod-malibu-coconut-rum-liqueur",
+    "slug": "malibu-coconut-rum-liqueur",
+    "name": "Malibu Coconut Rum Liqueur",
+    "brand": "Malibu",
+    "category": "spirit",
+    "subCategorySlug": "rum",
+    "subCategory": "Rum",
+    "country": "",
+    "price": 43.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/rum/malibu-coconut-rum-liqueur.jpg"
+    ],
+    "description": "Malibu Coconut Rum Liqueur (700ml) is a rum from Malibu. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-MALIBUCOCONUTRUMLIQUEUR",
+    "primaryKeyword": "malibu coconut rum liqueur",
+    "secondaryKeywords": [
+      "coconut malibu rum",
+      "cost of malibu rum",
+      "malibu liquor",
+      "malibu 700ml",
+      "malibu rum cost",
+      "bottle of malibu rum",
+      "rum",
+      "spiced rum",
+      "bacardi white rum",
+      "rum with spices",
+      "bacardi rum",
+      "dark rum",
+      "caribbean rum",
+      "captain morgan rum",
+      "plantation rum"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Malibu Coconut Rum Liqueur cost in Australia?",
+        "answer": "Malibu Coconut Rum Liqueur is priced at $43.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Can I buy Malibu Coconut Rum Liqueur online and have it delivered in Australia?",
+        "answer": "You can buy Malibu Coconut Rum Liqueur from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Malibu Coconut Rum Liqueur?",
+        "answer": "Malibu Coconut Rum Liqueur is sold in a 700ml format. It is a rum. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Malibu Coconut Rum Liqueur?",
+        "answer": "Serve rum neat or over ice, or use it in a mojito, daiquiri or rum and cola."
+      },
+      {
+        "question": "Is Malibu Coconut Rum Liqueur a good gift?",
+        "answer": "Rum is a friendly gift for cocktail makers. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Malibu Coconut Rum Liqueur",
+    "metaDescription": "Buy Malibu Coconut Rum Liqueur (700ml) online in Australia for $43.99 AUD. Rum from Malibu. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "premium rum",
+      "havana club rum",
+      "light rum",
+      "op rum",
+      "black rum",
+      "overproof rum",
+      "rum in a bottle",
+      "black spiced rum kraken",
+      "bundaberg red rum",
+      "australian rum",
+      "cuban rum",
+      "best rum",
+      "rum australia",
+      "rum brands",
+      "kraken coffee rum",
+      "banana rum",
+      "black bart rum",
+      "rum cans",
+      "rum kraken spiced",
+      "bottle of rum"
+    ],
+    "longDescription": [
+      "Malibu Coconut Rum Liqueur comes from Malibu. Rum is a spirit distilled from sugarcane juice or molasses.",
+      "Serve rum neat or over ice, or use it in a mojito, daiquiri or rum and cola. Malibu Coconut Rum Liqueur is sold in a 700ml format.",
+      "If you are looking for malibu rum cost, Malibu Coconut Rum Liqueur is available from Doctors of Whisky at $43.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+    ],
+    "h1": "Malibu Coconut Rum Liqueur"
+  },
+  {
+    "id": "prod-malibu-coconut-rum-liqueur-1l",
+    "slug": "malibu-coconut-rum-liqueur-1l",
+    "name": "Malibu Coconut Rum Liqueur 1L",
+    "brand": "Malibu",
+    "category": "spirit",
+    "subCategorySlug": "rum",
+    "subCategory": "Rum",
+    "country": "",
+    "price": 85.99,
+    "abv": "",
+    "size": "1L",
+    "images": [
+      "/images/products/rum/malibu-coconut-rum-liqueur-1l.jpg"
+    ],
+    "description": "Malibu Coconut Rum Liqueur 1L is a rum from Malibu. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-MALIBUCOCONUTRUMLIQUEUR1",
+    "primaryKeyword": "malibu coconut rum liqueur 1l",
+    "secondaryKeywords": [
+      "coconut malibu rum",
+      "cost of malibu rum",
+      "1l malibu rum",
+      "malibu liquor",
+      "malibu rum cost",
+      "bottle of malibu rum",
+      "rum",
+      "spiced rum",
+      "bacardi white rum",
+      "rum with spices",
+      "bacardi rum",
+      "dark rum",
+      "caribbean rum",
+      "captain morgan rum",
+      "plantation rum"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Malibu Coconut Rum Liqueur 1L cost in Australia?",
+        "answer": "Malibu Coconut Rum Liqueur 1L is priced at $85.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Malibu Coconut Rum Liqueur 1L online in Australia?",
+        "answer": "You can buy Malibu Coconut Rum Liqueur 1L from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Malibu Coconut Rum Liqueur 1L?",
+        "answer": "Malibu Coconut Rum Liqueur 1L is sold in a 1L format. It is a rum. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Malibu Coconut Rum Liqueur 1L?",
+        "answer": "Serve rum neat or over ice, or use it in a mojito, daiquiri or rum and cola."
+      },
+      {
+        "question": "Is Malibu Coconut Rum Liqueur 1L a good gift?",
+        "answer": "Rum is a friendly gift for cocktail makers. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Malibu Coconut Rum Liqueur 1L",
+    "metaDescription": "Buy Malibu Coconut Rum Liqueur 1L online in Australia for $85.99 AUD. Rum from Malibu. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "premium rum",
+      "havana club rum",
+      "light rum",
+      "op rum",
+      "black rum",
+      "overproof rum",
+      "rum in a bottle",
+      "black spiced rum kraken",
+      "bundaberg red rum",
+      "australian rum",
+      "cuban rum",
+      "best rum",
+      "rum australia",
+      "rum brands",
+      "kraken coffee rum",
+      "banana rum",
+      "black bart rum",
+      "rum cans",
+      "rum kraken spiced",
+      "bottle of rum"
+    ],
+    "longDescription": [
+      "Malibu Coconut Rum Liqueur 1L sits in our rum range, alongside 4 other Malibu bottles. Rum is a spirit distilled from sugarcane juice or molasses.",
+      "Serve rum neat or over ice, or use it in a mojito, daiquiri or rum and cola. Malibu Coconut Rum Liqueur 1L is sold in a 1L format.",
+      "Buy Malibu Coconut Rum Liqueur 1L online in Australia for $85.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Malibu Coconut Rum Liqueur 1L"
+  },
+  {
+    "id": "prod-malibu-strawberry-rum-liqueur",
+    "slug": "malibu-strawberry-rum-liqueur",
+    "name": "Malibu Strawberry Rum Liqueur",
+    "brand": "Malibu",
+    "category": "spirit",
+    "subCategorySlug": "rum",
+    "subCategory": "Rum",
+    "country": "",
+    "price": 43.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/rum/malibu-strawberry-rum-liqueur.jpg"
+    ],
+    "description": "Malibu Strawberry Rum Liqueur (700ml) is a rum from Malibu. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-MALIBUSTRAWBERRYRUMLIQUE",
+    "primaryKeyword": "malibu strawberry rum liqueur",
+    "secondaryKeywords": [
+      "cost of malibu rum",
+      "malibu liquor",
+      "malibu 700ml",
+      "malibu rum cost",
+      "bottle of malibu rum",
+      "rum",
+      "spiced rum",
+      "bacardi white rum",
+      "rum with spices",
+      "bacardi rum",
+      "dark rum",
+      "caribbean rum",
+      "captain morgan rum",
+      "plantation rum",
+      "premium rum"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Malibu Strawberry Rum Liqueur cost in Australia?",
+        "answer": "Malibu Strawberry Rum Liqueur is priced at $43.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Can I buy Malibu Strawberry Rum Liqueur online and have it delivered in Australia?",
+        "answer": "You can buy Malibu Strawberry Rum Liqueur from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Malibu Strawberry Rum Liqueur?",
+        "answer": "Malibu Strawberry Rum Liqueur is sold in a 700ml format. It is a rum. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Malibu Strawberry Rum Liqueur?",
+        "answer": "Serve rum neat or over ice, or use it in a mojito, daiquiri or rum and cola."
+      },
+      {
+        "question": "Is Malibu Strawberry Rum Liqueur a good gift?",
+        "answer": "Rum is a friendly gift for cocktail makers. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Malibu Strawberry Rum Liqueur",
+    "metaDescription": "Buy Malibu Strawberry Rum Liqueur (700ml) online in Australia for $43.99 AUD. Rum from Malibu. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "havana club rum",
+      "light rum",
+      "op rum",
+      "black rum",
+      "overproof rum",
+      "rum in a bottle",
+      "black spiced rum kraken",
+      "bundaberg red rum",
+      "australian rum",
+      "cuban rum",
+      "best rum",
+      "rum australia",
+      "rum brands",
+      "kraken coffee rum",
+      "banana rum",
+      "black bart rum",
+      "rum cans",
+      "rum kraken spiced",
+      "bottle of rum",
+      "rum bottle"
+    ],
+    "longDescription": [
+      "Malibu Strawberry Rum Liqueur comes from Malibu. Rum is a spirit distilled from sugarcane juice or molasses.",
+      "Serve rum neat or over ice, or use it in a mojito, daiquiri or rum and cola. Malibu Strawberry Rum Liqueur is sold in a 700ml format.",
+      "If you are looking for bottle of malibu rum, Malibu Strawberry Rum Liqueur is available from Doctors of Whisky at $43.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+    ],
+    "h1": "Malibu Strawberry Rum Liqueur"
+  },
+  {
+    "id": "prod-chartreuse-green",
+    "slug": "chartreuse-green",
+    "name": "Chartreuse Green",
+    "brand": "Chartreuse",
+    "category": "spirit",
+    "subCategorySlug": "amaro",
+    "subCategory": "Amaro",
+    "country": "",
+    "price": 129.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/amaro/chartreuse-green.jpg"
+    ],
+    "description": "Chartreuse Green (700ml) is an amaro from Chartreuse. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-CHARTREUSEGREEN",
+    "primaryKeyword": "chartreuse green",
+    "secondaryKeywords": [
+      "chartreuse liqueur green",
+      "chartreuse green liqueur",
+      "chartreuse wine",
+      "campari negroni",
+      "jagermeister cost",
+      "amaro del capo",
+      "vecchio amaro del capo",
+      "aperol 1l",
+      "aperol spritz pack",
+      "aperol aperitivo",
+      "italian liqueur amaro",
+      "aperol 700ml",
+      "aperol spritz bottled",
+      "aperol spritz in a bottle"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Chartreuse Green cost in Australia?",
+        "answer": "Chartreuse Green is priced at $129.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy chartreuse green online in Australia?",
+        "answer": "You can buy Chartreuse Green from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Chartreuse Green?",
+        "answer": "Chartreuse Green is sold in a 700ml format. It is an amaro. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Chartreuse Green?",
+        "answer": "Sip amaro neat or over ice, or lengthen bitters such as Aperol and Campari with prosecco or soda."
+      },
+      {
+        "question": "Is Chartreuse Green a good gift?",
+        "answer": "Italian amaro suits gifting for food lovers and aperitivo fans. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Chartreuse Green",
+    "metaDescription": "Buy Chartreuse Green (700ml) online in Australia for $129.99 AUD. Amaro from Chartreuse. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "amaro capo",
+      "cost of aperol",
+      "aperol gift pack",
+      "aperol 1 litre",
+      "aperol spritz standard drinks",
+      "aperol spritz premix",
+      "campari au",
+      "jagermeister 700ml",
+      "aperol spritz kits",
+      "aperol spritz can",
+      "premixed aperol spritz",
+      "chartreuse yellow",
+      "jagermeister alcohol volume",
+      "averna amaro siciliano",
+      "aperol spritz kit",
+      "cost of campari"
+    ],
+    "longDescription": [
+      "Chartreuse Green is Chartreuse’s expression in this style. Amaro is an Italian bittersweet herbal liqueur, traditionally sipped after a meal; Aperol and Campari belong to the wider Italian bitter family.",
+      "Sip amaro neat or over ice, or lengthen bitters such as Aperol and Campari with prosecco or soda. Chartreuse Green is sold in a 700ml format.",
+      "Chartreuse Green is $129.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Chartreuse Green"
+  },
+  {
+    "id": "prod-chartreuse-la-gentiane-des-peres-chartreux-aperitif-1l",
+    "slug": "chartreuse-la-gentiane-des-peres-chartreux-aperitif-1l",
+    "name": "Chartreuse La Gentiane des Peres Chartreux Aperitif 1L",
+    "brand": "Chartreuse",
+    "category": "spirit",
+    "subCategorySlug": "amaro",
+    "subCategory": "Amaro",
+    "country": "",
+    "price": 86.99,
+    "abv": "",
+    "size": "1L",
+    "images": [
+      "/images/products/amaro/chartreuse-la-gentiane-des-peres-chartreux-aperitif-1l.jpg"
+    ],
+    "description": "Chartreuse La Gentiane des Peres Chartreux Aperitif 1L is an amaro from Chartreuse. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-CHARTREUSELAGENTIANEDESP",
+    "primaryKeyword": "chartreuse la gentiane des peres",
+    "secondaryKeywords": [
+      "chartreuse wine",
+      "campari negroni",
+      "jagermeister cost",
+      "chartreuse liqueur green",
+      "chartreuse green",
+      "amaro del capo",
+      "vecchio amaro del capo",
+      "aperol 1l",
+      "aperol spritz pack",
+      "aperol aperitivo",
+      "italian liqueur amaro",
+      "aperol 700ml",
+      "aperol spritz bottled",
+      "aperol spritz in a bottle",
+      "amaro capo"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Chartreuse La Gentiane des Peres Chartreux Aperitif 1L cost in Australia?",
+        "answer": "Chartreuse La Gentiane des Peres Chartreux Aperitif 1L is priced at $86.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy chartreuse wine online in Australia?",
+        "answer": "You can buy Chartreuse La Gentiane des Peres Chartreux Aperitif 1L from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Chartreuse La Gentiane des Peres Chartreux Aperitif 1L?",
+        "answer": "Chartreuse La Gentiane des Peres Chartreux Aperitif 1L is sold in a 1L format. It is an amaro. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Chartreuse La Gentiane des Peres Chartreux Aperitif 1L?",
+        "answer": "Sip amaro neat or over ice, or lengthen bitters such as Aperol and Campari with prosecco or soda."
+      },
+      {
+        "question": "Is Chartreuse La Gentiane des Peres Chartreux Aperitif 1L a good gift?",
+        "answer": "Italian amaro suits gifting for food lovers and aperitivo fans. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Chartreuse La Gentiane des Peres Chartreux Aperitif 1L",
+    "metaDescription": "Buy Chartreuse La Gentiane des Peres Chartreux Aperitif 1L online in Australia for $86.99 AUD. Amaro from Chartreuse. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "cost of aperol",
+      "aperol gift pack",
+      "aperol 1 litre",
+      "aperol spritz standard drinks",
+      "aperol spritz premix",
+      "campari au",
+      "chartreuse green liqueur",
+      "jagermeister 700ml",
+      "aperol spritz kits",
+      "aperol spritz can",
+      "premixed aperol spritz",
+      "chartreuse yellow",
+      "jagermeister alcohol volume",
+      "averna amaro siciliano",
+      "aperol spritz kit",
+      "cost of campari"
+    ],
+    "longDescription": [
+      "Chartreuse La Gentiane des Peres Chartreux Aperitif 1L is Chartreuse’s expression in this style. Amaro is an Italian bittersweet herbal liqueur, traditionally sipped after a meal; Aperol and Campari belong to the wider Italian bitter family.",
+      "Sip amaro neat or over ice, or lengthen bitters such as Aperol and Campari with prosecco or soda. Chartreuse La Gentiane des Peres Chartreux Aperitif 1L is sold in a 1L format.",
+      "Chartreuse La Gentiane des Peres Chartreux Aperitif 1L is $86.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Chartreuse La Gentiane des Peres Chartreux Aperitif 1L"
+  },
+  {
+    "id": "prod-chartreuse-le-genepi-traditionnel-des-peres-chartreux",
+    "slug": "chartreuse-le-genepi-traditionnel-des-peres-chartreux",
+    "name": "Chartreuse Le Genepi Traditionnel Des Peres Chartreux",
+    "brand": "Chartreuse",
+    "category": "spirit",
+    "subCategorySlug": "amaro",
+    "subCategory": "Amaro",
+    "country": "",
+    "price": 107.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/amaro/chartreuse-le-genepi-traditionnel-des-peres-chartreux.jpg"
+    ],
+    "description": "Chartreuse Le Genepi Traditionnel Des Peres Chartreux (700ml) is an amaro from Chartreuse. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-CHARTREUSELEGENEPITRADIT",
+    "primaryKeyword": "chartreuse le genepi traditionnel des",
+    "secondaryKeywords": [
+      "chartreuse wine",
+      "campari negroni",
+      "jagermeister cost",
+      "chartreuse liqueur green",
+      "chartreuse green",
+      "amaro del capo",
+      "vecchio amaro del capo",
+      "aperol 1l",
+      "aperol spritz pack",
+      "aperol aperitivo",
+      "italian liqueur amaro",
+      "aperol 700ml",
+      "aperol spritz bottled",
+      "aperol spritz in a bottle",
+      "amaro capo"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Chartreuse Le Genepi Traditionnel Des Peres Chartreux cost in Australia?",
+        "answer": "Chartreuse Le Genepi Traditionnel Des Peres Chartreux is priced at $107.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy chartreuse green online in Australia?",
+        "answer": "You can buy Chartreuse Le Genepi Traditionnel Des Peres Chartreux from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Chartreuse Le Genepi Traditionnel Des Peres Chartreux?",
+        "answer": "Chartreuse Le Genepi Traditionnel Des Peres Chartreux is sold in a 700ml format. It is an amaro. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Chartreuse Le Genepi Traditionnel Des Peres Chartreux?",
+        "answer": "Sip amaro neat or over ice, or lengthen bitters such as Aperol and Campari with prosecco or soda."
+      },
+      {
+        "question": "Is Chartreuse Le Genepi Traditionnel Des Peres Chartreux a good gift?",
+        "answer": "Italian amaro suits gifting for food lovers and aperitivo fans. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Chartreuse Le Genepi Traditionnel Des Peres Chartreux",
+    "metaDescription": "Buy Chartreuse Le Genepi Traditionnel Des Peres Chartreux (700ml) online in Australia for $107.99 AUD. Amaro from Chartreuse. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "cost of aperol",
+      "aperol gift pack",
+      "aperol 1 litre",
+      "aperol spritz standard drinks",
+      "aperol spritz premix",
+      "campari au",
+      "chartreuse green liqueur",
+      "jagermeister 700ml",
+      "aperol spritz kits",
+      "aperol spritz can",
+      "premixed aperol spritz",
+      "chartreuse yellow",
+      "jagermeister alcohol volume",
+      "averna amaro siciliano",
+      "aperol spritz kit",
+      "cost of campari"
+    ],
+    "longDescription": [
+      "Chartreuse Le Genepi Traditionnel Des Peres Chartreux is Chartreuse’s expression in this style. Amaro is an Italian bittersweet herbal liqueur, traditionally sipped after a meal; Aperol and Campari belong to the wider Italian bitter family.",
+      "Sip amaro neat or over ice, or lengthen bitters such as Aperol and Campari with prosecco or soda. Chartreuse Le Genepi Traditionnel Des Peres Chartreux is sold in a 700ml format.",
+      "Chartreuse Le Genepi Traditionnel Des Peres Chartreux is $107.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Chartreuse Le Genepi Traditionnel Des Peres Chartreux"
+  },
+  {
+    "id": "prod-canadian-club-1858-whisky",
+    "slug": "canadian-club-1858-whisky",
+    "name": "Canadian Club 1858 Whisky",
+    "brand": "Canadian Club",
+    "category": "whisky",
+    "subCategorySlug": "rye-whiskey",
+    "subCategory": "Rye Whiskey",
+    "country": "",
+    "price": 53.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/rye-whiskey/canadian-club-1858-whisky.jpg"
+    ],
+    "description": "Canadian Club 1858 Whisky (700ml) is a rye whiskey from Canadian Club. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-CANADIANCLUB1858WHISKY",
+    "primaryKeyword": "canadian club 1858 whisky",
+    "secondaryKeywords": [
+      "canadian whiskey",
+      "canadian whisky",
+      "whisky",
+      "scotch",
+      "bourbon",
+      "japanese whiskey",
+      "single malt",
+      "starward whisky",
+      "rye whiskey",
+      "liquor rye",
+      "sazerac rye",
+      "rye whiskey australia",
+      "manhattan rye whiskey",
+      "knob creek rye",
+      "rye bourbon"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Canadian Club 1858 Whisky cost in Australia?",
+        "answer": "Canadian Club 1858 Whisky is priced at $53.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Can I buy Canadian Club 1858 Whisky online and have it delivered in Australia?",
+        "answer": "You can buy Canadian Club 1858 Whisky from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Canadian Club 1858 Whisky?",
+        "answer": "Canadian Club 1858 Whisky is sold in a 700ml format. It is a rye whiskey. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Canadian Club 1858 Whisky?",
+        "answer": "Rye is the traditional base for the Manhattan and Sazerac, and also sips well neat or over a large cube."
+      },
+      {
+        "question": "Is Canadian Club 1858 Whisky a good gift?",
+        "answer": "A good rye is a thoughtful gift for anyone who enjoys classic cocktails. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Canadian Club 1858 Whisky",
+    "metaDescription": "Buy Canadian Club 1858 Whisky (700ml) online in Australia for $53.99 AUD. Rye Whiskey from Canadian Club. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "high west double rye",
+      "rye whiskeys",
+      "the gospel straight rye whiskey",
+      "canadian rye whiskey",
+      "minor case rye whiskey",
+      "whiskey in the rye",
+      "rye whiskey brands",
+      "jack daniels rye",
+      "best rye whiskey",
+      "australian rye whiskey",
+      "rye liquor brands",
+      "canadian rye whisky",
+      "high rye bourbon",
+      "rye whiskey versus bourbon",
+      "rye alcohol brands",
+      "rye whiskey types",
+      "straight rye whiskey",
+      "whiskey bourbon rye",
+      "bourbon rye whiskey"
+    ],
+    "longDescription": [
+      "Canadian Club 1858 Whisky comes from Canadian Club. Rye whiskey is American whiskey made from a mash of at least 51% rye grain, giving a spicier, drier profile than bourbon.",
+      "Rye is the traditional base for the Manhattan and Sazerac, and also sips well neat or over a large cube. Canadian Club 1858 Whisky is sold in a 700ml format.",
+      "If you are looking for canadian whiskey, Canadian Club 1858 Whisky is available from Doctors of Whisky at $53.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+    ],
+    "h1": "Canadian Club 1858 Whisky"
+  },
+  {
+    "id": "prod-canadian-club-1858-whisky-1l",
+    "slug": "canadian-club-1858-whisky-1l",
+    "name": "Canadian Club 1858 Whisky 1L",
+    "brand": "Canadian Club",
+    "category": "whisky",
+    "subCategorySlug": "rye-whiskey",
+    "subCategory": "Rye Whiskey",
+    "country": "",
+    "price": 75.99,
+    "abv": "",
+    "size": "1L",
+    "images": [
+      "/images/products/rye-whiskey/canadian-club-1858-whisky-1l.jpg"
+    ],
+    "description": "Canadian Club 1858 Whisky 1L is a rye whiskey from Canadian Club. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-CANADIANCLUB1858WHISKY1L",
+    "primaryKeyword": "canadian club 1858 whisky 1l",
+    "secondaryKeywords": [
+      "canadian whiskey",
+      "canadian whisky",
+      "whisky",
+      "scotch",
+      "bourbon",
+      "japanese whiskey",
+      "single malt",
+      "starward whisky",
+      "rye whiskey",
+      "liquor rye",
+      "sazerac rye",
+      "rye whiskey australia",
+      "manhattan rye whiskey",
+      "knob creek rye",
+      "rye bourbon"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Canadian Club 1858 Whisky 1L cost in Australia?",
+        "answer": "Canadian Club 1858 Whisky 1L is priced at $75.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy canadian whisky online in Australia?",
+        "answer": "You can buy Canadian Club 1858 Whisky 1L from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Canadian Club 1858 Whisky 1L?",
+        "answer": "Canadian Club 1858 Whisky 1L is sold in a 1L format. It is a rye whiskey. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Canadian Club 1858 Whisky 1L?",
+        "answer": "Rye is the traditional base for the Manhattan and Sazerac, and also sips well neat or over a large cube."
+      },
+      {
+        "question": "Is Canadian Club 1858 Whisky 1L a good gift?",
+        "answer": "A good rye is a thoughtful gift for anyone who enjoys classic cocktails. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Canadian Club 1858 Whisky 1L",
+    "metaDescription": "Buy Canadian Club 1858 Whisky 1L online in Australia for $75.99 AUD. Rye Whiskey from Canadian Club. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "high west double rye",
+      "rye whiskeys",
+      "the gospel straight rye whiskey",
+      "canadian rye whiskey",
+      "minor case rye whiskey",
+      "whiskey in the rye",
+      "rye whiskey brands",
+      "jack daniels rye",
+      "best rye whiskey",
+      "australian rye whiskey",
+      "rye liquor brands",
+      "canadian rye whisky",
+      "high rye bourbon",
+      "rye whiskey versus bourbon",
+      "rye alcohol brands",
+      "rye whiskey types",
+      "straight rye whiskey",
+      "whiskey bourbon rye",
+      "bourbon rye whiskey"
+    ],
+    "longDescription": [
+      "Canadian Club 1858 Whisky 1L is Canadian Club’s expression in this style. Rye whiskey is American whiskey made from a mash of at least 51% rye grain, giving a spicier, drier profile than bourbon.",
+      "Rye is the traditional base for the Manhattan and Sazerac, and also sips well neat or over a large cube. Canadian Club 1858 Whisky 1L is sold in a 1L format.",
+      "Canadian Club 1858 Whisky 1L is $75.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Canadian Club 1858 Whisky 1L"
+  },
+  {
+    "id": "prod-canadian-club-12-year-old",
+    "slug": "canadian-club-12-year-old",
+    "name": "Canadian Club 12 Year Old",
+    "brand": "Canadian Club",
+    "category": "whisky",
+    "subCategorySlug": "rye-whiskey",
+    "subCategory": "Rye Whiskey",
+    "country": "",
+    "price": 75.99,
+    "age": "12 Years",
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/rye-whiskey/canadian-club-12-year-old.jpg"
+    ],
+    "description": "Canadian Club 12 Year Old (700ml) is a rye whiskey from Canadian Club. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-CANADIANCLUB12YEAROLD",
+    "primaryKeyword": "canadian club 12 year old",
+    "secondaryKeywords": [
+      "canadian whiskey",
+      "canadian whisky",
+      "whisky",
+      "scotch",
+      "bourbon",
+      "japanese whiskey",
+      "single malt",
+      "starward whisky",
+      "rye whiskey",
+      "liquor rye",
+      "sazerac rye",
+      "rye whiskey australia",
+      "manhattan rye whiskey",
+      "knob creek rye",
+      "rye bourbon"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Canadian Club 12 Year Old cost in Australia?",
+        "answer": "Canadian Club 12 Year Old is priced at $75.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy canadian whiskey online in Australia?",
+        "answer": "You can buy Canadian Club 12 Year Old from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Canadian Club 12 Year Old?",
+        "answer": "Canadian Club 12 Year Old is sold in a 700ml format and carries an age statement of 12 Years. It is a rye whiskey. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Canadian Club 12 Year Old?",
+        "answer": "Rye is the traditional base for the Manhattan and Sazerac, and also sips well neat or over a large cube."
+      },
+      {
+        "question": "Is Canadian Club 12 Year Old a good gift?",
+        "answer": "A good rye is a thoughtful gift for anyone who enjoys classic cocktails. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Canadian Club 12 Year Old",
+    "metaDescription": "Buy Canadian Club 12 Year Old (700ml) online in Australia for $75.99 AUD. Rye Whiskey from Canadian Club. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "high west double rye",
+      "rye whiskeys",
+      "the gospel straight rye whiskey",
+      "canadian rye whiskey",
+      "minor case rye whiskey",
+      "whiskey in the rye",
+      "rye whiskey brands",
+      "jack daniels rye",
+      "best rye whiskey",
+      "australian rye whiskey",
+      "rye liquor brands",
+      "canadian rye whisky",
+      "high rye bourbon",
+      "rye whiskey versus bourbon",
+      "rye alcohol brands",
+      "rye whiskey types",
+      "straight rye whiskey",
+      "whiskey bourbon rye",
+      "bourbon rye whiskey"
+    ],
+    "longDescription": [
+      "Canadian Club 12 Year Old is Canadian Club’s expression in this style, carrying an age statement of 12 Years. Rye whiskey is American whiskey made from a mash of at least 51% rye grain, giving a spicier, drier profile than bourbon.",
+      "Rye is the traditional base for the Manhattan and Sazerac, and also sips well neat or over a large cube. Canadian Club 12 Year Old is sold in a 700ml format.",
+      "Canadian Club 12 Year Old is $75.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Canadian Club 12 Year Old"
+  },
+  {
+    "id": "prod-canadian-club-20-year-old",
+    "slug": "canadian-club-20-year-old",
+    "name": "Canadian Club 20 Year Old",
+    "brand": "Canadian Club",
+    "category": "whisky",
+    "subCategorySlug": "rye-whiskey",
+    "subCategory": "Rye Whiskey",
+    "country": "",
+    "price": 99.99,
+    "age": "20 Years",
+    "abv": "",
+    "size": "750ml",
+    "images": [
+      "/images/products/rye-whiskey/canadian-club-20-year-old.jpg"
+    ],
+    "description": "Canadian Club 20 Year Old (750ml) is a rye whiskey from Canadian Club. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-CANADIANCLUB20YEAROLD",
+    "primaryKeyword": "canadian club 20 year old",
+    "secondaryKeywords": [
+      "canadian whiskey",
+      "canadian whisky",
+      "whisky",
+      "scotch",
+      "bourbon",
+      "japanese whiskey",
+      "single malt",
+      "starward whisky",
+      "rye whiskey",
+      "liquor rye",
+      "sazerac rye",
+      "rye whiskey australia",
+      "manhattan rye whiskey",
+      "knob creek rye",
+      "rye bourbon"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Canadian Club 20 Year Old cost in Australia?",
+        "answer": "Canadian Club 20 Year Old is priced at $99.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Canadian Club 20 Year Old online in Australia?",
+        "answer": "You can buy Canadian Club 20 Year Old from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Canadian Club 20 Year Old?",
+        "answer": "Canadian Club 20 Year Old is sold in a 750ml format and carries an age statement of 20 Years. It is a rye whiskey. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Canadian Club 20 Year Old?",
+        "answer": "Rye is the traditional base for the Manhattan and Sazerac, and also sips well neat or over a large cube."
+      },
+      {
+        "question": "Is Canadian Club 20 Year Old a good gift?",
+        "answer": "A good rye is a thoughtful gift for anyone who enjoys classic cocktails. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Canadian Club 20 Year Old",
+    "metaDescription": "Buy Canadian Club 20 Year Old (750ml) online in Australia for $99.99 AUD. Rye Whiskey from Canadian Club. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "high west double rye",
+      "rye whiskeys",
+      "the gospel straight rye whiskey",
+      "canadian rye whiskey",
+      "minor case rye whiskey",
+      "whiskey in the rye",
+      "rye whiskey brands",
+      "jack daniels rye",
+      "best rye whiskey",
+      "australian rye whiskey",
+      "rye liquor brands",
+      "canadian rye whisky",
+      "high rye bourbon",
+      "rye whiskey versus bourbon",
+      "rye alcohol brands",
+      "rye whiskey types",
+      "straight rye whiskey",
+      "whiskey bourbon rye",
+      "bourbon rye whiskey"
+    ],
+    "longDescription": [
+      "Canadian Club 20 Year Old sits in our rye whiskey range, alongside 3 other Canadian Club bottles. Rye whiskey is American whiskey made from a mash of at least 51% rye grain, giving a spicier, drier profile than bourbon.",
+      "Rye is the traditional base for the Manhattan and Sazerac, and also sips well neat or over a large cube. Canadian Club 20 Year Old is sold in a 750ml format.",
+      "Buy Canadian Club 20 Year Old online in Australia for $99.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Canadian Club 20 Year Old"
+  },
+  {
+    "id": "prod-frangelico-liqueur",
+    "slug": "frangelico-liqueur",
+    "name": "Frangelico Liqueur",
+    "brand": "Frangelico",
+    "category": "spirit",
+    "subCategorySlug": "liqueur",
+    "subCategory": "Liqueurs",
+    "country": "",
+    "price": 56.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/liqueur/frangelico-liqueur.jpg"
+    ],
+    "description": "Frangelico Liqueur (700ml) is a liqueurs from Frangelico. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-FRANGELICOLIQUEUR",
+    "primaryKeyword": "frangelico liqueur",
+    "secondaryKeywords": [
+      "frangelico 700ml",
+      "frangelico price",
+      "price frangelico",
+      "price frangelico liqueur",
+      "price of frangelico",
+      "coffee liqueur",
+      "orange liqueur",
+      "germain liqueur",
+      "liqueurs",
+      "hazelnut liqueur",
+      "kahlua coffee liqueur",
+      "banana liqueur",
+      "sour apple liqueur",
+      "peach liqueur",
+      "baileys irish cream liqueur 1 litre"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Frangelico Liqueur cost in Australia?",
+        "answer": "Frangelico Liqueur is priced at $56.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy frangelico price online in Australia?",
+        "answer": "You can buy Frangelico Liqueur from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Frangelico Liqueur?",
+        "answer": "Frangelico Liqueur is sold in a 700ml format. It is a liqueurs. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Frangelico Liqueur?",
+        "answer": "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient."
+      },
+      {
+        "question": "Is Frangelico Liqueur a good gift?",
+        "answer": "A liqueur is a thoughtful gift for anyone who likes after-dinner drinks and cocktails. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Frangelico Liqueur",
+    "metaDescription": "Buy Frangelico Liqueur (700ml) online in Australia for $56.99 AUD. Liqueurs from Frangelico. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "baileys liqueur 1l",
+      "cream liqueur",
+      "orange flavoured liqueur",
+      "whiskey liqueur",
+      "cream liqueur liqueurs",
+      "disaronno amaretto liqueur",
+      "ginger liqueur",
+      "kahlua liqueur coffee",
+      "caramel liqueur",
+      "blood orange liqueur",
+      "liqueur coffee",
+      "best limoncello liqueur",
+      "chartreuse green liqueur",
+      "bols curacao liqueur",
+      "chocolate mint liqueur",
+      "whisky liqueur",
+      "amarula cream liqueur",
+      "amaretto disaronno liqueur",
+      "aperitif liqueur",
+      "blue coloured liqueur"
+    ],
+    "longDescription": [
+      "Frangelico Liqueur is Frangelico’s expression in this style. Liqueurs are sweetened spirits flavoured with fruit, herbs, spices, cream or other ingredients.",
+      "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient. Frangelico Liqueur is sold in a 700ml format.",
+      "Frangelico Liqueur is $56.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Frangelico Liqueur"
+  },
+  {
+    "id": "prod-disaronno-amaretto-originale",
+    "slug": "disaronno-amaretto-originale",
+    "name": "Disaronno Amaretto Originale",
+    "brand": "Disaronno",
+    "category": "spirit",
+    "subCategorySlug": "liqueur",
+    "subCategory": "Liqueurs",
+    "country": "",
+    "price": 68.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/liqueur/disaronno-amaretto-originale.jpg"
+    ],
+    "description": "Disaronno Amaretto Originale (700ml) is a liqueurs from Disaronno. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for disaronno amaretto price? This page lists the price, size and insured delivery details.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-DISARONNOAMARETTOORIGINA",
+    "primaryKeyword": "disaronno amaretto price",
+    "secondaryKeywords": [
+      "amaretto disaronno originale",
+      "disaronno originale amaretto",
+      "disaronno originale amaretto liqueur",
+      "disaronno amaretto liqueur",
+      "amaretto disaronno liqueur",
+      "disaronno amaretto cost",
+      "disaronno originale price",
+      "disaronno liqueur",
+      "liqueur disaronno",
+      "disaronno cost",
+      "cost of disaronno",
+      "price of disaronno amaretto",
+      "disaronno price",
+      "price for disaronno",
+      "coffee liqueur"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Disaronno Amaretto Originale cost in Australia?",
+        "answer": "Disaronno Amaretto Originale is priced at $68.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Disaronno Amaretto Originale online in Australia?",
+        "answer": "You can buy Disaronno Amaretto Originale from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Disaronno Amaretto Originale?",
+        "answer": "Disaronno Amaretto Originale is sold in a 700ml format. It is a liqueurs. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Disaronno Amaretto Originale?",
+        "answer": "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient."
+      },
+      {
+        "question": "Is Disaronno Amaretto Originale a good gift?",
+        "answer": "A liqueur is a thoughtful gift for anyone who likes after-dinner drinks and cocktails. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Disaronno Amaretto Price | Disaronno Amaretto Originale",
+    "metaDescription": "Disaronno Amaretto Price: Buy Disaronno Amaretto Originale (700ml) online in Australia for $68.99 AUD. Liqueurs from Disaronno. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "orange liqueur",
+      "germain liqueur",
+      "liqueurs",
+      "hazelnut liqueur",
+      "kahlua coffee liqueur",
+      "banana liqueur",
+      "sour apple liqueur",
+      "peach liqueur",
+      "baileys irish cream liqueur 1 litre",
+      "baileys liqueur 1l",
+      "cream liqueur",
+      "orange flavoured liqueur",
+      "whiskey liqueur",
+      "cream liqueur liqueurs",
+      "ginger liqueur",
+      "kahlua liqueur coffee",
+      "caramel liqueur",
+      "blood orange liqueur",
+      "liqueur coffee",
+      "best limoncello liqueur"
+    ],
+    "longDescription": [
+      "Disaronno Amaretto Originale sits in our liqueurs range. If you are searching for disaronno amaretto price, this is the listing, with price, size and insured delivery shown above. Liqueurs are sweetened spirits flavoured with fruit, herbs, spices, cream or other ingredients.",
+      "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient. Disaronno Amaretto Originale is sold in a 700ml format.",
+      "Buy Disaronno Amaretto Originale online in Australia for $68.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Disaronno Amaretto Price: Disaronno Amaretto Originale"
+  },
+  {
+    "id": "prod-southern-comfort-original",
+    "slug": "southern-comfort-original",
+    "name": "Southern Comfort Original",
+    "brand": "Southern Comfort",
+    "category": "spirit",
+    "subCategorySlug": "liqueur",
+    "subCategory": "Liqueurs",
+    "country": "",
+    "price": 48.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/liqueur/southern-comfort-original.jpg"
+    ],
+    "description": "Southern Comfort Original (700ml) is a liqueurs from Southern Comfort. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-SOUTHERNCOMFORTORIGINAL",
+    "primaryKeyword": "southern comfort original",
+    "secondaryKeywords": [
+      "southern premix",
+      "coffee liqueur",
+      "orange liqueur",
+      "germain liqueur",
+      "liqueurs",
+      "hazelnut liqueur",
+      "kahlua coffee liqueur",
+      "banana liqueur",
+      "sour apple liqueur",
+      "peach liqueur",
+      "baileys irish cream liqueur 1 litre",
+      "baileys liqueur 1l",
+      "cream liqueur",
+      "orange flavoured liqueur",
+      "whiskey liqueur"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Southern Comfort Original cost in Australia?",
+        "answer": "Southern Comfort Original is priced at $48.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Southern Comfort Original online in Australia?",
+        "answer": "You can buy Southern Comfort Original from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Southern Comfort Original?",
+        "answer": "Southern Comfort Original is sold in a 700ml format. It is a liqueurs. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Southern Comfort Original?",
+        "answer": "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient."
+      },
+      {
+        "question": "Is Southern Comfort Original a good gift?",
+        "answer": "A liqueur is a thoughtful gift for anyone who likes after-dinner drinks and cocktails. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Southern Comfort Original",
+    "metaDescription": "Buy Southern Comfort Original (700ml) online in Australia for $48.99 AUD. Liqueurs from Southern Comfort. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "cream liqueur liqueurs",
+      "disaronno amaretto liqueur",
+      "ginger liqueur",
+      "kahlua liqueur coffee",
+      "caramel liqueur",
+      "blood orange liqueur",
+      "liqueur coffee",
+      "best limoncello liqueur",
+      "chartreuse green liqueur",
+      "bols curacao liqueur",
+      "chocolate mint liqueur",
+      "whisky liqueur",
+      "amarula cream liqueur",
+      "amaretto disaronno liqueur",
+      "aperitif liqueur",
+      "blue coloured liqueur",
+      "strawberry and cream liqueur"
+    ],
+    "longDescription": [
+      "Southern Comfort Original sits in our liqueurs range, alongside 1 other Southern Comfort bottle. Liqueurs are sweetened spirits flavoured with fruit, herbs, spices, cream or other ingredients.",
+      "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient. Southern Comfort Original is sold in a 700ml format.",
+      "Buy Southern Comfort Original online in Australia for $48.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Southern Comfort Original"
+  },
+  {
+    "id": "prod-southern-comfort-original-1l",
+    "slug": "southern-comfort-original-1l",
+    "name": "Southern Comfort Original 1L",
+    "brand": "Southern Comfort",
+    "category": "spirit",
+    "subCategorySlug": "liqueur",
+    "subCategory": "Liqueurs",
+    "country": "",
+    "price": 83.99,
+    "abv": "",
+    "size": "1L",
+    "images": [
+      "/images/products/liqueur/southern-comfort-original-1l.jpg"
+    ],
+    "description": "Southern Comfort Original 1L is a liqueurs from Southern Comfort. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-SOUTHERNCOMFORTORIGINAL1",
+    "primaryKeyword": "southern comfort original 1l",
+    "secondaryKeywords": [
+      "southern premix",
+      "coffee liqueur",
+      "orange liqueur",
+      "germain liqueur",
+      "liqueurs",
+      "hazelnut liqueur",
+      "kahlua coffee liqueur",
+      "banana liqueur",
+      "sour apple liqueur",
+      "peach liqueur",
+      "baileys irish cream liqueur 1 litre",
+      "baileys liqueur 1l",
+      "cream liqueur",
+      "orange flavoured liqueur",
+      "whiskey liqueur"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Southern Comfort Original 1L cost in Australia?",
+        "answer": "Southern Comfort Original 1L is priced at $83.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy southern premix online in Australia?",
+        "answer": "You can buy Southern Comfort Original 1L from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Southern Comfort Original 1L?",
+        "answer": "Southern Comfort Original 1L is sold in a 1L format. It is a liqueurs. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Southern Comfort Original 1L?",
+        "answer": "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient."
+      },
+      {
+        "question": "Is Southern Comfort Original 1L a good gift?",
+        "answer": "A liqueur is a thoughtful gift for anyone who likes after-dinner drinks and cocktails. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Southern Comfort Original 1L",
+    "metaDescription": "Buy Southern Comfort Original 1L online in Australia for $83.99 AUD. Liqueurs from Southern Comfort. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "cream liqueur liqueurs",
+      "disaronno amaretto liqueur",
+      "ginger liqueur",
+      "kahlua liqueur coffee",
+      "caramel liqueur",
+      "blood orange liqueur",
+      "liqueur coffee",
+      "best limoncello liqueur",
+      "chartreuse green liqueur",
+      "bols curacao liqueur",
+      "chocolate mint liqueur",
+      "whisky liqueur",
+      "amarula cream liqueur",
+      "amaretto disaronno liqueur",
+      "aperitif liqueur",
+      "blue coloured liqueur",
+      "strawberry and cream liqueur"
+    ],
+    "longDescription": [
+      "Southern Comfort Original 1L is Southern Comfort’s expression in this style. Liqueurs are sweetened spirits flavoured with fruit, herbs, spices, cream or other ingredients.",
+      "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient. Southern Comfort Original 1L is sold in a 1L format.",
+      "Southern Comfort Original 1L is $83.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Southern Comfort Original 1L"
+  },
+  {
+    "id": "prod-roku-gin",
+    "slug": "roku-gin",
+    "name": "Roku Gin",
+    "brand": "Roku",
+    "category": "spirit",
+    "subCategorySlug": "gin",
+    "subCategory": "Gin",
+    "country": "",
+    "price": 69.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/gin/roku-gin.jpg"
+    ],
+    "description": "Roku Gin (700ml) is a gin from Roku. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-ROKUGIN",
+    "primaryKeyword": "roku gin 700ml",
+    "secondaryKeywords": [
+      "roku gin 700ml",
+      "gin",
+      "tanqueray gin",
+      "gordons london dry gin",
+      "malfy gin",
+      "gin delivery",
+      "gordons gin",
+      "japanese gin",
+      "bombay gin",
+      "gordon's gin",
+      "australian gin",
+      "dry gin",
+      "gin brands",
+      "gin specials",
+      "gin and tonic cans"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Roku Gin cost in Australia?",
+        "answer": "Roku Gin is priced at $69.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Roku Gin online in Australia?",
+        "answer": "You can buy Roku Gin from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Roku Gin?",
+        "answer": "Roku Gin is sold in a 700ml format. It is a gin. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Roku Gin?",
+        "answer": "Serve gin with tonic and a citrus twist, or in a martini, Negroni or Gimlet."
+      },
+      {
+        "question": "Is Roku Gin a good gift?",
+        "answer": "Gin is one of the most popular spirit gifts, and gift sets pair well with tonic and garnishes. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Roku Gin 700ml | Roku Gin",
+    "metaDescription": "Buy Roku Gin (700ml) online in Australia for $69.99 AUD. Gin from Roku. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "gin bottle",
+      "flavoured gin",
+      "gin alcohol",
+      "gin premix",
+      "gin and tonic premix",
+      "gin cans",
+      "bottle of gin",
+      "glas gin tonic",
+      "good gin",
+      "sydney gin",
+      "premix gin",
+      "gin price",
+      "gin 1l",
+      "buy gin online australia",
+      "cal gin",
+      "le tribute gin",
+      "australia gin"
+    ],
+    "longDescription": [
+      "Roku Gin sits in our gin range, alongside 2 other Roku bottles. If you are searching for roku gin 700ml, this is the listing, with price, size and insured delivery shown above. Gin is a spirit flavoured mainly with juniper berries alongside other botanicals such as coriander, citrus peel and angelica.",
+      "Serve gin with tonic and a citrus twist, or in a martini, Negroni or Gimlet. Roku Gin is sold in a 700ml format.",
+      "Buy Roku Gin online in Australia for $69.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Roku Gin 700ml: Roku Gin"
+  },
+  {
+    "id": "prod-roku-gin-sakura-bloom",
+    "slug": "roku-gin-sakura-bloom",
+    "name": "Roku Gin Sakura Bloom",
+    "brand": "Roku",
+    "category": "spirit",
+    "subCategorySlug": "gin",
+    "subCategory": "Gin",
+    "country": "",
+    "price": 75.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/gin/roku-gin-sakura-bloom.jpg"
+    ],
+    "description": "Roku Gin Sakura Bloom (700ml) is a gin from Roku. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-ROKUGINSAKURABLOOM",
+    "primaryKeyword": "roku gin sakura bloom",
+    "secondaryKeywords": [
+      "roku gin 700ml",
+      "gin",
+      "tanqueray gin",
+      "gordons london dry gin",
+      "malfy gin",
+      "gin delivery",
+      "gordons gin",
+      "japanese gin",
+      "bombay gin",
+      "gordon's gin",
+      "australian gin",
+      "dry gin",
+      "gin brands",
+      "gin specials",
+      "gin and tonic cans"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Roku Gin Sakura Bloom cost in Australia?",
+        "answer": "Roku Gin Sakura Bloom is priced at $75.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Can I buy Roku Gin Sakura Bloom online and have it delivered in Australia?",
+        "answer": "You can buy Roku Gin Sakura Bloom from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Roku Gin Sakura Bloom?",
+        "answer": "Roku Gin Sakura Bloom is sold in a 700ml format. It is a gin. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Roku Gin Sakura Bloom?",
+        "answer": "Serve gin with tonic and a citrus twist, or in a martini, Negroni or Gimlet."
+      },
+      {
+        "question": "Is Roku Gin Sakura Bloom a good gift?",
+        "answer": "Gin is one of the most popular spirit gifts, and gift sets pair well with tonic and garnishes. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Roku Gin Sakura Bloom",
+    "metaDescription": "Buy Roku Gin Sakura Bloom (700ml) online in Australia for $75.99 AUD. Gin from Roku. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "gin bottle",
+      "flavoured gin",
+      "gin alcohol",
+      "gin premix",
+      "gin and tonic premix",
+      "gin cans",
+      "bottle of gin",
+      "glas gin tonic",
+      "good gin",
+      "sydney gin",
+      "premix gin",
+      "gin price",
+      "gin 1l",
+      "buy gin online australia",
+      "cal gin",
+      "le tribute gin",
+      "australia gin"
+    ],
+    "longDescription": [
+      "Roku Gin Sakura Bloom comes from Roku. Gin is a spirit flavoured mainly with juniper berries alongside other botanicals such as coriander, citrus peel and angelica.",
+      "Serve gin with tonic and a citrus twist, or in a martini, Negroni or Gimlet. Roku Gin Sakura Bloom is sold in a 700ml format.",
+      "If you are looking for roku gin sakura bloom, Roku Gin Sakura Bloom is available from Doctors of Whisky at $75.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+    ],
+    "h1": "Roku Gin Sakura Bloom"
+  },
+  {
+    "id": "prod-roku-gin-1l",
+    "slug": "roku-gin-1l",
+    "name": "Roku Gin 1L",
+    "brand": "Roku",
+    "category": "spirit",
+    "subCategorySlug": "gin",
+    "subCategory": "Gin",
+    "country": "",
+    "price": 117.99,
+    "abv": "",
+    "size": "1L",
+    "images": [
+      "/images/products/gin/roku-gin-1l.jpg"
+    ],
+    "description": "Roku Gin 1L is a gin from Roku. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-ROKUGIN1L",
+    "primaryKeyword": "roku gin 1l",
+    "secondaryKeywords": [
+      "gin",
+      "tanqueray gin",
+      "gordons london dry gin",
+      "malfy gin",
+      "gin delivery",
+      "gordons gin",
+      "japanese gin",
+      "bombay gin",
+      "gordon's gin",
+      "australian gin",
+      "dry gin",
+      "gin brands",
+      "gin specials",
+      "gin and tonic cans",
+      "gin bottle"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Roku Gin 1L cost in Australia?",
+        "answer": "Roku Gin 1L is priced at $117.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy roku gin 1l online in Australia?",
+        "answer": "You can buy Roku Gin 1L from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Roku Gin 1L?",
+        "answer": "Roku Gin 1L is sold in a 1L format. It is a gin. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Roku Gin 1L?",
+        "answer": "Serve gin with tonic and a citrus twist, or in a martini, Negroni or Gimlet."
+      },
+      {
+        "question": "Is Roku Gin 1L a good gift?",
+        "answer": "Gin is one of the most popular spirit gifts, and gift sets pair well with tonic and garnishes. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Roku Gin 1L",
+    "metaDescription": "Buy Roku Gin 1L online in Australia for $117.99 AUD. Gin from Roku. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "flavoured gin",
+      "gin alcohol",
+      "gin premix",
+      "gin and tonic premix",
+      "gin cans",
+      "bottle of gin",
+      "glas gin tonic",
+      "good gin",
+      "sydney gin",
+      "premix gin",
+      "gin price",
+      "gin 1l",
+      "buy gin online australia",
+      "cal gin",
+      "le tribute gin",
+      "australia gin"
+    ],
+    "longDescription": [
+      "Roku Gin 1L is Roku’s expression in this style. Gin is a spirit flavoured mainly with juniper berries alongside other botanicals such as coriander, citrus peel and angelica.",
+      "Serve gin with tonic and a citrus twist, or in a martini, Negroni or Gimlet. Roku Gin 1L is sold in a 1L format.",
+      "Roku Gin 1L is $117.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Roku Gin 1L"
+  },
+  {
+    "id": "prod-drambuie-scotch-whisky-liqueur",
+    "slug": "drambuie-scotch-whisky-liqueur",
+    "name": "Drambuie Scotch Whisky Liqueur",
+    "brand": "Drambuie",
+    "category": "spirit",
+    "subCategorySlug": "liqueur",
+    "subCategory": "Liqueurs",
+    "country": "",
+    "price": 82.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/liqueur/drambuie-scotch-whisky-liqueur.jpg"
+    ],
+    "description": "Drambuie Scotch Whisky Liqueur (700ml) is a liqueurs from Drambuie. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-DRAMBUIESCOTCHWHISKYLIQU",
+    "primaryKeyword": "drambuie scotch whisky liqueur",
+    "secondaryKeywords": [
+      "drambuie liqueur",
+      "coffee liqueur",
+      "orange liqueur",
+      "germain liqueur",
+      "liqueurs",
+      "hazelnut liqueur",
+      "kahlua coffee liqueur",
+      "banana liqueur",
+      "sour apple liqueur",
+      "peach liqueur",
+      "baileys irish cream liqueur 1 litre",
+      "baileys liqueur 1l",
+      "cream liqueur",
+      "orange flavoured liqueur",
+      "whiskey liqueur"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Drambuie Scotch Whisky Liqueur cost in Australia?",
+        "answer": "Drambuie Scotch Whisky Liqueur is priced at $82.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Can I buy Drambuie Scotch Whisky Liqueur online and have it delivered in Australia?",
+        "answer": "You can buy Drambuie Scotch Whisky Liqueur from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Drambuie Scotch Whisky Liqueur?",
+        "answer": "Drambuie Scotch Whisky Liqueur is sold in a 700ml format. It is a liqueurs. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Drambuie Scotch Whisky Liqueur?",
+        "answer": "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient."
+      },
+      {
+        "question": "Is Drambuie Scotch Whisky Liqueur a good gift?",
+        "answer": "A liqueur is a thoughtful gift for anyone who likes after-dinner drinks and cocktails. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Drambuie Scotch Whisky Liqueur",
+    "metaDescription": "Buy Drambuie Scotch Whisky Liqueur (700ml) online in Australia for $82.99 AUD. Liqueurs from Drambuie. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "cream liqueur liqueurs",
+      "disaronno amaretto liqueur",
+      "ginger liqueur",
+      "kahlua liqueur coffee",
+      "caramel liqueur",
+      "blood orange liqueur",
+      "liqueur coffee",
+      "best limoncello liqueur",
+      "chartreuse green liqueur",
+      "bols curacao liqueur",
+      "chocolate mint liqueur",
+      "whisky liqueur",
+      "amarula cream liqueur",
+      "amaretto disaronno liqueur",
+      "aperitif liqueur",
+      "blue coloured liqueur",
+      "strawberry and cream liqueur"
+    ],
+    "longDescription": [
+      "Drambuie Scotch Whisky Liqueur comes from Drambuie. Liqueurs are sweetened spirits flavoured with fruit, herbs, spices, cream or other ingredients.",
+      "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient. Drambuie Scotch Whisky Liqueur is sold in a 700ml format.",
+      "If you are looking for drambuie scotch whisky liqueur, Drambuie Scotch Whisky Liqueur is available from Doctors of Whisky at $82.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+    ],
+    "h1": "Drambuie Scotch Whisky Liqueur"
+  },
+  {
+    "id": "prod-st-germain-elderflower-liqueur",
+    "slug": "st-germain-elderflower-liqueur",
+    "name": "St. Germain Elderflower Liqueur",
+    "brand": "St Germain",
+    "category": "spirit",
+    "subCategorySlug": "liqueur",
+    "subCategory": "Liqueurs",
+    "country": "",
+    "price": 71.99,
+    "abv": "",
+    "size": "750ml",
+    "images": [
+      "/images/products/liqueur/st-germain-elderflower-liqueur.jpg"
+    ],
+    "description": "St. Germain Elderflower Liqueur (750ml) is a liqueurs from St Germain. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-STGERMAINELDERFLOWERLIQU",
+    "primaryKeyword": "st germain elderflower liqueur",
+    "secondaryKeywords": [
+      "st germain elderflower liqueur 750ml",
+      "st germain liquor",
+      "germain liqueur",
+      "coffee liqueur",
+      "orange liqueur",
+      "liqueurs",
+      "hazelnut liqueur",
+      "kahlua coffee liqueur",
+      "banana liqueur",
+      "sour apple liqueur",
+      "peach liqueur",
+      "baileys irish cream liqueur 1 litre",
+      "baileys liqueur 1l",
+      "cream liqueur",
+      "orange flavoured liqueur"
+    ],
+    "faqs": [
+      {
+        "question": "How much does St. Germain Elderflower Liqueur cost in Australia?",
+        "answer": "St. Germain Elderflower Liqueur is priced at $71.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy St. Germain Elderflower Liqueur online in Australia?",
+        "answer": "You can buy St. Germain Elderflower Liqueur from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is St. Germain Elderflower Liqueur?",
+        "answer": "St. Germain Elderflower Liqueur is sold in a 750ml format. It is a liqueurs. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve St. Germain Elderflower Liqueur?",
+        "answer": "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient."
+      },
+      {
+        "question": "Is St. Germain Elderflower Liqueur a good gift?",
+        "answer": "A liqueur is a thoughtful gift for anyone who likes after-dinner drinks and cocktails. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "St. Germain Elderflower Liqueur",
+    "metaDescription": "Buy St. Germain Elderflower Liqueur (750ml) online in Australia for $71.99 AUD. Liqueurs from St Germain. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "whiskey liqueur",
+      "cream liqueur liqueurs",
+      "disaronno amaretto liqueur",
+      "ginger liqueur",
+      "kahlua liqueur coffee",
+      "caramel liqueur",
+      "blood orange liqueur",
+      "liqueur coffee",
+      "best limoncello liqueur",
+      "chartreuse green liqueur",
+      "bols curacao liqueur",
+      "chocolate mint liqueur",
+      "whisky liqueur",
+      "amarula cream liqueur",
+      "amaretto disaronno liqueur",
+      "aperitif liqueur",
+      "blue coloured liqueur",
+      "strawberry and cream liqueur"
+    ],
+    "longDescription": [
+      "St. Germain Elderflower Liqueur sits in our liqueurs range. Liqueurs are sweetened spirits flavoured with fruit, herbs, spices, cream or other ingredients.",
+      "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient. St. Germain Elderflower Liqueur is sold in a 750ml format.",
+      "Buy St. Germain Elderflower Liqueur online in Australia for $71.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "St. Germain Elderflower Liqueur"
+  },
+  {
+    "id": "prod-the-glenlivet-12-year-old",
+    "slug": "the-glenlivet-12-year-old",
+    "name": "The Glenlivet 12 Year Old",
+    "brand": "Glenlivet",
+    "category": "whisky",
+    "subCategorySlug": "scotch-whisky",
+    "subCategory": "Scotch Whisky",
+    "country": "",
+    "price": 88.99,
+    "age": "12 Years",
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/scotch-whisky/the-glenlivet-12-year-old.jpg"
+    ],
+    "description": "The Glenlivet 12 Year Old (700ml) is a scotch whisky from Glenlivet. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-THEGLENLIVET12YEAROLD",
+    "primaryKeyword": "the glenlivet 12 year old",
+    "secondaryKeywords": [
+      "glenlivet 12 year old",
+      "glenlivet 12 year",
+      "glenlivet 12",
+      "the glenlivet 12",
+      "glenlivet whiskey",
+      "glenlivet scotch",
+      "glenlivet single malt",
+      "the glenlivet single malt scotch whisky",
+      "glenlivet whiskey single malt",
+      "whisky single malt glenlivet",
+      "glenlivet whisky",
+      "glenlivet scotch whiskey",
+      "the glenlivet scotch single malt",
+      "glenlivet malt whisky"
+    ],
+    "faqs": [
+      {
+        "question": "How much does The Glenlivet 12 Year Old cost in Australia?",
+        "answer": "The Glenlivet 12 Year Old is priced at $88.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Can I buy The Glenlivet 12 Year Old online and have it delivered in Australia?",
+        "answer": "You can buy The Glenlivet 12 Year Old from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is The Glenlivet 12 Year Old?",
+        "answer": "The Glenlivet 12 Year Old is sold in a 700ml format and carries an age statement of 12 Years. It is a scotch whisky. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve The Glenlivet 12 Year Old?",
+        "answer": "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball."
+      },
+      {
+        "question": "Is The Glenlivet 12 Year Old a good gift?",
+        "answer": "Scotch is a classic gift for whisky lovers, and age-stated single malts and blended luxury bottles suit milestone occasions. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "The Glenlivet 12 Year Old",
+    "metaDescription": "Buy The Glenlivet 12 Year Old (700ml) online in Australia for $88.99 AUD. Scotch Whisky from Glenlivet. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "the glenlivet single malt scotch",
+      "glenlivet price",
+      "whisky",
+      "scotch",
+      "glenfiddich 12",
+      "johnnie walker",
+      "jameson whisky",
+      "japanese whiskey",
+      "single malt",
+      "macallan",
+      "hibiki whiskey",
+      "bourbon whiskey",
+      "single malt whiskey",
+      "dimple whiskey",
+      "macallan whiskey",
+      "royal salute",
+      "scotch whiskey",
+      "whisky malt single",
+      "singleton whiskey",
+      "dalmore whisky"
+    ],
+    "longDescription": [
+      "The Glenlivet 12 Year Old comes from Glenlivet. Scotch whisky is whisky made in Scotland from malted barley and other cereals, distilled and matured in oak casks for at least three years under the Scotch Whisky Regulations 2009.",
+      "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball. The Glenlivet 12 Year Old is sold in a 700ml format.",
+      "If you are looking for whisky single malt glenlivet, The Glenlivet 12 Year Old is available from Doctors of Whisky at $88.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+    ],
+    "h1": "The Glenlivet 12 Year Old"
+  },
+  {
+    "id": "prod-the-glenlivet-founder-s-reserve",
+    "slug": "the-glenlivet-founder-s-reserve",
+    "name": "The Glenlivet Founder's Reserve",
+    "brand": "Glenlivet",
+    "category": "whisky",
+    "subCategorySlug": "scotch-whisky",
+    "subCategory": "Scotch Whisky",
+    "country": "",
+    "price": 80.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/scotch-whisky/the-glenlivet-founder-s-reserve.jpg"
+    ],
+    "description": "The Glenlivet Founder's Reserve (700ml) is a scotch whisky from Glenlivet. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-THEGLENLIVETFOUNDERSRESE",
+    "primaryKeyword": "the glenlivet founder s reserve",
+    "secondaryKeywords": [
+      "glenlivet founder reserve",
+      "glenlivet whiskey",
+      "glenlivet scotch",
+      "glenlivet single malt",
+      "the glenlivet single malt scotch whisky",
+      "glenlivet whiskey single malt",
+      "whisky single malt glenlivet",
+      "glenlivet whisky",
+      "glenlivet scotch whiskey",
+      "the glenlivet scotch single malt",
+      "glenlivet malt whisky",
+      "the glenlivet single malt scotch",
+      "glenlivet price",
+      "glenlivet single malt whisky",
+      "the glenlivet price"
+    ],
+    "faqs": [
+      {
+        "question": "How much does The Glenlivet Founder's Reserve cost in Australia?",
+        "answer": "The Glenlivet Founder's Reserve is priced at $80.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy The Glenlivet Founder's Reserve online in Australia?",
+        "answer": "You can buy The Glenlivet Founder's Reserve from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is The Glenlivet Founder's Reserve?",
+        "answer": "The Glenlivet Founder's Reserve is sold in a 700ml format. It is a scotch whisky. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve The Glenlivet Founder's Reserve?",
+        "answer": "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball."
+      },
+      {
+        "question": "Is The Glenlivet Founder's Reserve a good gift?",
+        "answer": "Scotch is a classic gift for whisky lovers, and age-stated single malts and blended luxury bottles suit milestone occasions. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "The Glenlivet Founder's Reserve",
+    "metaDescription": "Buy The Glenlivet Founder's Reserve (700ml) online in Australia for $80.99 AUD. Scotch Whisky from Glenlivet. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "whisky",
+      "scotch",
+      "glenfiddich 12",
+      "johnnie walker",
+      "jameson whisky",
+      "japanese whiskey",
+      "single malt",
+      "macallan",
+      "hibiki whiskey",
+      "bourbon whiskey",
+      "single malt whiskey",
+      "dimple whiskey",
+      "macallan whiskey",
+      "royal salute",
+      "scotch whiskey",
+      "whisky malt single",
+      "singleton whiskey",
+      "dalmore whisky",
+      "single malt scotch whisky",
+      "rye whiskey"
+    ],
+    "longDescription": [
+      "The Glenlivet Founder's Reserve sits in our scotch whisky range, alongside 4 other Glenlivet bottles. Scotch whisky is whisky made in Scotland from malted barley and other cereals, distilled and matured in oak casks for at least three years under the Scotch Whisky Regulations 2009.",
+      "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball. The Glenlivet Founder's Reserve is sold in a 700ml format.",
+      "Buy The Glenlivet Founder's Reserve online in Australia for $80.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "The Glenlivet Founder's Reserve"
+  },
+  {
+    "id": "prod-the-glenlivet-captains-reserve-single-malt-scotch-whisky",
+    "slug": "the-glenlivet-captains-reserve-single-malt-scotch-whisky",
+    "name": "The Glenlivet Captains Reserve Single Malt Scotch Whisky",
+    "brand": "Glenlivet",
+    "category": "whisky",
+    "subCategorySlug": "scotch-whisky",
+    "subCategory": "Scotch Whisky",
+    "country": "",
+    "price": 127.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/scotch-whisky/the-glenlivet-captains-reserve-single-malt-scotch-whisky.jpg"
+    ],
+    "description": "The Glenlivet Captains Reserve Single Malt Scotch Whisky (700ml) is a scotch whisky from Glenlivet. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-THEGLENLIVETCAPTAINSRESE",
+    "primaryKeyword": "the glenlivet captains reserve single",
+    "secondaryKeywords": [
+      "glenlivet whiskey",
+      "glenlivet scotch",
+      "glenlivet single malt",
+      "the glenlivet single malt scotch whisky",
+      "glenlivet whiskey single malt",
+      "whisky single malt glenlivet",
+      "glenlivet whisky",
+      "glenlivet scotch whiskey",
+      "the glenlivet scotch single malt",
+      "glenlivet malt whisky",
+      "the glenlivet single malt scotch",
+      "glenlivet price",
+      "glenlivet single malt whisky",
+      "the glenlivet price",
+      "whisky"
+    ],
+    "faqs": [
+      {
+        "question": "How much does The Glenlivet Captains Reserve Single Malt Scotch Whisky cost in Australia?",
+        "answer": "The Glenlivet Captains Reserve Single Malt Scotch Whisky is priced at $127.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy glenlivet whiskey online in Australia?",
+        "answer": "You can buy The Glenlivet Captains Reserve Single Malt Scotch Whisky from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is The Glenlivet Captains Reserve Single Malt Scotch Whisky?",
+        "answer": "The Glenlivet Captains Reserve Single Malt Scotch Whisky is sold in a 700ml format. It is a scotch whisky. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve The Glenlivet Captains Reserve Single Malt Scotch Whisky?",
+        "answer": "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball."
+      },
+      {
+        "question": "Is The Glenlivet Captains Reserve Single Malt Scotch Whisky a good gift?",
+        "answer": "Scotch is a classic gift for whisky lovers, and age-stated single malts and blended luxury bottles suit milestone occasions. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "The Glenlivet Captains Reserve Single Malt Scotch Whisky",
+    "metaDescription": "Buy The Glenlivet Captains Reserve Single Malt Scotch Whisky (700ml) online in Australia for $127.99 AUD. Scotch Whisky from Glenlivet. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "scotch",
+      "glenfiddich 12",
+      "johnnie walker",
+      "jameson whisky",
+      "japanese whiskey",
+      "single malt",
+      "macallan",
+      "hibiki whiskey",
+      "bourbon whiskey",
+      "single malt whiskey",
+      "dimple whiskey",
+      "macallan whiskey",
+      "royal salute",
+      "scotch whiskey",
+      "whisky malt single",
+      "singleton whiskey",
+      "dalmore whisky",
+      "single malt scotch whisky",
+      "rye whiskey",
+      "macallan whisky"
+    ],
+    "longDescription": [
+      "The Glenlivet Captains Reserve Single Malt Scotch Whisky is Glenlivet’s expression in this style. Scotch whisky is whisky made in Scotland from malted barley and other cereals, distilled and matured in oak casks for at least three years under the Scotch Whisky Regulations 2009.",
+      "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball. The Glenlivet Captains Reserve Single Malt Scotch Whisky is sold in a 700ml format.",
+      "The Glenlivet Captains Reserve Single Malt Scotch Whisky is $127.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "The Glenlivet Captains Reserve Single Malt Scotch Whisky"
   }
 ];
 

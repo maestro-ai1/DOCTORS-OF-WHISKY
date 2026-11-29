@@ -147,6 +147,36 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   ]
  },
  {
+  "slug": "canadian-club",
+  "brand": "Canadian Club",
+  "primary": {
+   "kw": "canadian club",
+   "vol": 14800,
+   "kd": 20,
+   "intent": "Informational"
+  },
+  "secondary": [
+   {
+    "kw": "canadian club lemon crush",
+    "vol": 1900,
+    "kd": 11,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "canadian club whisky",
+    "vol": 1600,
+    "kd": 11,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "canadian club and dry",
+    "vol": 1300,
+    "kd": 14,
+    "intent": "Commercial"
+   }
+  ]
+ },
+ {
   "slug": "hennessy",
   "brand": "Hennessy",
   "primary": {
@@ -184,6 +214,102 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "kw": "cognac hennessy paradis",
     "vol": 480,
     "kd": 12,
+    "intent": "Commercial"
+   }
+  ]
+ },
+ {
+  "slug": "jagermeister",
+  "brand": "Jagermeister",
+  "primary": {
+   "kw": "jagermeister",
+   "vol": 12100,
+   "kd": 27,
+   "intent": "Transactional"
+  },
+  "secondary": [
+   {
+    "kw": "jagermeister cost",
+    "vol": 720,
+    "kd": 12,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "jagermeister 700ml",
+    "vol": 170,
+    "kd": 9,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "jagermeister alcohol price",
+    "vol": 170,
+    "kd": 9,
+    "intent": "Transactional"
+   }
+  ]
+ },
+ {
+  "slug": "malibu",
+  "brand": "Malibu",
+  "primary": {
+   "kw": "malibu",
+   "vol": 12100,
+   "kd": 21,
+   "intent": "Transactional"
+  },
+  "secondary": [
+   {
+    "kw": "malibu rum",
+    "vol": 2900,
+    "kd": 20,
+    "intent": "Transactional"
+   },
+   {
+    "kw": "malibu 700ml",
+    "vol": 590,
+    "kd": 10,
+    "intent": "Transactional"
+   },
+   {
+    "kw": "malibu rum cost",
+    "vol": 210,
+    "kd": 11,
+    "intent": "Transactional"
+   },
+   {
+    "kw": "malibu alcohol price",
+    "vol": 210,
+    "kd": 10,
+    "intent": "Transactional"
+   }
+  ]
+ },
+ {
+  "slug": "chartreuse",
+  "brand": "Chartreuse",
+  "primary": {
+   "kw": "chartreuse",
+   "vol": 9900,
+   "kd": 26,
+   "intent": "Transactional"
+  },
+  "secondary": [
+   {
+    "kw": "chartreuse green",
+    "vol": 480,
+    "kd": 17,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "chartreuse green liqueur",
+    "vol": 170,
+    "kd": 20,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "chartreuse yellow",
+    "vol": 140,
+    "kd": 11,
     "intent": "Commercial"
    }
   ]
@@ -579,6 +705,36 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   ]
  },
  {
+  "slug": "roku",
+  "brand": "Roku",
+  "primary": {
+   "kw": "roku gin",
+   "vol": 6600,
+   "kd": 17,
+   "intent": "Commercial"
+  },
+  "secondary": [
+   {
+    "kw": "roku gin 700ml",
+    "vol": 390,
+    "kd": 11,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "roku gin suntory",
+    "vol": 110,
+    "kd": 16,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "suntory roku gin",
+    "vol": 110,
+    "kd": 21,
+    "intent": "Commercial"
+   }
+  ]
+ },
+ {
   "slug": "macallan",
   "brand": "Macallan",
   "primary": {
@@ -959,6 +1115,48 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "vol": 480,
     "kd": 27,
     "intent": "Transactional"
+   }
+  ]
+ },
+ {
+  "slug": "glenlivet",
+  "brand": "Glenlivet",
+  "primary": {
+   "kw": "glenlivet 12",
+   "vol": 2900,
+   "kd": 17,
+   "intent": "Commercial"
+  },
+  "secondary": [
+   {
+    "kw": "glenlivet founders reserve",
+    "vol": 1000,
+    "kd": 24,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "glenlivet 15",
+    "vol": 720,
+    "kd": 19,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "glenlivet whiskey",
+    "vol": 390,
+    "kd": 17,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "glenlivet scotch",
+    "vol": 260,
+    "kd": 13,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "glenlivet single malt",
+    "vol": 260,
+    "kd": 14,
+    "intent": "Commercial"
    }
   ]
  },
