@@ -120,3 +120,6 @@ Product pages: start with brands that have hubs (Glenfiddich, Macallan, Johnnie 
 ## 2026-11-29 session
 - Requested in Google today (quota then exhausted): /brands/fireball/, /brands/mumm/, /shop/other/collection/soju/ (soju was already indexed, re-requested after the new primary).
 - **Next session, in this order:** /brands/chandon/ (already indexed, refresh), /brands/bacardi/, /brands/wild-turkey/, /brands/hibiki/, /shop/spirit/collection/orange-liqueur/, then the new hubs from batch 2: /brands/jagermeister/ (12,100), /brands/malibu/ (12,100), /brands/chartreuse/ (9,900), /brands/canadian-club/ (14,800), /brands/glenlivet/, /brands/roku/.
+
+## 2026-11-29 (gap batch)
+Next GSC top-5 when quota allows: /brands/beefeater/, /brands/fortaleza/, /shop/whisky/monkey-shoulder-batch-27-blended-malt-scotch-whisky-700ml/ (check slug), /brands/malibu/, /brands/jagermeister/. IndexNow sent for 865 URLs.
