@@ -229,8 +229,8 @@ export function salesNotificationEmail(o: OrderRecord) {
     `${refBox(o)}
 ${detailsTable('Customer', customerRows(o))}
 ${itemsHtml(o)}
-<p style="margin:0 0 6px">${button(admin, crypto ? 'Open admin' : 'Send payment details', '#d4af37')}</p>
-${crypto ? '<p style="font-size:12px;color:#a3a3a3;line-height:1.5;margin:6px 0 0">Crypto order: the customer has been sent to the wallet page. You will get a separate email when they upload their payment screenshot.</p>' : ''}`,
+<p style="margin:0 0 6px">${button(admin, 'Send payment details', '#d4af37')}</p>
+${crypto ? '<p style="font-size:12px;color:#a3a3a3;line-height:1.5;margin:6px 0 0">Crypto order (12% discount applied): send the wallet details from the admin portal.</p>' : ''}`,
   );
   const text = `NEW ORDER ${o.ref}
 
@@ -243,7 +243,7 @@ Payment: ${o.paymentMethodName}
 
 ${itemsText(o)}
 
-${crypto ? 'Open admin' : 'Send payment details'}: ${admin}`;
+Send payment details: ${admin}`;
   return { subject, html, text };
 }
 

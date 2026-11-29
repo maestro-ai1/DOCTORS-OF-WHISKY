@@ -57,7 +57,7 @@ function ThankYouOrderContent() {
           {stored?.confirmationEmail === 'sent' ? (
             <p className="text-xs sm:text-sm text-neutral-400 leading-relaxed font-light flex items-center justify-center gap-1.5">
               <Mail className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span>A confirmation with payment details has been emailed to {stored.customerEmail || 'you'}.</span>
+              <span>We have emailed your order confirmation to {stored.customerEmail || 'you'}.</span>
             </p>
           ) : stored ? (
             <p className="text-xs sm:text-sm text-amber-300 leading-relaxed">
@@ -102,9 +102,9 @@ function ThankYouOrderContent() {
             <ShieldCheck className="w-4 h-4 text-emerald-400" />
             <span>Next steps:</span>
           </h4>
-          <p className="text-neutral-400">1. We will email your payment details shortly. Please check your inbox (and spam).</p>
-          <p className="text-neutral-400">2. Pay using those details with {orderRef} as the payment reference, then send us a screenshot (upload link in the email, or WhatsApp).</p>
-          <p className="text-neutral-400">3. Your order is confirmed once payment is received. A tracking number will be provided. Refund or re-ship within 7 days.</p>
+          <p className="text-neutral-400">1. We email you the payment details shortly. Please check your inbox (and spam).</p>
+          <p className="text-neutral-400">2. Pay using those details with {orderRef} as the payment reference, then reply with a screenshot (email or WhatsApp).</p>
+          <p className="text-neutral-400">3. Your order is confirmed once payment is received, and we email your tracking number.</p>
         </div>
 
         <div className="space-y-3 pt-2">

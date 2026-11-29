@@ -1,8 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { CONTACT } from '@/lib/config';
 import { clientIp } from '@/lib/admin/guard';
-import { payPageUrl } from '@/lib/orders/link-token';
-import { customerOrderEmail, isCryptoOrder, siteOrigin, orderWhatsappText, salesNotificationEmail, whatsappLink } from '@/lib/mail/templates';
+import { customerOrderEmail, orderWhatsappText, salesNotificationEmail, whatsappLink } from '@/lib/mail/templates';
 import { SALES_EMAIL, isMailConfigured, sendMail } from '@/lib/mail/transport';
 import { priceOrder } from '@/lib/orders/pricing';
 import { getOrder, isPersistent, newOrderRef, rateLimit, saveOrder } from '@/lib/orders/store';
@@ -82,9 +81,8 @@ export async function POST(req: NextRequest) {
     replies: [],
   };
 
-  // Crypto orders go straight to the wallet page: the signed link works as the customer's private key to it.
-  const payUrl = isCryptoOrder(order) ? payPageUrl(order.ref, siteOrigin()) : null;
-  if (payUrl) order.status = 'awaiting_payment';
+  // No payment details are shown on the site or sent automatically: the shop emails them from the admin portal.
+  const payUrl: string | null = null;
 
   // 7. Persist first, so a mail outage can never lose an order
   let stored = false;
@@ -134,7 +132,6 @@ export async function POST(req: NextRequest) {
       success: true,
       orderRef: order.ref,
       order: summary,
-      payPath: payUrl ? new URL(payUrl).pathname + new URL(payUrl).search : undefined,
       confirmationEmail: customerRes.ok ? 'sent' : 'failed',
       whatsappUrl: whatsappLink(orderWhatsappText(order)),
       contact: { phone: CONTACT.phone, email: CONTACT.email },

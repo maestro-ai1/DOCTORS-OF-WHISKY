@@ -4,7 +4,7 @@ import React from 'react';
 import Image from 'next/image';
 import Link from '@/components/AppLink';
 import { useCart } from '@/lib/context/CartContext';
-import { SHOP_RULES, PAYMENT_METHODS, CONTACT } from '@/lib/config';
+import { SHOP_RULES, CHECKOUT_PAYMENT_METHODS, CONTACT } from '@/lib/config';
 import {
   X,
   ShoppingBag,
@@ -221,7 +221,7 @@ export function CartDrawer() {
                 </label>
 
                 <div className="grid grid-cols-2 gap-1.5 text-xs">
-                  {PAYMENT_METHODS.map((method) => {
+                  {CHECKOUT_PAYMENT_METHODS.map((method) => {
                     const isSelected = paymentMethod === method.id;
                     return (
                       <button

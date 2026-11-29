@@ -158,7 +158,7 @@ export default function ContactPage() {
               {!submitted ? (
                 <form onSubmit={handleSubmit} className="space-y-4">
                   <h2 className="text-xl font-serif font-bold text-neutral-100 mb-2">
-                    Send a Message to the Sommelier Desk
+                    Send us a message
                   </h2>
 
                   {errorMsg && (
@@ -217,23 +217,22 @@ export default function ContactPage() {
                         onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                         className="w-full px-3.5 py-2.5 rounded-xl bg-neutral-950 border border-neutral-800 text-neutral-100 text-xs focus:border-amber-500 focus:outline-none"
                       >
-                        <option value="General Allocation Inquiry">General Allocation Inquiry</option>
-                        <option value="Sourcing Specific Rare Vintage">Sourcing Specific Rare Vintage</option>
-                        <option value="Sydney Vault Private Viewing">Sydney Vault Private Viewing</option>
-                        <option value="Corporate / Wholesale Order">Corporate / Wholesale Order</option>
-                        <option value="Payment / Crypto Verification">Payment / Crypto Verification</option>
+                        <option value="General Allocation Inquiry">General question</option>
+                        <option value="Order or payment question">Order or payment question</option>
+                        <option value="Sourcing Specific Rare Vintage">Find me a bottle</option>
+                        <option value="Corporate / Wholesale Order">Corporate / wholesale order</option>
                       </select>
                     </div>
                   </div>
 
                   <div className="space-y-1">
-                    <label className="text-xs text-neutral-400">Your Message / Bottle Requirements *</label>
+                    <label className="text-xs text-neutral-400">Your message *</label>
                     <textarea
                       required
                       rows={5}
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      placeholder="Please include bottle names, specific vintage years, or delivery deadlines..."
+                      placeholder="How can we help? Include the bottle name or your order number if you have one."
                       className="w-full px-3.5 py-2.5 rounded-xl bg-neutral-950 border border-neutral-800 text-neutral-100 text-xs focus:border-amber-500 focus:outline-none resize-none"
                     />
                   </div>
@@ -250,7 +249,7 @@ export default function ContactPage() {
                     className="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-amber-700 via-amber-600 to-amber-700 hover:from-amber-600 hover:to-amber-500 text-neutral-950 font-bold text-xs uppercase tracking-wider shadow-lg flex items-center justify-center gap-2 transition-all"
                   >
                     <Send className="w-4 h-4" />
-                    <span>{isSubmitting ? 'Transmitting Message...' : 'Submit Concierge Inquiry'}</span>
+                    <span>{isSubmitting ? 'Sending...' : 'Send message'}</span>
                   </button>
                 </form>
               ) : (
@@ -259,10 +258,10 @@ export default function ContactPage() {
                     <CheckCircle className="w-8 h-8" />
                   </div>
                   <h3 className="text-2xl font-serif font-bold text-neutral-100">
-                    Inquiry Received
+                    Message sent
                   </h3>
                   <p className="text-xs sm:text-sm text-neutral-400 max-w-sm mx-auto leading-relaxed">
-                    Thank you. A Doctors of Whisky sommelier will review your request and reply via email or phone within 2 hours during operating hours.
+                    Thank you. We will reply by email, usually within a few hours during opening hours.
                   </p>
                   <button
                     type="button"

@@ -50,7 +50,7 @@ export const PAYMENT_METHODS: { id: string; name: string; badge: string; details
     badge: 'Instant Bank Transfer',
     details: 'payments@doctorsofwhisky.com.au',
     type: 'payid',
-    note: 'Instant settlement via major Australian Banks (ANZ, CommBank, NAB, Westpac).',
+    note: 'Pay from your banking app. We email you the details.',
   },
   {
     id: 'bank-transfer',
@@ -58,7 +58,7 @@ export const PAYMENT_METHODS: { id: string; name: string; badge: string; details
     badge: 'Standard EFT',
     details: 'BSB: 082-057 | Account: 9482-11049 | Name: Doctors of Whisky Pty Ltd',
     type: 'bank',
-    note: 'Include your Order Reference (e.g. DOW-XXXX) in payment description.',
+    note: 'Standard bank transfer. We email you the details.',
   },
   {
     id: 'crypto',
@@ -66,7 +66,7 @@ export const PAYMENT_METHODS: { id: string; name: string; badge: string; details
     badge: '12% Instant Savings',
     details: CRYPTO_WALLETS.map((w) => `${w.label} (${w.network}): ${w.address}`).join('\n'),
     type: 'crypto',
-    note: 'Choose Bitcoin, USDT (TRC20) or USDT (ERC20) on the next page. Your wallet address and QR code appear straight after you place the order.',
+    note: 'Bitcoin or USDT, 12% off. We email you the wallet details.',
   },
   {
     id: 'crypto-btc',

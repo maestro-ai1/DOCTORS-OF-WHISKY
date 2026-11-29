@@ -4,19 +4,9 @@ import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { useCart } from '@/lib/context/CartContext';
 import Link from 'next/link';
-import { CHECKOUT_PAYMENT_METHODS, PAYMENT_METHODS, CONTACT, SITE } from '@/lib/config';
-import { CopyField } from '@/components/CopyField';
+import { CHECKOUT_PAYMENT_METHODS, PAYMENT_METHODS, CONTACT } from '@/lib/config';
 import { validateCustomer } from '@/lib/orders/validate';
-import {
-  ShieldCheck,
-  CreditCard,
-  Building,
-  Coins,
-  CheckCircle,
-  Truck,
-  Phone,
-  Lock,
-} from 'lucide-react';
+import { ShieldCheck, Truck, Phone, Lock } from 'lucide-react';
 
 // Gold, bold and large (16px stops iPhones zooming in) so the form reads clearly on the black theme.
 const INPUT = 'w-full px-4 py-3 rounded-xl bg-neutral-900 border-2 border-amber-700/70 text-amber-300 font-bold text-base placeholder:text-neutral-500 placeholder:font-normal focus:border-amber-400 focus:outline-none focus:ring-2 focus:ring-amber-500/30 aria-[invalid=true]:border-red-500';
@@ -108,13 +98,8 @@ export function CheckoutForm() {
         JSON.stringify({ orderRef: data.orderRef, order: data.order, whatsappUrl: data.whatsappUrl, confirmationEmail: data.confirmationEmail, customerEmail: formData.email }),
       );
       clearCart();
-      // Crypto orders go straight to the private wallet page; PayID and bank transfer keep the existing thank-you page.
-      if (isCryptoPayment && data.payPath) {
-        // Full page load: the pay page is exempt from the age gate. Empty the saved cart first so it is not restored.
-        try { localStorage.removeItem(SITE.cartKey); } catch { /* ignore */ }
-        window.location.assign(data.payPath);
-      }
-      else router.push(`/thank-you-order?ref=${encodeURIComponent(data.orderRef)}`);
+      // Every payment method ends on the same thank-you page; the shop emails the payment details.
+      router.push(`/thank-you-order?ref=${encodeURIComponent(data.orderRef)}`);
     } catch (err) {
       console.error(err);
       setErrorMsg('Network error. Your order has not been placed. Please try again or order on WhatsApp.');
@@ -133,8 +118,8 @@ export function CheckoutForm() {
               <Lock className="w-5 h-5" />
             </div>
             <div>
-              <h1 className="font-serif font-bold text-2xl sm:text-3xl text-neutral-100">Secure Checkout</h1>
-              <p className="text-xs sm:text-sm text-neutral-400">Insured transit · Sydney dispatch</p>
+              <h1 className="font-serif font-bold text-2xl sm:text-3xl text-neutral-100">Checkout</h1>
+              <p className="text-xs sm:text-sm text-neutral-400">Delivery details, then choose how to pay</p>
             </div>
           </div>
           <Link href="/shop/" className="text-sm font-semibold text-amber-400 hover:text-amber-300 underline underline-offset-4 shrink-0">Keep shopping</Link>
@@ -342,36 +327,10 @@ export function CheckoutForm() {
               </div>
             </div>
 
-            {/* Direct CopyField Details for Selected Method */}
-            <div className="p-4 rounded-xl bg-neutral-900 border border-amber-900/40 space-y-3">
-              <span className="text-[10px] uppercase tracking-wider font-bold text-amber-400 block">
-                {currentPayment.type === 'crypto' ? 'Crypto payment' : 'Payment details (tap to copy)'}
-              </span>
-
-              {paymentMethod === 'payid' && (
-                <CopyField
-                  label="Official Doctors of Whisky PayID"
-                  value="payments@doctorsofwhisky.com.au"
-                />
-              )}
-
-              {paymentMethod === 'bank-transfer' && (
-                <div className="space-y-2">
-                  <CopyField label="BSB Number" value="082-057" />
-                  <CopyField label="Account Number" value="9482-11049" />
-                  <CopyField label="Account Name" value="Doctors of Whisky Pty Ltd" mono={false} />
-                </div>
-              )}
-
-              {currentPayment.type === 'crypto' && (
-                <div className="space-y-2">
-                  <div className="text-[11px] text-emerald-400 font-bold">
-                    ✓ 12% Instant Savings Applied: -${cryptoDiscountAmount.toFixed(2)} AUD
-                  </div>
-                  <p className="text-xs text-neutral-300">After you place the order you go straight to the crypto payment page: choose Bitcoin, USDT (TRC20) or USDT (ERC20), scan the QR code or copy the address, pay, then upload your screenshot.</p>
-                </div>
-              )}
-            </div>
+            <p className="text-sm text-neutral-300 leading-snug">
+              You do not pay on this page. After you place your order we email you the payment details for <strong className="text-amber-300">{currentPayment.name}</strong>.
+              {isCryptoPayment && <span className="text-emerald-400 font-bold"> 12% crypto discount applied: -${cryptoDiscountAmount.toFixed(2)} AUD.</span>}
+            </p>
 
             <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
               <label>Leave this field empty
@@ -473,12 +432,12 @@ export function CheckoutForm() {
                 disabled={isSubmitting}
                 className="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-amber-700 via-amber-600 to-amber-700 hover:from-amber-600 hover:to-amber-500 text-neutral-950 font-bold text-xs uppercase tracking-wider shadow-lg shadow-amber-950/60 transition-all active:scale-98 disabled:opacity-50"
               >
-                {isSubmitting ? 'Placing your order...' : isCryptoPayment ? 'Continue to crypto payment' : 'Confirm Order & Generate Reference'}
+                {isSubmitting ? 'Placing your order...' : 'Place order'}
               </button>
 
               <div className="p-3 rounded-lg bg-neutral-950 border border-neutral-800 text-[11px] text-neutral-400 text-center flex items-center justify-center gap-1.5">
                 <ShieldCheck className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
-                <span>Sydney Vault Guaranteed · 100% Transit Insured</span>
+                <span>Questions? WhatsApp {CONTACT.phone}</span>
               </div>
             </div>
           </div>
