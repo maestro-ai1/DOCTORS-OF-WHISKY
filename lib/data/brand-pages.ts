@@ -1503,6 +1503,36 @@ export const BRAND_PAGES: BrandPageSeo[] = [
   ]
  },
  {
+  "slug": "beefeater",
+  "brand": "Beefeater",
+  "primary": {
+   "kw": "beefeater gin",
+   "vol": 1300,
+   "kd": 17,
+   "intent": "Commercial"
+  },
+  "secondary": [
+   {
+    "kw": "beefeater dry gin",
+    "vol": 70,
+    "kd": 14,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "beefeater dry london gin",
+    "vol": 70,
+    "kd": 7,
+    "intent": "Commercial"
+   },
+   {
+    "kw": "beefeater gin london dry",
+    "vol": 70,
+    "kd": 14,
+    "intent": "Commercial"
+   }
+  ]
+ },
+ {
   "slug": "glendronach",
   "brand": "GlenDronach",
   "primary": {
@@ -1630,6 +1660,24 @@ export const BRAND_PAGES: BrandPageSeo[] = [
     "kw": "redbreast 12 year",
     "vol": 110,
     "kd": 22,
+    "intent": "Commercial"
+   }
+  ]
+ },
+ {
+  "slug": "fortaleza",
+  "brand": "Fortaleza",
+  "primary": {
+   "kw": "fortaleza tequila",
+   "vol": 1000,
+   "kd": 16,
+   "intent": "Commercial"
+  },
+  "secondary": [
+   {
+    "kw": "tequila fortaleza",
+    "vol": 320,
+    "kd": 13,
     "intent": "Commercial"
    }
   ]

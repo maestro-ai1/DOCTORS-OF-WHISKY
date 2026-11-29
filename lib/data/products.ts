@@ -55579,6 +55579,2700 @@ export const PRODUCTS: Product[] = [
       "The Glenlivet Captains Reserve Single Malt Scotch Whisky is $127.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
     ],
     "h1": "The Glenlivet Captains Reserve Single Malt Scotch Whisky"
+  },
+  {
+    "id": "prod-monkey-shoulder-batch-27-blended-malt-scotch-whisky",
+    "slug": "monkey-shoulder-batch-27-blended-malt-scotch-whisky",
+    "name": "Monkey Shoulder Batch 27 Blended Malt Scotch Whisky",
+    "brand": "Monkey Shoulder",
+    "category": "whisky",
+    "subCategorySlug": "scotch-whisky",
+    "subCategory": "Scotch Whisky",
+    "country": "",
+    "price": 68.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/scotch-whisky/monkey-shoulder-batch-27-blended-malt-scotch-whisky.jpg"
+    ],
+    "description": "Monkey Shoulder Batch 27 Blended Malt Scotch Whisky (700ml) is a scotch whisky from Monkey Shoulder. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-MONKEYSHOULDERBATCH27BLE",
+    "primaryKeyword": "monkey shoulder batch 27 blended",
+    "secondaryKeywords": [
+      "whisky",
+      "scotch",
+      "glenfiddich 12",
+      "johnnie walker",
+      "jameson whisky",
+      "japanese whiskey",
+      "single malt",
+      "macallan",
+      "hibiki whiskey",
+      "bourbon whiskey",
+      "single malt whiskey",
+      "dimple whiskey",
+      "macallan whiskey",
+      "royal salute",
+      "scotch whiskey"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Monkey Shoulder Batch 27 Blended Malt Scotch Whisky cost in Australia?",
+        "answer": "Monkey Shoulder Batch 27 Blended Malt Scotch Whisky is priced at $68.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy Monkey Shoulder online in Australia?",
+        "answer": "You can buy Monkey Shoulder Batch 27 Blended Malt Scotch Whisky from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Monkey Shoulder Batch 27 Blended Malt Scotch Whisky?",
+        "answer": "Monkey Shoulder Batch 27 Blended Malt Scotch Whisky is sold in a 700ml format. It is a scotch whisky. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Monkey Shoulder Batch 27 Blended Malt Scotch Whisky?",
+        "answer": "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball."
+      },
+      {
+        "question": "Is Monkey Shoulder Batch 27 Blended Malt Scotch Whisky a good gift?",
+        "answer": "Scotch is a classic gift for whisky lovers, and age-stated single malts and blended luxury bottles suit milestone occasions. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Monkey Shoulder Batch 27 Blended Malt Scotch Whisky",
+    "metaDescription": "Buy Monkey Shoulder Batch 27 Blended Malt Scotch Whisky (700ml) online in Australia for $68.99 AUD. Scotch Whisky from Monkey Shoulder. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "whisky malt single",
+      "singleton whiskey",
+      "dalmore whisky",
+      "single malt scotch whisky",
+      "rye whiskey",
+      "macallan whisky",
+      "best whiskey",
+      "blended scotch whisky",
+      "hibiki whisky",
+      "scotch w",
+      "highland scotch whisky single malt",
+      "premium scotch whiskey",
+      "scotch malt whisky",
+      "highland single malt whiskey",
+      "premium blended scotch"
+    ],
+    "longDescription": [
+      "Monkey Shoulder Batch 27 Blended Malt Scotch Whisky is Monkey Shoulder’s expression in this style. Scotch whisky is whisky made in Scotland from malted barley and other cereals, distilled and matured in oak casks for at least three years under the Scotch Whisky Regulations 2009.",
+      "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball. Monkey Shoulder Batch 27 Blended Malt Scotch Whisky is sold in a 700ml format.",
+      "Monkey Shoulder Batch 27 Blended Malt Scotch Whisky is $68.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Monkey Shoulder Batch 27 Blended Malt Scotch Whisky"
+  },
+  {
+    "id": "prod-monkey-shoulder-batch-27-the-original-blended-malt-scotch-whisky-",
+    "slug": "monkey-shoulder-batch-27-the-original-blended-malt-scotch-whisky-1l",
+    "name": "Monkey Shoulder Batch 27 The Original Blended Malt Scotch Whisky",
+    "brand": "Monkey Shoulder",
+    "category": "whisky",
+    "subCategorySlug": "scotch-whisky",
+    "subCategory": "Scotch Whisky",
+    "country": "",
+    "price": 119.99,
+    "abv": "",
+    "size": "1L",
+    "images": [
+      "/images/products/scotch-whisky/monkey-shoulder-batch-27-the-original-blended-malt-scotch-whisky-1l.jpg"
+    ],
+    "description": "Monkey Shoulder Batch 27 The Original Blended Malt Scotch Whisky (1L) is a scotch whisky from Monkey Shoulder. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-MONKEYSHOULDERBATCH27THE",
+    "primaryKeyword": "monkey shoulder batch 27 the",
+    "secondaryKeywords": [
+      "whisky",
+      "scotch",
+      "glenfiddich 12",
+      "johnnie walker",
+      "jameson whisky",
+      "japanese whiskey",
+      "single malt",
+      "macallan",
+      "hibiki whiskey",
+      "bourbon whiskey",
+      "single malt whiskey",
+      "dimple whiskey",
+      "macallan whiskey",
+      "royal salute",
+      "scotch whiskey"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Monkey Shoulder Batch 27 The Original Blended Malt Scotch Whisky cost in Australia?",
+        "answer": "Monkey Shoulder Batch 27 The Original Blended Malt Scotch Whisky is priced at $119.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Monkey Shoulder Batch 27 The Original Blended Malt Scotch Whisky online in Australia?",
+        "answer": "You can buy Monkey Shoulder Batch 27 The Original Blended Malt Scotch Whisky from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Monkey Shoulder Batch 27 The Original Blended Malt Scotch Whisky?",
+        "answer": "Monkey Shoulder Batch 27 The Original Blended Malt Scotch Whisky is sold in a 1L format. It is a scotch whisky. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Monkey Shoulder Batch 27 The Original Blended Malt Scotch Whisky?",
+        "answer": "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball."
+      },
+      {
+        "question": "Is Monkey Shoulder Batch 27 The Original Blended Malt Scotch Whisky a good gift?",
+        "answer": "Scotch is a classic gift for whisky lovers, and age-stated single malts and blended luxury bottles suit milestone occasions. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Monkey Shoulder Batch 27 The | Buy Online in Australia",
+    "metaDescription": "Buy Monkey Shoulder Batch 27 The Original Blended Malt Scotch Whisky (1L) online in Australia for $119.99 AUD. Scotch Whisky from Monkey Shoulder. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "whisky malt single",
+      "singleton whiskey",
+      "dalmore whisky",
+      "single malt scotch whisky",
+      "rye whiskey",
+      "macallan whisky",
+      "best whiskey",
+      "blended scotch whisky",
+      "hibiki whisky",
+      "scotch w",
+      "highland scotch whisky single malt",
+      "premium scotch whiskey",
+      "scotch malt whisky",
+      "highland single malt whiskey",
+      "premium blended scotch"
+    ],
+    "longDescription": [
+      "Monkey Shoulder Batch 27 The Original Blended Malt Scotch Whisky sits in our scotch whisky range, alongside 1 other Monkey Shoulder bottle. Scotch whisky is whisky made in Scotland from malted barley and other cereals, distilled and matured in oak casks for at least three years under the Scotch Whisky Regulations 2009.",
+      "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball. Monkey Shoulder Batch 27 The Original Blended Malt Scotch Whisky is sold in a 1L format.",
+      "Buy Monkey Shoulder Batch 27 The Original Blended Malt Scotch Whisky online in Australia for $119.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Monkey Shoulder Batch 27 The Original Blended Malt Scotch Whisky"
+  },
+  {
+    "id": "prod-skrewball-peanut-butter-whiskey",
+    "slug": "skrewball-peanut-butter-whiskey",
+    "name": "Skrewball Peanut Butter Whiskey",
+    "brand": "Skrewball",
+    "category": "whisky",
+    "subCategorySlug": "bourbon",
+    "subCategory": "Bourbon Whiskey",
+    "country": "",
+    "price": 68.99,
+    "abv": "",
+    "size": "750ml",
+    "images": [
+      "/images/products/bourbon/skrewball-peanut-butter-whiskey.jpg"
+    ],
+    "description": "Skrewball Peanut Butter Whiskey (750ml) is a bourbon whiskey from Skrewball. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-SKREWBALLPEANUTBUTTERWHI",
+    "primaryKeyword": "skrewball peanut butter whiskey",
+    "secondaryKeywords": [
+      "jack daniels",
+      "bourbon",
+      "jim beam",
+      "jack daniels 700ml",
+      "bourbon brands",
+      "jack daniels 1 litre",
+      "bourbon whiskey",
+      "bourbon whiskey kentucky straight",
+      "buffalo trace bourbon",
+      "jim beam bourbon",
+      "jim beam bourbon whiskey",
+      "whisky buffalo trace bourbon",
+      "jim beam 1 litre",
+      "jack daniels 1l",
+      "whiskey bourbon jim beam"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Skrewball Peanut Butter Whiskey cost in Australia?",
+        "answer": "Skrewball Peanut Butter Whiskey is priced at $68.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Skrewball Peanut Butter Whiskey online in Australia?",
+        "answer": "You can buy Skrewball Peanut Butter Whiskey from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Skrewball Peanut Butter Whiskey?",
+        "answer": "Skrewball Peanut Butter Whiskey is sold in a 750ml format. It is a bourbon whiskey. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Skrewball Peanut Butter Whiskey?",
+        "answer": "Enjoy bourbon neat, over ice, or in classics such as the Old Fashioned, Manhattan and Whiskey Sour."
+      },
+      {
+        "question": "Is Skrewball Peanut Butter Whiskey a good gift?",
+        "answer": "Bourbon suits gifting for both cocktail fans and neat sippers, and small-batch and single-barrel bottles are popular choices. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Skrewball Peanut Butter Whiskey",
+    "metaDescription": "Buy Skrewball Peanut Butter Whiskey (750ml) online in Australia for $68.99 AUD. Bourbon Whiskey from Skrewball. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "wild turkey bourbon",
+      "buffalo trace kentucky bourbon",
+      "jack daniels whiskey",
+      "bulleit bourbon",
+      "jim beam 700ml",
+      "bourbon a whiskey",
+      "wood reserve bourbon",
+      "bourbon woodford",
+      "1792 bourbon",
+      "australian bourbon",
+      "kentucky bourbon",
+      "700ml jack daniels",
+      "jack daniels bourbon",
+      "jim beam whiskey",
+      "bourbon specials",
+      "woodford bourbon"
+    ],
+    "longDescription": [
+      "Skrewball Peanut Butter Whiskey sits in our bourbon whiskey range. Bourbon is American whiskey made from a mash of at least 51% corn and aged in new charred oak containers, which gives its vanilla and caramel character.",
+      "Enjoy bourbon neat, over ice, or in classics such as the Old Fashioned, Manhattan and Whiskey Sour. Skrewball Peanut Butter Whiskey is sold in a 750ml format.",
+      "Buy Skrewball Peanut Butter Whiskey online in Australia for $68.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Skrewball Peanut Butter Whiskey"
+  },
+  {
+    "id": "prod-sheep-dog-peanut-butter-jelly-whiskey",
+    "slug": "sheep-dog-peanut-butter-jelly-whiskey",
+    "name": "Sheep Dog Peanut Butter Jelly Whiskey",
+    "brand": "Sheep Dog",
+    "category": "whisky",
+    "subCategorySlug": "bourbon",
+    "subCategory": "Bourbon Whiskey",
+    "country": "",
+    "price": 56.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/bourbon/sheep-dog-peanut-butter-jelly-whiskey.jpg"
+    ],
+    "description": "Sheep Dog Peanut Butter Jelly Whiskey (700ml) is a bourbon whiskey from Sheep Dog. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-SHEEPDOGPEANUTBUTTERJELL",
+    "primaryKeyword": "sheep dog peanut butter jelly",
+    "secondaryKeywords": [
+      "sheep dog peanut butter",
+      "sheep dog peanut butter whiskey 700ml",
+      "jack daniels",
+      "bourbon",
+      "jim beam",
+      "jack daniels 700ml",
+      "bourbon brands",
+      "jack daniels 1 litre",
+      "bourbon whiskey",
+      "bourbon whiskey kentucky straight",
+      "buffalo trace bourbon",
+      "jim beam bourbon",
+      "jim beam bourbon whiskey",
+      "whisky buffalo trace bourbon",
+      "jim beam 1 litre"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Sheep Dog Peanut Butter Jelly Whiskey cost in Australia?",
+        "answer": "Sheep Dog Peanut Butter Jelly Whiskey is priced at $56.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Can I buy Sheep Dog Peanut Butter Jelly Whiskey online and have it delivered in Australia?",
+        "answer": "You can buy Sheep Dog Peanut Butter Jelly Whiskey from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Sheep Dog Peanut Butter Jelly Whiskey?",
+        "answer": "Sheep Dog Peanut Butter Jelly Whiskey is sold in a 700ml format. It is a bourbon whiskey. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Sheep Dog Peanut Butter Jelly Whiskey?",
+        "answer": "Enjoy bourbon neat, over ice, or in classics such as the Old Fashioned, Manhattan and Whiskey Sour."
+      },
+      {
+        "question": "Is Sheep Dog Peanut Butter Jelly Whiskey a good gift?",
+        "answer": "Bourbon suits gifting for both cocktail fans and neat sippers, and small-batch and single-barrel bottles are popular choices. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Sheep Dog Peanut Butter Jelly Whiskey",
+    "metaDescription": "Buy Sheep Dog Peanut Butter Jelly Whiskey (700ml) online in Australia for $56.99 AUD. Bourbon Whiskey from Sheep Dog. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "jack daniels 1l",
+      "whiskey bourbon jim beam",
+      "wild turkey bourbon",
+      "buffalo trace kentucky bourbon",
+      "jack daniels whiskey",
+      "bulleit bourbon",
+      "jim beam 700ml",
+      "bourbon a whiskey",
+      "wood reserve bourbon",
+      "bourbon woodford",
+      "1792 bourbon",
+      "australian bourbon",
+      "kentucky bourbon",
+      "700ml jack daniels",
+      "jack daniels bourbon",
+      "jim beam whiskey",
+      "bourbon specials",
+      "woodford bourbon"
+    ],
+    "longDescription": [
+      "Sheep Dog Peanut Butter Jelly Whiskey comes from Sheep Dog. Bourbon is American whiskey made from a mash of at least 51% corn and aged in new charred oak containers, which gives its vanilla and caramel character.",
+      "Enjoy bourbon neat, over ice, or in classics such as the Old Fashioned, Manhattan and Whiskey Sour. Sheep Dog Peanut Butter Jelly Whiskey is sold in a 700ml format.",
+      "If you are looking for sheep dog peanut butter, Sheep Dog Peanut Butter Jelly Whiskey is available from Doctors of Whisky at $56.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+    ],
+    "h1": "Sheep Dog Peanut Butter Jelly Whiskey"
+  },
+  {
+    "id": "prod-foxhole-peanut-butter-flavoured-whiskey",
+    "slug": "foxhole-peanut-butter-flavoured-whiskey",
+    "name": "Foxhole Peanut Butter Flavoured Whiskey",
+    "brand": "Foxhole",
+    "category": "whisky",
+    "subCategorySlug": "bourbon",
+    "subCategory": "Bourbon Whiskey",
+    "country": "",
+    "price": 71.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/bourbon/foxhole-peanut-butter-flavoured-whiskey.jpg"
+    ],
+    "description": "Foxhole Peanut Butter Flavoured Whiskey (700ml) is a bourbon whiskey from Foxhole. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-FOXHOLEPEANUTBUTTERFLAVO",
+    "primaryKeyword": "foxhole peanut butter flavoured whiskey",
+    "secondaryKeywords": [
+      "jack daniels",
+      "bourbon",
+      "jim beam",
+      "jack daniels 700ml",
+      "bourbon brands",
+      "jack daniels 1 litre",
+      "bourbon whiskey",
+      "bourbon whiskey kentucky straight",
+      "buffalo trace bourbon",
+      "jim beam bourbon",
+      "jim beam bourbon whiskey",
+      "whisky buffalo trace bourbon",
+      "jim beam 1 litre",
+      "jack daniels 1l",
+      "whiskey bourbon jim beam"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Foxhole Peanut Butter Flavoured Whiskey cost in Australia?",
+        "answer": "Foxhole Peanut Butter Flavoured Whiskey is priced at $71.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy Foxhole online in Australia?",
+        "answer": "You can buy Foxhole Peanut Butter Flavoured Whiskey from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Foxhole Peanut Butter Flavoured Whiskey?",
+        "answer": "Foxhole Peanut Butter Flavoured Whiskey is sold in a 700ml format. It is a bourbon whiskey. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Foxhole Peanut Butter Flavoured Whiskey?",
+        "answer": "Enjoy bourbon neat, over ice, or in classics such as the Old Fashioned, Manhattan and Whiskey Sour."
+      },
+      {
+        "question": "Is Foxhole Peanut Butter Flavoured Whiskey a good gift?",
+        "answer": "Bourbon suits gifting for both cocktail fans and neat sippers, and small-batch and single-barrel bottles are popular choices. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Foxhole Peanut Butter Flavoured Whiskey",
+    "metaDescription": "Buy Foxhole Peanut Butter Flavoured Whiskey (700ml) online in Australia for $71.99 AUD. Bourbon Whiskey from Foxhole. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "wild turkey bourbon",
+      "buffalo trace kentucky bourbon",
+      "jack daniels whiskey",
+      "bulleit bourbon",
+      "jim beam 700ml",
+      "bourbon a whiskey",
+      "wood reserve bourbon",
+      "bourbon woodford",
+      "1792 bourbon",
+      "australian bourbon",
+      "kentucky bourbon",
+      "700ml jack daniels",
+      "jack daniels bourbon",
+      "jim beam whiskey",
+      "bourbon specials",
+      "woodford bourbon"
+    ],
+    "longDescription": [
+      "Foxhole Peanut Butter Flavoured Whiskey is Foxhole’s expression in this style. Bourbon is American whiskey made from a mash of at least 51% corn and aged in new charred oak containers, which gives its vanilla and caramel character.",
+      "Enjoy bourbon neat, over ice, or in classics such as the Old Fashioned, Manhattan and Whiskey Sour. Foxhole Peanut Butter Flavoured Whiskey is sold in a 700ml format.",
+      "Foxhole Peanut Butter Flavoured Whiskey is $71.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Foxhole Peanut Butter Flavoured Whiskey"
+  },
+  {
+    "id": "prod-ole-smoky-peanut-butter-whiskey",
+    "slug": "ole-smoky-peanut-butter-whiskey",
+    "name": "Ole Smoky Peanut Butter Whiskey",
+    "brand": "Ole Smoky",
+    "category": "whisky",
+    "subCategorySlug": "bourbon",
+    "subCategory": "Bourbon Whiskey",
+    "country": "",
+    "price": 82.99,
+    "abv": "",
+    "size": "750ml",
+    "images": [
+      "/images/products/bourbon/ole-smoky-peanut-butter-whiskey.jpg"
+    ],
+    "description": "Ole Smoky Peanut Butter Whiskey (750ml) is a bourbon whiskey from Ole Smoky. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-OLESMOKYPEANUTBUTTERWHIS",
+    "primaryKeyword": "ole smoky peanut butter whiskey",
+    "secondaryKeywords": [
+      "smoky whiskey",
+      "jack daniels",
+      "bourbon",
+      "jim beam",
+      "jack daniels 700ml",
+      "bourbon brands",
+      "jack daniels 1 litre",
+      "bourbon whiskey",
+      "bourbon whiskey kentucky straight",
+      "buffalo trace bourbon",
+      "jim beam bourbon",
+      "jim beam bourbon whiskey",
+      "whisky buffalo trace bourbon",
+      "jim beam 1 litre",
+      "jack daniels 1l"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Ole Smoky Peanut Butter Whiskey cost in Australia?",
+        "answer": "Ole Smoky Peanut Butter Whiskey is priced at $82.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Can I buy Ole Smoky Peanut Butter Whiskey online and have it delivered in Australia?",
+        "answer": "You can buy Ole Smoky Peanut Butter Whiskey from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Ole Smoky Peanut Butter Whiskey?",
+        "answer": "Ole Smoky Peanut Butter Whiskey is sold in a 750ml format. It is a bourbon whiskey. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Ole Smoky Peanut Butter Whiskey?",
+        "answer": "Enjoy bourbon neat, over ice, or in classics such as the Old Fashioned, Manhattan and Whiskey Sour."
+      },
+      {
+        "question": "Is Ole Smoky Peanut Butter Whiskey a good gift?",
+        "answer": "Bourbon suits gifting for both cocktail fans and neat sippers, and small-batch and single-barrel bottles are popular choices. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Ole Smoky Peanut Butter Whiskey",
+    "metaDescription": "Buy Ole Smoky Peanut Butter Whiskey (750ml) online in Australia for $82.99 AUD. Bourbon Whiskey from Ole Smoky. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "whiskey bourbon jim beam",
+      "wild turkey bourbon",
+      "buffalo trace kentucky bourbon",
+      "jack daniels whiskey",
+      "bulleit bourbon",
+      "jim beam 700ml",
+      "bourbon a whiskey",
+      "wood reserve bourbon",
+      "bourbon woodford",
+      "1792 bourbon",
+      "australian bourbon",
+      "kentucky bourbon",
+      "700ml jack daniels",
+      "jack daniels bourbon",
+      "jim beam whiskey",
+      "bourbon specials",
+      "woodford bourbon"
+    ],
+    "longDescription": [
+      "Ole Smoky Peanut Butter Whiskey comes from Ole Smoky. Bourbon is American whiskey made from a mash of at least 51% corn and aged in new charred oak containers, which gives its vanilla and caramel character.",
+      "Enjoy bourbon neat, over ice, or in classics such as the Old Fashioned, Manhattan and Whiskey Sour. Ole Smoky Peanut Butter Whiskey is sold in a 750ml format.",
+      "If you are looking for Ole Smoky, Ole Smoky Peanut Butter Whiskey is available from Doctors of Whisky at $82.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+    ],
+    "h1": "Ole Smoky Peanut Butter Whiskey"
+  },
+  {
+    "id": "prod-lagavulin-8-year-old-scotch-whisky",
+    "slug": "lagavulin-8-year-old-scotch-whisky",
+    "name": "Lagavulin 8 Year Old Scotch Whisky",
+    "brand": "Lagavulin",
+    "category": "whisky",
+    "subCategorySlug": "scotch-whisky",
+    "subCategory": "Scotch Whisky",
+    "country": "",
+    "price": 118.99,
+    "age": "8 Years",
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/scotch-whisky/lagavulin-8-year-old-scotch-whisky.jpg"
+    ],
+    "description": "Lagavulin 8 Year Old Scotch Whisky (700ml) is a scotch whisky from Lagavulin. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-LAGAVULIN8YEAROLDSCOTCHW",
+    "primaryKeyword": "lagavulin 8 year old scotch",
+    "secondaryKeywords": [
+      "lagavulin scotch whiskey",
+      "lagavulin single malt scotch",
+      "whisky",
+      "scotch",
+      "glenfiddich 12",
+      "johnnie walker",
+      "jameson whisky",
+      "japanese whiskey",
+      "single malt",
+      "macallan",
+      "hibiki whiskey",
+      "bourbon whiskey",
+      "single malt whiskey",
+      "dimple whiskey",
+      "macallan whiskey"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Lagavulin 8 Year Old Scotch Whisky cost in Australia?",
+        "answer": "Lagavulin 8 Year Old Scotch Whisky is priced at $118.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Lagavulin 8 Year Old Scotch Whisky online in Australia?",
+        "answer": "You can buy Lagavulin 8 Year Old Scotch Whisky from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Lagavulin 8 Year Old Scotch Whisky?",
+        "answer": "Lagavulin 8 Year Old Scotch Whisky is sold in a 700ml format and carries an age statement of 8 Years. It is a scotch whisky. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Lagavulin 8 Year Old Scotch Whisky?",
+        "answer": "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball."
+      },
+      {
+        "question": "Is Lagavulin 8 Year Old Scotch Whisky a good gift?",
+        "answer": "Scotch is a classic gift for whisky lovers, and age-stated single malts and blended luxury bottles suit milestone occasions. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Lagavulin 8 Year Old Scotch Whisky",
+    "metaDescription": "Buy Lagavulin 8 Year Old Scotch Whisky (700ml) online in Australia for $118.99 AUD. Scotch Whisky from Lagavulin. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "royal salute",
+      "scotch whiskey",
+      "whisky malt single",
+      "singleton whiskey",
+      "dalmore whisky",
+      "single malt scotch whisky",
+      "rye whiskey",
+      "macallan whisky",
+      "best whiskey",
+      "blended scotch whisky",
+      "hibiki whisky",
+      "scotch w",
+      "highland scotch whisky single malt",
+      "premium scotch whiskey",
+      "scotch malt whisky",
+      "highland single malt whiskey",
+      "premium blended scotch"
+    ],
+    "longDescription": [
+      "Lagavulin 8 Year Old Scotch Whisky sits in our scotch whisky range, alongside 1 other Lagavulin bottle. Scotch whisky is whisky made in Scotland from malted barley and other cereals, distilled and matured in oak casks for at least three years under the Scotch Whisky Regulations 2009.",
+      "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball. Lagavulin 8 Year Old Scotch Whisky is sold in a 700ml format.",
+      "Buy Lagavulin 8 Year Old Scotch Whisky online in Australia for $118.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Lagavulin 8 Year Old Scotch Whisky"
+  },
+  {
+    "id": "prod-lagavulin-12-year-old-single-malt-special-release",
+    "slug": "lagavulin-12-year-old-single-malt-special-release",
+    "name": "Lagavulin 12 Year Old Single Malt Special Release",
+    "brand": "Lagavulin",
+    "category": "whisky",
+    "subCategorySlug": "scotch-whisky",
+    "subCategory": "Scotch Whisky",
+    "country": "",
+    "price": 210.99,
+    "age": "12 Years",
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/scotch-whisky/lagavulin-12-year-old-single-malt-special-release.jpg"
+    ],
+    "description": "Lagavulin 12 Year Old Single Malt Special Release (700ml) is a scotch whisky from Lagavulin. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-LAGAVULIN12YEAROLDSINGLE",
+    "primaryKeyword": "lagavulin 12 year old single",
+    "secondaryKeywords": [
+      "lagavulin scotch whiskey",
+      "lagavulin single malt scotch",
+      "whisky",
+      "scotch",
+      "glenfiddich 12",
+      "johnnie walker",
+      "jameson whisky",
+      "japanese whiskey",
+      "single malt",
+      "macallan",
+      "hibiki whiskey",
+      "bourbon whiskey",
+      "single malt whiskey",
+      "dimple whiskey",
+      "macallan whiskey"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Lagavulin 12 Year Old Single Malt Special Release cost in Australia?",
+        "answer": "Lagavulin 12 Year Old Single Malt Special Release is priced at $210.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Lagavulin 12 Year Old Single Malt Special Release online in Australia?",
+        "answer": "You can buy Lagavulin 12 Year Old Single Malt Special Release from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Lagavulin 12 Year Old Single Malt Special Release?",
+        "answer": "Lagavulin 12 Year Old Single Malt Special Release is sold in a 700ml format and carries an age statement of 12 Years. It is a scotch whisky. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Lagavulin 12 Year Old Single Malt Special Release?",
+        "answer": "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball."
+      },
+      {
+        "question": "Is Lagavulin 12 Year Old Single Malt Special Release a good gift?",
+        "answer": "Scotch is a classic gift for whisky lovers, and age-stated single malts and blended luxury bottles suit milestone occasions. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Lagavulin 12 Year Old Single Malt Special Release",
+    "metaDescription": "Buy Lagavulin 12 Year Old Single Malt Special Release (700ml) online in Australia for $210.99 AUD. Scotch Whisky from Lagavulin. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "royal salute",
+      "scotch whiskey",
+      "whisky malt single",
+      "singleton whiskey",
+      "dalmore whisky",
+      "single malt scotch whisky",
+      "rye whiskey",
+      "macallan whisky",
+      "best whiskey",
+      "blended scotch whisky",
+      "hibiki whisky",
+      "scotch w",
+      "highland scotch whisky single malt",
+      "premium scotch whiskey",
+      "scotch malt whisky",
+      "highland single malt whiskey",
+      "premium blended scotch"
+    ],
+    "longDescription": [
+      "Lagavulin 12 Year Old Single Malt Special Release sits in our scotch whisky range, alongside 1 other Lagavulin bottle. Scotch whisky is whisky made in Scotland from malted barley and other cereals, distilled and matured in oak casks for at least three years under the Scotch Whisky Regulations 2009.",
+      "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball. Lagavulin 12 Year Old Single Malt Special Release is sold in a 700ml format.",
+      "Buy Lagavulin 12 Year Old Single Malt Special Release online in Australia for $210.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Lagavulin 12 Year Old Single Malt Special Release"
+  },
+  {
+    "id": "prod-smokehead-high-voltage-islay-single-malt-whisky",
+    "slug": "smokehead-high-voltage-islay-single-malt-whisky",
+    "name": "Smokehead High Voltage Islay Single Malt Whisky",
+    "brand": "Smokehead",
+    "category": "whisky",
+    "subCategorySlug": "scotch-whisky",
+    "subCategory": "Scotch Whisky",
+    "country": "",
+    "price": 193.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/scotch-whisky/smokehead-high-voltage-islay-single-malt-whisky.jpg"
+    ],
+    "description": "Smokehead High Voltage Islay Single Malt Whisky (700ml) is a scotch whisky from Smokehead. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-SMOKEHEADHIGHVOLTAGEISLA",
+    "primaryKeyword": "smokehead high voltage islay single",
+    "secondaryKeywords": [
+      "whisky",
+      "scotch",
+      "glenfiddich 12",
+      "johnnie walker",
+      "jameson whisky",
+      "japanese whiskey",
+      "single malt",
+      "macallan",
+      "hibiki whiskey",
+      "bourbon whiskey",
+      "single malt whiskey",
+      "dimple whiskey",
+      "macallan whiskey",
+      "royal salute",
+      "scotch whiskey"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Smokehead High Voltage Islay Single Malt Whisky cost in Australia?",
+        "answer": "Smokehead High Voltage Islay Single Malt Whisky is priced at $193.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Can I buy Smokehead High Voltage Islay Single Malt Whisky online and have it delivered in Australia?",
+        "answer": "You can buy Smokehead High Voltage Islay Single Malt Whisky from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Smokehead High Voltage Islay Single Malt Whisky?",
+        "answer": "Smokehead High Voltage Islay Single Malt Whisky is sold in a 700ml format. It is a scotch whisky. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Smokehead High Voltage Islay Single Malt Whisky?",
+        "answer": "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball."
+      },
+      {
+        "question": "Is Smokehead High Voltage Islay Single Malt Whisky a good gift?",
+        "answer": "Scotch is a classic gift for whisky lovers, and age-stated single malts and blended luxury bottles suit milestone occasions. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Smokehead High Voltage Islay Single Malt Whisky",
+    "metaDescription": "Buy Smokehead High Voltage Islay Single Malt Whisky (700ml) online in Australia for $193.99 AUD. Scotch Whisky from Smokehead. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "whisky malt single",
+      "singleton whiskey",
+      "dalmore whisky",
+      "single malt scotch whisky",
+      "rye whiskey",
+      "macallan whisky",
+      "best whiskey",
+      "blended scotch whisky",
+      "hibiki whisky",
+      "scotch w",
+      "highland scotch whisky single malt",
+      "premium scotch whiskey",
+      "scotch malt whisky",
+      "highland single malt whiskey",
+      "premium blended scotch"
+    ],
+    "longDescription": [
+      "Smokehead High Voltage Islay Single Malt Whisky comes from Smokehead. Scotch whisky is whisky made in Scotland from malted barley and other cereals, distilled and matured in oak casks for at least three years under the Scotch Whisky Regulations 2009.",
+      "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball. Smokehead High Voltage Islay Single Malt Whisky is sold in a 700ml format.",
+      "If you are looking for Smokehead, Smokehead High Voltage Islay Single Malt Whisky is available from Doctors of Whisky at $193.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+    ],
+    "h1": "Smokehead High Voltage Islay Single Malt Whisky"
+  },
+  {
+    "id": "prod-smokehead-rum-revel-islay-single-malt-whisky",
+    "slug": "smokehead-rum-revel-islay-single-malt-whisky",
+    "name": "Smokehead Rum Revel Islay Single Malt Whisky",
+    "brand": "Smokehead",
+    "category": "whisky",
+    "subCategorySlug": "scotch-whisky",
+    "subCategory": "Scotch Whisky",
+    "country": "",
+    "price": 136.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/scotch-whisky/smokehead-rum-revel-islay-single-malt-whisky.jpg"
+    ],
+    "description": "Smokehead Rum Revel Islay Single Malt Whisky (700ml) is a scotch whisky from Smokehead. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-SMOKEHEADRUMREVELISLAYSI",
+    "primaryKeyword": "smokehead rum revel islay single",
+    "secondaryKeywords": [
+      "whisky",
+      "scotch",
+      "glenfiddich 12",
+      "johnnie walker",
+      "jameson whisky",
+      "japanese whiskey",
+      "single malt",
+      "macallan",
+      "hibiki whiskey",
+      "bourbon whiskey",
+      "single malt whiskey",
+      "dimple whiskey",
+      "macallan whiskey",
+      "royal salute",
+      "scotch whiskey"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Smokehead Rum Revel Islay Single Malt Whisky cost in Australia?",
+        "answer": "Smokehead Rum Revel Islay Single Malt Whisky is priced at $136.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy Smokehead online in Australia?",
+        "answer": "You can buy Smokehead Rum Revel Islay Single Malt Whisky from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Smokehead Rum Revel Islay Single Malt Whisky?",
+        "answer": "Smokehead Rum Revel Islay Single Malt Whisky is sold in a 700ml format. It is a scotch whisky. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Smokehead Rum Revel Islay Single Malt Whisky?",
+        "answer": "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball."
+      },
+      {
+        "question": "Is Smokehead Rum Revel Islay Single Malt Whisky a good gift?",
+        "answer": "Scotch is a classic gift for whisky lovers, and age-stated single malts and blended luxury bottles suit milestone occasions. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Smokehead Rum Revel Islay Single Malt Whisky",
+    "metaDescription": "Buy Smokehead Rum Revel Islay Single Malt Whisky (700ml) online in Australia for $136.99 AUD. Scotch Whisky from Smokehead. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "whisky malt single",
+      "singleton whiskey",
+      "dalmore whisky",
+      "single malt scotch whisky",
+      "rye whiskey",
+      "macallan whisky",
+      "best whiskey",
+      "blended scotch whisky",
+      "hibiki whisky",
+      "scotch w",
+      "highland scotch whisky single malt",
+      "premium scotch whiskey",
+      "scotch malt whisky",
+      "highland single malt whiskey",
+      "premium blended scotch"
+    ],
+    "longDescription": [
+      "Smokehead Rum Revel Islay Single Malt Whisky is Smokehead’s expression in this style. Scotch whisky is whisky made in Scotland from malted barley and other cereals, distilled and matured in oak casks for at least three years under the Scotch Whisky Regulations 2009.",
+      "Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball. Smokehead Rum Revel Islay Single Malt Whisky is sold in a 700ml format.",
+      "Smokehead Rum Revel Islay Single Malt Whisky is $136.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Smokehead Rum Revel Islay Single Malt Whisky"
+  },
+  {
+    "id": "prod-sullivans-cove-american-oak-old-and-rare-single-malt-whisky",
+    "slug": "sullivans-cove-american-oak-old-and-rare-single-malt-whisky",
+    "name": "Sullivans Cove American Oak 'Old And Rare' Single Malt Whisky",
+    "brand": "Sullivans Cove",
+    "category": "whisky",
+    "subCategorySlug": "australian-whisky",
+    "subCategory": "Australian Whisky",
+    "country": "",
+    "price": 863.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/australian-whisky/sullivans-cove-american-oak-old-and-rare-single-malt-whisky.jpg"
+    ],
+    "description": "Sullivans Cove American Oak 'Old And Rare' Single Malt Whisky (700ml) is an australian whisky from Sullivans Cove. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-SULLIVANSCOVEAMERICANOAK",
+    "primaryKeyword": "sullivans cove american oak old",
+    "secondaryKeywords": [
+      "starward whisky",
+      "lark classic cask",
+      "australian bourbon",
+      "best australian whisky",
+      "australian whiskey brands",
+      "australian single malt whisky",
+      "best australian scotch",
+      "australian spirits",
+      "australian single malt whiskey",
+      "australian made spirits",
+      "lark tasmanian peated",
+      "lark symphony",
+      "lark cask strength",
+      "best australian whiskey",
+      "78 australian whiskey"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Sullivans Cove American Oak 'Old And Rare' Single Malt Whisky cost in Australia?",
+        "answer": "Sullivans Cove American Oak 'Old And Rare' Single Malt Whisky is priced at $863.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Sullivans Cove American Oak 'Old And Rare' Single Malt Whisky online in Australia?",
+        "answer": "You can buy Sullivans Cove American Oak 'Old And Rare' Single Malt Whisky from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Sullivans Cove American Oak 'Old And Rare' Single Malt Whisky?",
+        "answer": "Sullivans Cove American Oak 'Old And Rare' Single Malt Whisky is sold in a 700ml format. It is an australian whisky. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Sullivans Cove American Oak 'Old And Rare' Single Malt Whisky?",
+        "answer": "Try Australian single malt neat first, then with a splash of water to reveal more fruit and spice."
+      },
+      {
+        "question": "Is Sullivans Cove American Oak 'Old And Rare' Single Malt Whisky a good gift?",
+        "answer": "Australian single malt makes a distinctive gift for anyone who wants to try something local and small-batch. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Sullivans Cove American Oak Old | Buy Online in Australia",
+    "metaDescription": "Buy Sullivans Cove American Oak 'Old And Rare' Single Malt Whisky (700ml) online in Australia for $863.99 AUD. Australian Whisky from Sullivans Cove. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "australian single malt",
+      "lark whisky price",
+      "australian whisky brands",
+      "best australian single malt whiskey",
+      "australian rye whiskey",
+      "australian distilleries",
+      "magpie lark male vs female",
+      "piping shrike vs magpie lark",
+      "best australian whiskies",
+      "australian made whiskey",
+      "australian award winning whisky",
+      "tasmania best whisky",
+      "tasmanian whisky brands",
+      "lark chinotto citrus cask",
+      "lark classic cask single malt",
+      "lark whisky review"
+    ],
+    "longDescription": [
+      "Sullivans Cove American Oak 'Old And Rare' Single Malt Whisky sits in our australian whisky range. Australian whisky is made by craft distilleries, notably in Tasmania, often using local barley and ex-wine or ex-fortified-wine casks.",
+      "Try Australian single malt neat first, then with a splash of water to reveal more fruit and spice. Sullivans Cove American Oak 'Old And Rare' Single Malt Whisky is sold in a 700ml format.",
+      "Buy Sullivans Cove American Oak 'Old And Rare' Single Malt Whisky online in Australia for $863.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Sullivans Cove American Oak 'Old And Rare' Single Malt Whisky"
+  },
+  {
+    "id": "prod-beefeater-london-dry-gin",
+    "slug": "beefeater-london-dry-gin",
+    "name": "Beefeater London Dry Gin",
+    "brand": "Beefeater",
+    "category": "spirit",
+    "subCategorySlug": "gin",
+    "subCategory": "Gin",
+    "country": "",
+    "price": 59.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/gin/beefeater-london-dry-gin.jpg"
+    ],
+    "description": "Beefeater London Dry Gin (700ml) is a gin from Beefeater. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-BEEFEATERLONDONDRYGIN",
+    "primaryKeyword": "beefeater london dry gin",
+    "secondaryKeywords": [
+      "beefeater dry london gin",
+      "beefeater gin london dry",
+      "beefeater dry gin",
+      "gin",
+      "tanqueray gin",
+      "gordons london dry gin",
+      "malfy gin",
+      "gin delivery",
+      "gordons gin",
+      "japanese gin",
+      "bombay gin",
+      "gordon's gin",
+      "australian gin",
+      "dry gin",
+      "gin brands"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Beefeater London Dry Gin cost in Australia?",
+        "answer": "Beefeater London Dry Gin is priced at $59.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy beefeater dry london gin online in Australia?",
+        "answer": "You can buy Beefeater London Dry Gin from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Beefeater London Dry Gin?",
+        "answer": "Beefeater London Dry Gin is sold in a 700ml format. It is a gin. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Beefeater London Dry Gin?",
+        "answer": "Serve gin with tonic and a citrus twist, or in a martini, Negroni or Gimlet."
+      },
+      {
+        "question": "Is Beefeater London Dry Gin a good gift?",
+        "answer": "Gin is one of the most popular spirit gifts, and gift sets pair well with tonic and garnishes. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Beefeater London Dry Gin",
+    "metaDescription": "Buy Beefeater London Dry Gin (700ml) online in Australia for $59.99 AUD. Gin from Beefeater. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "gin specials",
+      "gin and tonic cans",
+      "gin bottle",
+      "flavoured gin",
+      "gin alcohol",
+      "gin premix",
+      "gin and tonic premix",
+      "gin cans",
+      "bottle of gin",
+      "glas gin tonic",
+      "good gin",
+      "sydney gin",
+      "premix gin",
+      "gin price",
+      "gin 1l",
+      "buy gin online australia",
+      "cal gin",
+      "le tribute gin",
+      "australia gin"
+    ],
+    "longDescription": [
+      "Beefeater London Dry Gin is Beefeater’s expression in this style. Gin is a spirit flavoured mainly with juniper berries alongside other botanicals such as coriander, citrus peel and angelica.",
+      "Serve gin with tonic and a citrus twist, or in a martini, Negroni or Gimlet. Beefeater London Dry Gin is sold in a 700ml format.",
+      "Beefeater London Dry Gin is $59.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Beefeater London Dry Gin"
+  },
+  {
+    "id": "prod-beefeater-24",
+    "slug": "beefeater-24",
+    "name": "Beefeater 24",
+    "brand": "Beefeater",
+    "category": "spirit",
+    "subCategorySlug": "gin",
+    "subCategory": "Gin",
+    "country": "",
+    "price": 83.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/gin/beefeater-24.jpg"
+    ],
+    "description": "Beefeater 24 (700ml) is a gin from Beefeater. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-BEEFEATER24",
+    "primaryKeyword": "beefeater 24",
+    "secondaryKeywords": [
+      "gin",
+      "tanqueray gin",
+      "gordons london dry gin",
+      "malfy gin",
+      "gin delivery",
+      "gordons gin",
+      "japanese gin",
+      "bombay gin",
+      "gordon's gin",
+      "australian gin",
+      "dry gin",
+      "gin brands",
+      "gin specials",
+      "gin and tonic cans",
+      "gin bottle"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Beefeater 24 cost in Australia?",
+        "answer": "Beefeater 24 is priced at $83.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Beefeater 24 online in Australia?",
+        "answer": "You can buy Beefeater 24 from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Beefeater 24?",
+        "answer": "Beefeater 24 is sold in a 700ml format. It is a gin. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Beefeater 24?",
+        "answer": "Serve gin with tonic and a citrus twist, or in a martini, Negroni or Gimlet."
+      },
+      {
+        "question": "Is Beefeater 24 a good gift?",
+        "answer": "Gin is one of the most popular spirit gifts, and gift sets pair well with tonic and garnishes. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Beefeater 24",
+    "metaDescription": "Buy Beefeater 24 (700ml) online in Australia for $83.99 AUD. Gin from Beefeater. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "flavoured gin",
+      "gin alcohol",
+      "gin premix",
+      "gin and tonic premix",
+      "gin cans",
+      "bottle of gin",
+      "glas gin tonic",
+      "good gin",
+      "sydney gin",
+      "premix gin",
+      "gin price",
+      "gin 1l",
+      "buy gin online australia",
+      "cal gin",
+      "le tribute gin",
+      "australia gin"
+    ],
+    "longDescription": [
+      "Beefeater 24 sits in our gin range, alongside 3 other Beefeater bottles. Gin is a spirit flavoured mainly with juniper berries alongside other botanicals such as coriander, citrus peel and angelica.",
+      "Serve gin with tonic and a citrus twist, or in a martini, Negroni or Gimlet. Beefeater 24 is sold in a 700ml format.",
+      "Buy Beefeater 24 online in Australia for $83.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Beefeater 24"
+  },
+  {
+    "id": "prod-beefeater-gin-1l",
+    "slug": "beefeater-gin-1l",
+    "name": "Beefeater Gin",
+    "brand": "Beefeater",
+    "category": "spirit",
+    "subCategorySlug": "gin",
+    "subCategory": "Gin",
+    "country": "",
+    "price": 95.99,
+    "abv": "",
+    "size": "1L",
+    "images": [
+      "/images/products/gin/beefeater-gin-1l.jpg"
+    ],
+    "description": "Beefeater Gin (1L) is a gin from Beefeater. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-BEEFEATERGIN1L",
+    "primaryKeyword": "beefeater gin 1l",
+    "secondaryKeywords": [
+      "gin",
+      "tanqueray gin",
+      "gordons london dry gin",
+      "malfy gin",
+      "gin delivery",
+      "gordons gin",
+      "japanese gin",
+      "bombay gin",
+      "gordon's gin",
+      "australian gin",
+      "dry gin",
+      "gin brands",
+      "gin specials",
+      "gin and tonic cans",
+      "gin bottle"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Beefeater Gin cost in Australia?",
+        "answer": "Beefeater Gin is priced at $95.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Beefeater Gin online in Australia?",
+        "answer": "You can buy Beefeater Gin from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Beefeater Gin?",
+        "answer": "Beefeater Gin is sold in a 1L format. It is a gin. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Beefeater Gin?",
+        "answer": "Serve gin with tonic and a citrus twist, or in a martini, Negroni or Gimlet."
+      },
+      {
+        "question": "Is Beefeater Gin a good gift?",
+        "answer": "Gin is one of the most popular spirit gifts, and gift sets pair well with tonic and garnishes. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Beefeater Gin 1L | Beefeater Gin",
+    "metaDescription": "Buy Beefeater Gin (1L) online in Australia for $95.99 AUD. Gin from Beefeater. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "flavoured gin",
+      "gin alcohol",
+      "gin premix",
+      "gin and tonic premix",
+      "gin cans",
+      "bottle of gin",
+      "glas gin tonic",
+      "good gin",
+      "sydney gin",
+      "premix gin",
+      "gin price",
+      "gin 1l",
+      "buy gin online australia",
+      "cal gin",
+      "le tribute gin",
+      "australia gin"
+    ],
+    "longDescription": [
+      "Beefeater Gin sits in our gin range, alongside 3 other Beefeater bottles. If you are searching for beefeater gin 1l, this is the listing, with price, size and insured delivery shown above. Gin is a spirit flavoured mainly with juniper berries alongside other botanicals such as coriander, citrus peel and angelica.",
+      "Serve gin with tonic and a citrus twist, or in a martini, Negroni or Gimlet. Beefeater Gin is sold in a 1L format.",
+      "Buy Beefeater Gin online in Australia for $95.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Beefeater Gin 1L: Beefeater Gin"
+  },
+  {
+    "id": "prod-beefeater-pink-gin",
+    "slug": "beefeater-pink-gin",
+    "name": "Beefeater Pink Gin",
+    "brand": "Beefeater",
+    "category": "spirit",
+    "subCategorySlug": "pink-gin",
+    "subCategory": "Pink Gin",
+    "country": "",
+    "price": 69.99,
+    "abv": "",
+    "size": "700ml",
+    "images": [
+      "/images/products/pink-gin/beefeater-pink-gin.jpg"
+    ],
+    "description": "Beefeater Pink Gin (700ml) is a pink gin from Beefeater. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-BEEFEATERPINKGIN",
+    "primaryKeyword": "beefeater pink gin",
+    "secondaryKeywords": [
+      "gin",
+      "gin delivery",
+      "australian gin",
+      "dry gin",
+      "gin brands",
+      "gin specials",
+      "gin and tonic cans",
+      "gin bottle",
+      "flavoured gin",
+      "gin alcohol",
+      "gin cans",
+      "bottle of gin",
+      "glas gin tonic",
+      "good gin",
+      "sydney gin"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Beefeater Pink Gin cost in Australia?",
+        "answer": "Beefeater Pink Gin is priced at $69.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Beefeater Pink Gin online in Australia?",
+        "answer": "You can buy Beefeater Pink Gin from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Beefeater Pink Gin?",
+        "answer": "Beefeater Pink Gin is sold in a 700ml format. It is a pink gin. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Beefeater Pink Gin?",
+        "answer": "Serve pink gin chilled, with tonic or lemonade and plenty of ice."
+      },
+      {
+        "question": "Is Beefeater Pink Gin a good gift?",
+        "answer": "Pink gin is a popular gift for gin lovers. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Beefeater Pink Gin",
+    "metaDescription": "Buy Beefeater Pink Gin (700ml) online in Australia for $69.99 AUD. Pink Gin from Beefeater. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "gin premix",
+      "gin and tonic premix",
+      "pink sparkling wine",
+      "premix gin",
+      "gin price",
+      "gin 1l",
+      "buy gin online australia",
+      "cal gin",
+      "le tribute gin",
+      "pink prosecco",
+      "australia gin",
+      "gin australia",
+      "pink monster energy drink",
+      "monster energy pink"
+    ],
+    "longDescription": [
+      "Beefeater Pink Gin sits in our pink gin range, alongside 3 other Beefeater bottles. Pink gin is gin flavoured or coloured with red fruit or botanicals.",
+      "Serve pink gin chilled, with tonic or lemonade and plenty of ice. Beefeater Pink Gin is sold in a 700ml format.",
+      "Buy Beefeater Pink Gin online in Australia for $69.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Beefeater Pink Gin"
+  },
+  {
+    "id": "prod-billecart-salmon-brut-reserve-nv",
+    "slug": "billecart-salmon-brut-reserve-nv",
+    "name": "Billecart-Salmon Brut Reserve NV",
+    "brand": "Billecart-Salmon",
+    "category": "beer-premix-wine",
+    "subCategorySlug": "champagne",
+    "subCategory": "Champagne",
+    "country": "",
+    "price": 117.99,
+    "abv": "",
+    "size": "750ml",
+    "images": [
+      "/images/products/champagne/billecart-salmon-brut-reserve-nv.jpg"
+    ],
+    "description": "Billecart-Salmon Brut Reserve NV (750ml) is a champagne from Billecart-Salmon. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-BILLECARTSALMONBRUTRESER",
+    "primaryKeyword": "billecart salmon brut reserve nv",
+    "secondaryKeywords": [
+      "champagne",
+      "moet",
+      "moet champagne",
+      "veuve champagne",
+      "chandon champagne",
+      "chandon rose",
+      "moet and chandon champagne",
+      "cheap champagne",
+      "sweet champagne",
+      "nice champagne",
+      "less expensive champagne",
+      "mini champagne",
+      "champagne price",
+      "janz champagne",
+      "bottle of champagne"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Billecart-Salmon Brut Reserve NV cost in Australia?",
+        "answer": "Billecart-Salmon Brut Reserve NV is priced at $117.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Billecart-Salmon Brut Reserve NV online in Australia?",
+        "answer": "You can buy Billecart-Salmon Brut Reserve NV from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Billecart-Salmon Brut Reserve NV?",
+        "answer": "Billecart-Salmon Brut Reserve NV is sold in a 750ml format. It is a champagne. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Billecart-Salmon Brut Reserve NV?",
+        "answer": "Serve Champagne well chilled in a tulip or flute glass."
+      },
+      {
+        "question": "Is Billecart-Salmon Brut Reserve NV a good gift?",
+        "answer": "Champagne is a classic gift for celebrations. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Billecart-Salmon Brut Reserve NV",
+    "metaDescription": "Buy Billecart-Salmon Brut Reserve NV (750ml) online in Australia for $117.99 AUD. Champagne from Billecart-Salmon. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "french champagne specials",
+      "champagne wine bottle",
+      "moet & chandon champagne",
+      "cost moet champagne",
+      "champagne cheap",
+      "prosecco champagne",
+      "sweet champagne australia",
+      "champagne on special",
+      "chandon rose sparkling wine",
+      "miniature champagne",
+      "champagne australia",
+      "small bottle of champagne"
+    ],
+    "longDescription": [
+      "Billecart-Salmon Brut Reserve NV sits in our champagne range. Champagne is sparkling wine from the Champagne region of France, made by the traditional method with a second fermentation in the bottle.",
+      "Serve Champagne well chilled in a tulip or flute glass. Billecart-Salmon Brut Reserve NV is sold in a 750ml format.",
+      "Buy Billecart-Salmon Brut Reserve NV online in Australia for $117.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Billecart-Salmon Brut Reserve NV"
+  },
+  {
+    "id": "prod-tequila-fortaleza-blanco",
+    "slug": "tequila-fortaleza-blanco",
+    "name": "Tequila Fortaleza Blanco",
+    "brand": "Fortaleza",
+    "category": "spirit",
+    "subCategorySlug": "white-tequila",
+    "subCategory": "White Tequila",
+    "country": "",
+    "price": 161.99,
+    "abv": "",
+    "size": "750ml",
+    "images": [
+      "/images/products/white-tequila/tequila-fortaleza-blanco.jpg"
+    ],
+    "description": "Tequila Fortaleza Blanco (750ml) is a white tequila from Fortaleza. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-TEQUILAFORTALEZABLANCO",
+    "primaryKeyword": "tequila fortaleza blanco",
+    "secondaryKeywords": [
+      "fortaleza tequila",
+      "tequila fortaleza",
+      "tequila from tequila",
+      "patron tequila",
+      "clase azul tequila",
+      "azul tequila",
+      "espolon tequila",
+      "sierra tequila",
+      "don julio tequila",
+      "teremana tequila",
+      "xo tequila patron cafe",
+      "jose cuervo tequila",
+      "patron silver",
+      "patrón tequila",
+      "patron silver tequila"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Tequila Fortaleza Blanco cost in Australia?",
+        "answer": "Tequila Fortaleza Blanco is priced at $161.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Tequila Fortaleza Blanco online in Australia?",
+        "answer": "You can buy Tequila Fortaleza Blanco from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Tequila Fortaleza Blanco?",
+        "answer": "Tequila Fortaleza Blanco is sold in a 750ml format. It is a white tequila. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Tequila Fortaleza Blanco?",
+        "answer": "Use blanco tequila in margaritas, palomas and tequila sodas, or sip it neat."
+      },
+      {
+        "question": "Is Tequila Fortaleza Blanco a good gift?",
+        "answer": "A quality blanco tequila is a good gift for cocktail lovers. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Tequila Fortaleza Blanco",
+    "metaDescription": "Buy Tequila Fortaleza Blanco (750ml) online in Australia for $161.99 AUD. White Tequila from Fortaleza. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "1942 tequila anejo",
+      "tequila reposado",
+      "casamigos reposado tequila",
+      "herradura tequila",
+      "tequila don julio reposado",
+      "casa azul tequila",
+      "tequila patron",
+      "tequila don julio",
+      "tequila don julio 1942",
+      "don julio blanco tequila",
+      "white and blue bottle of tequila",
+      "don julio tequila reposado",
+      "tequila azul",
+      "white tequila",
+      "tequila sierra",
+      "tequila specials",
+      "espolon tequila blanco",
+      "patron tequila silver",
+      "blue tequila"
+    ],
+    "longDescription": [
+      "Tequila Fortaleza Blanco sits in our white tequila range, alongside 2 other Fortaleza bottles. Blanco (white or silver) tequila is unaged or aged for no more than two months, and tastes of fresh agave, citrus and pepper.",
+      "Use blanco tequila in margaritas, palomas and tequila sodas, or sip it neat. Tequila Fortaleza Blanco is sold in a 750ml format.",
+      "Buy Tequila Fortaleza Blanco online in Australia for $161.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Tequila Fortaleza Blanco"
+  },
+  {
+    "id": "prod-tequila-fortaleza-reposado",
+    "slug": "tequila-fortaleza-reposado",
+    "name": "Tequila Fortaleza Reposado",
+    "brand": "Fortaleza",
+    "category": "spirit",
+    "subCategorySlug": "gold-tequila",
+    "subCategory": "Gold Tequila",
+    "country": "",
+    "price": 188.99,
+    "abv": "",
+    "size": "750ml",
+    "images": [
+      "/images/products/gold-tequila/tequila-fortaleza-reposado.jpg"
+    ],
+    "description": "Tequila Fortaleza Reposado (750ml) is a gold tequila from Fortaleza. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-TEQUILAFORTALEZAREPOSADO",
+    "primaryKeyword": "tequila fortaleza reposado",
+    "secondaryKeywords": [
+      "fortaleza tequila",
+      "tequila fortaleza",
+      "tequila from tequila",
+      "patron tequila",
+      "espolon tequila",
+      "clase azul tequila",
+      "azul tequila",
+      "sierra tequila",
+      "don julio tequila",
+      "teremana tequila",
+      "xo tequila patron cafe",
+      "jose cuervo tequila",
+      "1942 tequila",
+      "el jimador tequila",
+      "patrón tequila"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Tequila Fortaleza Reposado cost in Australia?",
+        "answer": "Tequila Fortaleza Reposado is priced at $188.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Tequila Fortaleza Reposado online in Australia?",
+        "answer": "You can buy Tequila Fortaleza Reposado from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Tequila Fortaleza Reposado?",
+        "answer": "Tequila Fortaleza Reposado is sold in a 750ml format. It is a gold tequila. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Tequila Fortaleza Reposado?",
+        "answer": "Gold tequila works well in margaritas, tequila sunrises and shots with lime."
+      },
+      {
+        "question": "Is Tequila Fortaleza Reposado a good gift?",
+        "answer": "Gold tequila suits party gifts and casual celebrations. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Tequila Fortaleza Reposado",
+    "metaDescription": "Buy Tequila Fortaleza Reposado (750ml) online in Australia for $188.99 AUD. Gold Tequila from Fortaleza. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "patron silver tequila",
+      "1942 tequila anejo",
+      "1800 anejo",
+      "tequila 1800",
+      "tequila don julio reposado",
+      "tequila reposado",
+      "tequila patron",
+      "tequila don julio",
+      "tequila don julio 1942",
+      "don julio blanco tequila",
+      "white tequila",
+      "tequila sierra",
+      "captain morgan spiced gold",
+      "white and blue bottle of tequila",
+      "don julio tequila reposado",
+      "1800 silver tequila",
+      "gold label whiskey",
+      "tequila specials",
+      "patron tequila silver"
+    ],
+    "longDescription": [
+      "Tequila Fortaleza Reposado sits in our gold tequila range, alongside 2 other Fortaleza bottles. Gold tequila (joven) is often a blend of unaged tequila with aged tequila or added colouring and flavouring, and is popular for mixing.",
+      "Gold tequila works well in margaritas, tequila sunrises and shots with lime. Tequila Fortaleza Reposado is sold in a 750ml format.",
+      "Buy Tequila Fortaleza Reposado online in Australia for $188.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Tequila Fortaleza Reposado"
+  },
+  {
+    "id": "prod-tequila-fortaleza-anejo",
+    "slug": "tequila-fortaleza-anejo",
+    "name": "Tequila Fortaleza Anejo",
+    "brand": "Fortaleza",
+    "category": "spirit",
+    "subCategorySlug": "gold-tequila",
+    "subCategory": "Gold Tequila",
+    "country": "",
+    "price": 237.99,
+    "abv": "",
+    "size": "750ml",
+    "images": [
+      "/images/products/gold-tequila/tequila-fortaleza-anejo.jpg"
+    ],
+    "description": "Tequila Fortaleza Anejo (750ml) is a gold tequila from Fortaleza. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-TEQUILAFORTALEZAANEJO",
+    "primaryKeyword": "tequila fortaleza anejo",
+    "secondaryKeywords": [
+      "fortaleza tequila",
+      "tequila fortaleza",
+      "tequila from tequila",
+      "patron tequila",
+      "espolon tequila",
+      "clase azul tequila",
+      "azul tequila",
+      "sierra tequila",
+      "don julio tequila",
+      "teremana tequila",
+      "xo tequila patron cafe",
+      "jose cuervo tequila",
+      "1942 tequila",
+      "el jimador tequila",
+      "patrón tequila"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Tequila Fortaleza Anejo cost in Australia?",
+        "answer": "Tequila Fortaleza Anejo is priced at $237.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy tequila fortaleza anejo online in Australia?",
+        "answer": "You can buy Tequila Fortaleza Anejo from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Tequila Fortaleza Anejo?",
+        "answer": "Tequila Fortaleza Anejo is sold in a 750ml format. It is a gold tequila. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Tequila Fortaleza Anejo?",
+        "answer": "Gold tequila works well in margaritas, tequila sunrises and shots with lime."
+      },
+      {
+        "question": "Is Tequila Fortaleza Anejo a good gift?",
+        "answer": "Gold tequila suits party gifts and casual celebrations. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Tequila Fortaleza Anejo",
+    "metaDescription": "Buy Tequila Fortaleza Anejo (750ml) online in Australia for $237.99 AUD. Gold Tequila from Fortaleza. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "patron silver tequila",
+      "1942 tequila anejo",
+      "1800 anejo",
+      "tequila 1800",
+      "tequila don julio reposado",
+      "tequila reposado",
+      "tequila patron",
+      "tequila don julio",
+      "tequila don julio 1942",
+      "don julio blanco tequila",
+      "white tequila",
+      "tequila sierra",
+      "captain morgan spiced gold",
+      "white and blue bottle of tequila",
+      "don julio tequila reposado",
+      "1800 silver tequila",
+      "gold label whiskey",
+      "tequila specials",
+      "patron tequila silver"
+    ],
+    "longDescription": [
+      "Tequila Fortaleza Anejo is Fortaleza’s expression in this style. Gold tequila (joven) is often a blend of unaged tequila with aged tequila or added colouring and flavouring, and is popular for mixing.",
+      "Gold tequila works well in margaritas, tequila sunrises and shots with lime. Tequila Fortaleza Anejo is sold in a 750ml format.",
+      "Tequila Fortaleza Anejo is $237.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Tequila Fortaleza Anejo"
+  },
+  {
+    "id": "prod-dolin-dry-vermouth",
+    "slug": "dolin-dry-vermouth",
+    "name": "Dolin Dry Vermouth",
+    "brand": "Dolin",
+    "category": "spirit",
+    "subCategorySlug": "liqueur",
+    "subCategory": "Liqueurs",
+    "country": "",
+    "price": 32.99,
+    "abv": "",
+    "size": "750ml",
+    "images": [
+      "/images/products/liqueur/dolin-dry-vermouth.jpg"
+    ],
+    "description": "Dolin Dry Vermouth (750ml) is a liqueurs from Dolin. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-DOLINDRYVERMOUTH",
+    "primaryKeyword": "dolin dry vermouth",
+    "secondaryKeywords": [
+      "vermouth dolin dry",
+      "coffee liqueur",
+      "orange liqueur",
+      "germain liqueur",
+      "liqueurs",
+      "hazelnut liqueur",
+      "kahlua coffee liqueur",
+      "banana liqueur",
+      "sour apple liqueur",
+      "peach liqueur",
+      "baileys irish cream liqueur 1 litre",
+      "baileys liqueur 1l",
+      "cream liqueur",
+      "orange flavoured liqueur",
+      "whiskey liqueur"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Dolin Dry Vermouth cost in Australia?",
+        "answer": "Dolin Dry Vermouth is priced at $32.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy vermouth dolin dry online in Australia?",
+        "answer": "You can buy Dolin Dry Vermouth from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Dolin Dry Vermouth?",
+        "answer": "Dolin Dry Vermouth is sold in a 750ml format. It is a liqueurs. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Dolin Dry Vermouth?",
+        "answer": "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient."
+      },
+      {
+        "question": "Is Dolin Dry Vermouth a good gift?",
+        "answer": "A liqueur is a thoughtful gift for anyone who likes after-dinner drinks and cocktails. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Dolin Dry Vermouth",
+    "metaDescription": "Buy Dolin Dry Vermouth (750ml) online in Australia for $32.99 AUD. Liqueurs from Dolin. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "cream liqueur liqueurs",
+      "disaronno amaretto liqueur",
+      "ginger liqueur",
+      "kahlua liqueur coffee",
+      "caramel liqueur",
+      "blood orange liqueur",
+      "liqueur coffee",
+      "best limoncello liqueur",
+      "chartreuse green liqueur",
+      "bols curacao liqueur",
+      "chocolate mint liqueur",
+      "whisky liqueur",
+      "amarula cream liqueur",
+      "amaretto disaronno liqueur",
+      "aperitif liqueur",
+      "blue coloured liqueur",
+      "strawberry and cream liqueur"
+    ],
+    "longDescription": [
+      "Dolin Dry Vermouth is Dolin’s expression in this style. Liqueurs are sweetened spirits flavoured with fruit, herbs, spices, cream or other ingredients.",
+      "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient. Dolin Dry Vermouth is sold in a 750ml format.",
+      "Dolin Dry Vermouth is $32.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Dolin Dry Vermouth"
+  },
+  {
+    "id": "prod-noilly-prat-original-dry-vermouth",
+    "slug": "noilly-prat-original-dry-vermouth",
+    "name": "Noilly Prat Original Dry Vermouth",
+    "brand": "Noilly Prat",
+    "category": "spirit",
+    "subCategorySlug": "liqueur",
+    "subCategory": "Liqueurs",
+    "country": "",
+    "price": 45.99,
+    "abv": "",
+    "size": "750ml",
+    "images": [
+      "/images/products/liqueur/noilly-prat-original-dry-vermouth.jpg"
+    ],
+    "description": "Noilly Prat Original Dry Vermouth (750ml) is a liqueurs from Noilly Prat. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-NOILLYPRATORIGINALDRYVER",
+    "primaryKeyword": "noilly prat original dry vermouth",
+    "secondaryKeywords": [
+      "noilly prat vermouth",
+      "coffee liqueur",
+      "orange liqueur",
+      "germain liqueur",
+      "liqueurs",
+      "hazelnut liqueur",
+      "kahlua coffee liqueur",
+      "banana liqueur",
+      "sour apple liqueur",
+      "peach liqueur",
+      "baileys irish cream liqueur 1 litre",
+      "baileys liqueur 1l",
+      "cream liqueur",
+      "orange flavoured liqueur",
+      "whiskey liqueur"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Noilly Prat Original Dry Vermouth cost in Australia?",
+        "answer": "Noilly Prat Original Dry Vermouth is priced at $45.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy noilly prat vermouth online in Australia?",
+        "answer": "You can buy Noilly Prat Original Dry Vermouth from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Noilly Prat Original Dry Vermouth?",
+        "answer": "Noilly Prat Original Dry Vermouth is sold in a 750ml format. It is a liqueurs. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Noilly Prat Original Dry Vermouth?",
+        "answer": "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient."
+      },
+      {
+        "question": "Is Noilly Prat Original Dry Vermouth a good gift?",
+        "answer": "A liqueur is a thoughtful gift for anyone who likes after-dinner drinks and cocktails. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Noilly Prat Original Dry Vermouth",
+    "metaDescription": "Buy Noilly Prat Original Dry Vermouth (750ml) online in Australia for $45.99 AUD. Liqueurs from Noilly Prat. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "cream liqueur liqueurs",
+      "disaronno amaretto liqueur",
+      "ginger liqueur",
+      "kahlua liqueur coffee",
+      "caramel liqueur",
+      "blood orange liqueur",
+      "liqueur coffee",
+      "best limoncello liqueur",
+      "chartreuse green liqueur",
+      "bols curacao liqueur",
+      "chocolate mint liqueur",
+      "whisky liqueur",
+      "amarula cream liqueur",
+      "amaretto disaronno liqueur",
+      "aperitif liqueur",
+      "blue coloured liqueur",
+      "strawberry and cream liqueur"
+    ],
+    "longDescription": [
+      "Noilly Prat Original Dry Vermouth is Noilly Prat’s expression in this style. Liqueurs are sweetened spirits flavoured with fruit, herbs, spices, cream or other ingredients.",
+      "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient. Noilly Prat Original Dry Vermouth is sold in a 750ml format.",
+      "Noilly Prat Original Dry Vermouth is $45.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Noilly Prat Original Dry Vermouth"
+  },
+  {
+    "id": "prod-martini-extra-dry-vermouth-1l",
+    "slug": "martini-extra-dry-vermouth-1l",
+    "name": "Martini Extra Dry Vermouth",
+    "brand": "Martini",
+    "category": "spirit",
+    "subCategorySlug": "liqueur",
+    "subCategory": "Liqueurs",
+    "country": "",
+    "price": 20.99,
+    "abv": "",
+    "size": "1L",
+    "images": [
+      "/images/products/liqueur/martini-extra-dry-vermouth-1l.jpg"
+    ],
+    "description": "Martini Extra Dry Vermouth (1L) is a liqueurs from Martini. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-MARTINIEXTRADRYVERMOUTH1",
+    "primaryKeyword": "martini extra dry vermouth",
+    "secondaryKeywords": [
+      "coffee liqueur",
+      "orange liqueur",
+      "germain liqueur",
+      "liqueurs",
+      "hazelnut liqueur",
+      "kahlua coffee liqueur",
+      "banana liqueur",
+      "sour apple liqueur",
+      "peach liqueur",
+      "baileys irish cream liqueur 1 litre",
+      "baileys liqueur 1l",
+      "cream liqueur",
+      "orange flavoured liqueur",
+      "whiskey liqueur",
+      "cream liqueur liqueurs"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Martini Extra Dry Vermouth cost in Australia?",
+        "answer": "Martini Extra Dry Vermouth is priced at $20.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Martini Extra Dry Vermouth online in Australia?",
+        "answer": "You can buy Martini Extra Dry Vermouth from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Martini Extra Dry Vermouth?",
+        "answer": "Martini Extra Dry Vermouth is sold in a 1L format. It is a liqueurs. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Martini Extra Dry Vermouth?",
+        "answer": "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient."
+      },
+      {
+        "question": "Is Martini Extra Dry Vermouth a good gift?",
+        "answer": "A liqueur is a thoughtful gift for anyone who likes after-dinner drinks and cocktails. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Martini Extra Dry Vermouth",
+    "metaDescription": "Buy Martini Extra Dry Vermouth (1L) online in Australia for $20.99 AUD. Liqueurs from Martini. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "disaronno amaretto liqueur",
+      "ginger liqueur",
+      "kahlua liqueur coffee",
+      "caramel liqueur",
+      "blood orange liqueur",
+      "liqueur coffee",
+      "best limoncello liqueur",
+      "chartreuse green liqueur",
+      "bols curacao liqueur",
+      "chocolate mint liqueur",
+      "whisky liqueur",
+      "amarula cream liqueur",
+      "amaretto disaronno liqueur",
+      "aperitif liqueur",
+      "blue coloured liqueur",
+      "strawberry and cream liqueur"
+    ],
+    "longDescription": [
+      "Martini Extra Dry Vermouth sits in our liqueurs range. Liqueurs are sweetened spirits flavoured with fruit, herbs, spices, cream or other ingredients.",
+      "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient. Martini Extra Dry Vermouth is sold in a 1L format.",
+      "Buy Martini Extra Dry Vermouth online in Australia for $20.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Martini Extra Dry Vermouth"
+  },
+  {
+    "id": "prod-choya-golden-ume-fruit-liqueur",
+    "slug": "choya-golden-ume-fruit-liqueur",
+    "name": "Choya Golden Ume Fruit Liqueur",
+    "brand": "Choya",
+    "category": "spirit",
+    "subCategorySlug": "liqueur",
+    "subCategory": "Liqueurs",
+    "country": "",
+    "price": 53.99,
+    "abv": "",
+    "size": "650ml",
+    "images": [
+      "/images/products/liqueur/choya-golden-ume-fruit-liqueur.jpg"
+    ],
+    "description": "Choya Golden Ume Fruit Liqueur (650ml) is a liqueurs from Choya. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-CHOYAGOLDENUMEFRUITLIQUE",
+    "primaryKeyword": "choya golden ume fruit liqueur",
+    "secondaryKeywords": [
+      "coffee liqueur",
+      "orange liqueur",
+      "germain liqueur",
+      "liqueurs",
+      "hazelnut liqueur",
+      "kahlua coffee liqueur",
+      "banana liqueur",
+      "sour apple liqueur",
+      "peach liqueur",
+      "baileys irish cream liqueur 1 litre",
+      "baileys liqueur 1l",
+      "cream liqueur",
+      "orange flavoured liqueur",
+      "whiskey liqueur",
+      "cream liqueur liqueurs"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Choya Golden Ume Fruit Liqueur cost in Australia?",
+        "answer": "Choya Golden Ume Fruit Liqueur is priced at $53.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy Choya online in Australia?",
+        "answer": "You can buy Choya Golden Ume Fruit Liqueur from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Choya Golden Ume Fruit Liqueur?",
+        "answer": "Choya Golden Ume Fruit Liqueur is sold in a 650ml format. It is a liqueurs. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Choya Golden Ume Fruit Liqueur?",
+        "answer": "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient."
+      },
+      {
+        "question": "Is Choya Golden Ume Fruit Liqueur a good gift?",
+        "answer": "A liqueur is a thoughtful gift for anyone who likes after-dinner drinks and cocktails. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Choya Golden Ume Fruit Liqueur",
+    "metaDescription": "Buy Choya Golden Ume Fruit Liqueur (650ml) online in Australia for $53.99 AUD. Liqueurs from Choya. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "disaronno amaretto liqueur",
+      "ginger liqueur",
+      "kahlua liqueur coffee",
+      "caramel liqueur",
+      "blood orange liqueur",
+      "liqueur coffee",
+      "best limoncello liqueur",
+      "chartreuse green liqueur",
+      "bols curacao liqueur",
+      "chocolate mint liqueur",
+      "whisky liqueur",
+      "amarula cream liqueur",
+      "amaretto disaronno liqueur",
+      "aperitif liqueur",
+      "blue coloured liqueur",
+      "strawberry and cream liqueur"
+    ],
+    "longDescription": [
+      "Choya Golden Ume Fruit Liqueur is Choya’s expression in this style. Liqueurs are sweetened spirits flavoured with fruit, herbs, spices, cream or other ingredients.",
+      "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient. Choya Golden Ume Fruit Liqueur is sold in a 650ml format.",
+      "Choya Golden Ume Fruit Liqueur is $53.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Choya Golden Ume Fruit Liqueur"
+  },
+  {
+    "id": "prod-rekorderlig-wild-berries-cider",
+    "slug": "rekorderlig-wild-berries-cider",
+    "name": "Rekorderlig Wild Berries Cider",
+    "brand": "Rekorderlig",
+    "category": "beer-premix-wine",
+    "subCategorySlug": "cider",
+    "subCategory": "Cider",
+    "country": "",
+    "price": 10.99,
+    "abv": "",
+    "size": "500ml",
+    "images": [
+      "/images/products/cider/rekorderlig-wild-berries-cider.jpg"
+    ],
+    "description": "Rekorderlig Wild Berries Cider (500ml) is a cider from Rekorderlig. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-REKORDERLIGWILDBERRIESCI",
+    "primaryKeyword": "rekorderlig wild berries cider",
+    "secondaryKeywords": [
+      "somersby",
+      "apple cider",
+      "somersby apple cider",
+      "somersby cider",
+      "mercury cider",
+      "strongbow cider",
+      "sydney cider",
+      "apple cider alcohol",
+      "craft cider",
+      "hard cider",
+      "pure blonde cider",
+      "magners cider",
+      "5 seeds cider",
+      "hardcore cider",
+      "somersby apple cider 10 pack"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Rekorderlig Wild Berries Cider cost in Australia?",
+        "answer": "Rekorderlig Wild Berries Cider is priced at $10.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Can I buy Rekorderlig Wild Berries Cider online and have it delivered in Australia?",
+        "answer": "You can buy Rekorderlig Wild Berries Cider from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Rekorderlig Wild Berries Cider?",
+        "answer": "Rekorderlig Wild Berries Cider is sold in a 500ml format. It is a cider. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Rekorderlig Wild Berries Cider?",
+        "answer": "Serve cider cold over ice, or straight from the fridge in a tall glass."
+      },
+      {
+        "question": "Is Rekorderlig Wild Berries Cider a good gift?",
+        "answer": "Cider suits gifting for warm-weather gatherings. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Rekorderlig Wild Berries Cider",
+    "metaDescription": "Buy Rekorderlig Wild Berries Cider (500ml) online in Australia for $10.99 AUD. Cider from Rekorderlig. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "cider dresses",
+      "strongbow apple cider",
+      "apple cider somersby",
+      "beer & cider",
+      "scapegoat cider",
+      "cider house",
+      "cider brands",
+      "non alcoholic cider",
+      "james squire cider",
+      "monteiths apple cider",
+      "somersby pear cider 10 pack",
+      "cider drink",
+      "bilpin apple cider",
+      "pear cider somersby",
+      "somersby cider 10 pack",
+      "somersby apple cider 24 pack"
+    ],
+    "longDescription": [
+      "Rekorderlig Wild Berries Cider comes from Rekorderlig. Cider is a fermented apple (or pear) drink that ranges from dry to sweet, and is popular across Australia.",
+      "Serve cider cold over ice, or straight from the fridge in a tall glass. Rekorderlig Wild Berries Cider is sold in a 500ml format.",
+      "If you are looking for rekorderlig wild berries cider, Rekorderlig Wild Berries Cider is available from Doctors of Whisky at $10.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+    ],
+    "h1": "Rekorderlig Wild Berries Cider"
+  },
+  {
+    "id": "prod-rekorderlig-strawberry-and-lime-cider",
+    "slug": "rekorderlig-strawberry-and-lime-cider",
+    "name": "Rekorderlig Strawberry & Lime Cider",
+    "brand": "Rekorderlig",
+    "category": "beer-premix-wine",
+    "subCategorySlug": "cider",
+    "subCategory": "Cider",
+    "country": "",
+    "price": 10.99,
+    "abv": "",
+    "size": "500ml",
+    "images": [
+      "/images/products/cider/rekorderlig-strawberry-and-lime-cider.jpg"
+    ],
+    "description": "Rekorderlig Strawberry & Lime Cider (500ml) is a cider from Rekorderlig. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-REKORDERLIGSTRAWBERRYAND",
+    "primaryKeyword": "rekorderlig strawberry lime cider",
+    "secondaryKeywords": [
+      "somersby",
+      "apple cider",
+      "somersby apple cider",
+      "somersby cider",
+      "mercury cider",
+      "strongbow cider",
+      "sydney cider",
+      "apple cider alcohol",
+      "craft cider",
+      "hard cider",
+      "pure blonde cider",
+      "magners cider",
+      "5 seeds cider",
+      "hardcore cider",
+      "somersby apple cider 10 pack"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Rekorderlig Strawberry & Lime Cider cost in Australia?",
+        "answer": "Rekorderlig Strawberry & Lime Cider is priced at $10.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Can I buy Rekorderlig Strawberry & Lime Cider online and have it delivered in Australia?",
+        "answer": "You can buy Rekorderlig Strawberry & Lime Cider from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Rekorderlig Strawberry & Lime Cider?",
+        "answer": "Rekorderlig Strawberry & Lime Cider is sold in a 500ml format. It is a cider. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Rekorderlig Strawberry & Lime Cider?",
+        "answer": "Serve cider cold over ice, or straight from the fridge in a tall glass."
+      },
+      {
+        "question": "Is Rekorderlig Strawberry & Lime Cider a good gift?",
+        "answer": "Cider suits gifting for warm-weather gatherings. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Rekorderlig Strawberry & Lime Cider",
+    "metaDescription": "Buy Rekorderlig Strawberry & Lime Cider (500ml) online in Australia for $10.99 AUD. Cider from Rekorderlig. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "cider dresses",
+      "strongbow apple cider",
+      "apple cider somersby",
+      "beer & cider",
+      "scapegoat cider",
+      "cider house",
+      "cider brands",
+      "non alcoholic cider",
+      "james squire cider",
+      "monteiths apple cider",
+      "somersby pear cider 10 pack",
+      "cider drink",
+      "bilpin apple cider",
+      "pear cider somersby",
+      "somersby cider 10 pack",
+      "somersby apple cider 24 pack"
+    ],
+    "longDescription": [
+      "Rekorderlig Strawberry & Lime Cider comes from Rekorderlig. Cider is a fermented apple (or pear) drink that ranges from dry to sweet, and is popular across Australia.",
+      "Serve cider cold over ice, or straight from the fridge in a tall glass. Rekorderlig Strawberry & Lime Cider is sold in a 500ml format.",
+      "If you are looking for rekorderlig strawberry lime cider, Rekorderlig Strawberry & Lime Cider is available from Doctors of Whisky at $10.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+    ],
+    "h1": "Rekorderlig Strawberry & Lime Cider"
+  },
+  {
+    "id": "prod-tempus-two-varietal-prosecco",
+    "slug": "tempus-two-varietal-prosecco",
+    "name": "Tempus Two Varietal Prosecco",
+    "brand": "Tempus Two",
+    "category": "beer-premix-wine",
+    "subCategorySlug": "prosecco",
+    "subCategory": "Prosecco",
+    "country": "",
+    "price": 15.99,
+    "abv": "",
+    "size": "750ml",
+    "images": [
+      "/images/products/prosecco/tempus-two-varietal-prosecco.jpg"
+    ],
+    "description": "Tempus Two Varietal Prosecco (750ml) is a prosecco from Tempus Two. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-TEMPUSTWOVARIETALPROSECC",
+    "primaryKeyword": "tempus two varietal prosecco",
+    "secondaryKeywords": [
+      "prosecco",
+      "champagne",
+      "red wine",
+      "rose wine",
+      "white wine",
+      "apple cider",
+      "somersby apple cider",
+      "james squire ginger beer",
+      "alcoholic ginger beer",
+      "brookvale union ginger beer",
+      "wine delivery",
+      "sparkling wine",
+      "wine white wines",
+      "dry white wine",
+      "low carb beer"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Tempus Two Varietal Prosecco cost in Australia?",
+        "answer": "Tempus Two Varietal Prosecco is priced at $15.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Tempus Two Varietal Prosecco online in Australia?",
+        "answer": "You can buy Tempus Two Varietal Prosecco from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Tempus Two Varietal Prosecco?",
+        "answer": "Tempus Two Varietal Prosecco is sold in a 750ml format. It is a prosecco. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Tempus Two Varietal Prosecco?",
+        "answer": "Serve prosecco well chilled, on its own or in a spritz or Bellini."
+      },
+      {
+        "question": "Is Tempus Two Varietal Prosecco a good gift?",
+        "answer": "Prosecco is a popular gift for celebrations and dinner parties. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Tempus Two Varietal Prosecco",
+    "metaDescription": "Buy Tempus Two Varietal Prosecco (750ml) online in Australia for $15.99 AUD. Prosecco from Tempus Two. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "flavoured beer",
+      "beer flavours",
+      "carb friendly beer",
+      "modelo beer",
+      "german beer",
+      "ginger beer alcoholic",
+      "no carb beer",
+      "low carb beer australia",
+      "lowest calorie beer",
+      "menabrea beer",
+      "rose a wine",
+      "0 carb beer",
+      "white rabbit beer",
+      "hoegaarden beer",
+      "malbec red wine",
+      "beer carton",
+      "best beer",
+      "best australian beer"
+    ],
+    "longDescription": [
+      "Tempus Two Varietal Prosecco sits in our prosecco range. Prosecco is an Italian sparkling wine from north-eastern Italy, made mainly from Glera grapes.",
+      "Serve prosecco well chilled, on its own or in a spritz or Bellini. Tempus Two Varietal Prosecco is sold in a 750ml format.",
+      "Buy Tempus Two Varietal Prosecco online in Australia for $15.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Tempus Two Varietal Prosecco"
+  },
+  {
+    "id": "prod-tread-softly-prosecco",
+    "slug": "tread-softly-prosecco",
+    "name": "Tread Softly Prosecco",
+    "brand": "Tread Softly",
+    "category": "beer-premix-wine",
+    "subCategorySlug": "prosecco",
+    "subCategory": "Prosecco",
+    "country": "",
+    "price": 16.99,
+    "abv": "",
+    "size": "750ml",
+    "images": [
+      "/images/products/prosecco/tread-softly-prosecco.jpg"
+    ],
+    "description": "Tread Softly Prosecco (750ml) is a prosecco from Tread Softly. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-TREADSOFTLYPROSECCO",
+    "primaryKeyword": "tread softly prosecco",
+    "secondaryKeywords": [
+      "softly sparkling",
+      "prosecco",
+      "champagne",
+      "red wine",
+      "rose wine",
+      "white wine",
+      "apple cider",
+      "somersby apple cider",
+      "james squire ginger beer",
+      "alcoholic ginger beer",
+      "brookvale union ginger beer",
+      "wine delivery",
+      "sparkling wine",
+      "wine white wines",
+      "dry white wine"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Tread Softly Prosecco cost in Australia?",
+        "answer": "Tread Softly Prosecco is priced at $16.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Can I buy Tread Softly Prosecco online and have it delivered in Australia?",
+        "answer": "You can buy Tread Softly Prosecco from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Tread Softly Prosecco?",
+        "answer": "Tread Softly Prosecco is sold in a 750ml format. It is a prosecco. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Tread Softly Prosecco?",
+        "answer": "Serve prosecco well chilled, on its own or in a spritz or Bellini."
+      },
+      {
+        "question": "Is Tread Softly Prosecco a good gift?",
+        "answer": "Prosecco is a popular gift for celebrations and dinner parties. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Tread Softly Prosecco",
+    "metaDescription": "Buy Tread Softly Prosecco (750ml) online in Australia for $16.99 AUD. Prosecco from Tread Softly. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "low carb beer",
+      "flavoured beer",
+      "beer flavours",
+      "carb friendly beer",
+      "modelo beer",
+      "german beer",
+      "ginger beer alcoholic",
+      "no carb beer",
+      "low carb beer australia",
+      "lowest calorie beer",
+      "menabrea beer",
+      "rose a wine",
+      "0 carb beer",
+      "white rabbit beer",
+      "hoegaarden beer",
+      "malbec red wine",
+      "beer carton",
+      "best beer",
+      "best australian beer"
+    ],
+    "longDescription": [
+      "Tread Softly Prosecco comes from Tread Softly. Prosecco is an Italian sparkling wine from north-eastern Italy, made mainly from Glera grapes.",
+      "Serve prosecco well chilled, on its own or in a spritz or Bellini. Tread Softly Prosecco is sold in a 750ml format.",
+      "If you are looking for tread softly prosecco, Tread Softly Prosecco is available from Doctors of Whisky at $16.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+    ],
+    "h1": "Tread Softly Prosecco"
+  },
+  {
+    "id": "prod-giesen-estate-sauvignon-blanc",
+    "slug": "giesen-estate-sauvignon-blanc",
+    "name": "Giesen Estate Sauvignon Blanc",
+    "brand": "Giesen",
+    "category": "beer-premix-wine",
+    "subCategorySlug": "sauvignon-blanc",
+    "subCategory": "Sauvignon Blanc",
+    "country": "",
+    "price": 18.99,
+    "abv": "",
+    "size": "750ml",
+    "images": [
+      "/images/products/sauvignon-blanc/giesen-estate-sauvignon-blanc.jpg"
+    ],
+    "description": "Giesen Estate Sauvignon Blanc (750ml) is a sauvignon blanc from Giesen. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for giesen sauvignon blanc? This page lists the price, size and insured delivery details.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-GIESENESTATESAUVIGNONBLA",
+    "primaryKeyword": "giesen sauvignon blanc",
+    "secondaryKeywords": [
+      "giesen sauvignon",
+      "giesen wine",
+      "champagne",
+      "red wine",
+      "sauvignon blanc",
+      "rose wine",
+      "white wine",
+      "apple cider",
+      "cabernet sauvignon wine",
+      "sav blanc wine",
+      "sauvignon red wine",
+      "sauvignon blanc white wine",
+      "sauvignon blanc dry white wine",
+      "sauvignon blanc for cooking",
+      "sauvignon blanc wine price"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Giesen Estate Sauvignon Blanc cost in Australia?",
+        "answer": "Giesen Estate Sauvignon Blanc is priced at $18.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Can I buy Giesen Estate Sauvignon Blanc online and have it delivered in Australia?",
+        "answer": "You can buy Giesen Estate Sauvignon Blanc from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Giesen Estate Sauvignon Blanc?",
+        "answer": "Giesen Estate Sauvignon Blanc is sold in a 750ml format. It is a sauvignon blanc. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Giesen Estate Sauvignon Blanc?",
+        "answer": "Serve sauvignon blanc well chilled with seafood, salads and goat cheese."
+      },
+      {
+        "question": "Is Giesen Estate Sauvignon Blanc a good gift?",
+        "answer": "Sauvignon blanc is a dependable gift for white wine drinkers. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Giesen Sauvignon Blanc | Giesen Estate Sauvignon Blanc",
+    "metaDescription": "Giesen Sauvignon Blanc: Buy Giesen Estate Sauvignon Blanc (750ml) online in Australia for $18.99 AUD. Sauvignon Blanc from Giesen. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "wine cabernet sauvignon",
+      "red sauvignon wine",
+      "dry red wine cabernet sauvignon",
+      "souvenir blanc wine",
+      "sauvignon blanc wine for cooking",
+      "sauv blanc white wine",
+      "blanc wine",
+      "highest rated sauvignon blanc",
+      "sauv blanc for cooking",
+      "sauvignon blanc from france",
+      "sauvignon blonc",
+      "souvignon blanc",
+      "bordeaux wine cabernet sauvignon",
+      "mill flat sauvignon blanc",
+      "saubignon blanc",
+      "sauv blanc abv",
+      "sauvignon blanc day",
+      "sauvignon blanc delivery"
+    ],
+    "longDescription": [
+      "Giesen Estate Sauvignon Blanc comes from Giesen. If you are searching for giesen sauvignon blanc, this is the listing, with price, size and insured delivery shown above. Sauvignon blanc is a white wine grape known for fresh, zesty, herbaceous wines.",
+      "Serve sauvignon blanc well chilled with seafood, salads and goat cheese. Giesen Estate Sauvignon Blanc is sold in a 750ml format.",
+      "If you are looking for giesen sauvignon blanc, Giesen Estate Sauvignon Blanc is available from Doctors of Whisky at $18.99 AUD. We deliver Australia-wide with insured shipping (free from $500 AUD, otherwise $75 AUD), and payment is by PayID, bank transfer, Bitcoin or USDT, with 12% off when you pay in crypto."
+    ],
+    "h1": "Giesen Sauvignon Blanc: Giesen Estate Sauvignon Blanc"
+  },
+  {
+    "id": "prod-st-hugo-barossa-shiraz",
+    "slug": "st-hugo-barossa-shiraz",
+    "name": "St Hugo Barossa Shiraz",
+    "brand": "St Hugo",
+    "category": "beer-premix-wine",
+    "subCategorySlug": "red-wine",
+    "subCategory": "Red Wine",
+    "country": "",
+    "price": 41.99,
+    "abv": "",
+    "size": "750ml",
+    "images": [
+      "/images/products/red-wine/st-hugo-barossa-shiraz.jpg"
+    ],
+    "description": "St Hugo Barossa Shiraz (750ml) is a red wine from St Hugo. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-STHUGOBAROSSASHIRAZ",
+    "primaryKeyword": "st hugo barossa",
+    "secondaryKeywords": [
+      "st hugo shiraz",
+      "st hugo red wine",
+      "st hugo",
+      "st hugo wine",
+      "red wine",
+      "rose wine",
+      "white wine",
+      "wine delivery",
+      "wine deals",
+      "carbonated wine",
+      "chardonnay wine",
+      "sparkling shiraz",
+      "merlot wine",
+      "red wine au",
+      "shiraz red wine"
+    ],
+    "faqs": [
+      {
+        "question": "How much does St Hugo Barossa Shiraz cost in Australia?",
+        "answer": "St Hugo Barossa Shiraz is priced at $41.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy st hugo wine online in Australia?",
+        "answer": "You can buy St Hugo Barossa Shiraz from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is St Hugo Barossa Shiraz?",
+        "answer": "St Hugo Barossa Shiraz is sold in a 750ml format. It is a red wine. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve St Hugo Barossa Shiraz?",
+        "answer": "Serve red wine at cool room temperature, around 16 to 18 degrees Celsius, and open fuller reds an hour before drinking."
+      },
+      {
+        "question": "Is St Hugo Barossa Shiraz a good gift?",
+        "answer": "A quality Australian red is a reliable gift for dinner hosts. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "St Hugo Barossa Shiraz",
+    "metaDescription": "Buy St Hugo Barossa Shiraz (750ml) online in Australia for $41.99 AUD. Red Wine from St Hugo. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "rosé wine",
+      "cabernet sauvignon wine",
+      "cab sav wine",
+      "bubbly wine",
+      "rose in wine",
+      "sparkling red wine",
+      "rose a wine",
+      "malbec red wine",
+      "chardonnay white wine",
+      "pinot noir red wine",
+      "pinot wine red",
+      "sparkling red",
+      "red wine australia",
+      "sauvignon red wine",
+      "cheap red wine",
+      "rosette wine",
+      "sweet red wine australia",
+      "sparkling red wine australia",
+      "case of red wine",
+      "sparkling shiraz wine"
+    ],
+    "longDescription": [
+      "St Hugo Barossa Shiraz is St Hugo’s expression in this style. Red wine is made from dark-skinned grapes fermented with their skins; Australian favourites include Shiraz, Cabernet Sauvignon and Pinot Noir.",
+      "Serve red wine at cool room temperature, around 16 to 18 degrees Celsius, and open fuller reds an hour before drinking. St Hugo Barossa Shiraz is sold in a 750ml format.",
+      "St Hugo Barossa Shiraz is $41.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "St Hugo Barossa Shiraz"
+  },
+  {
+    "id": "prod-guinness-0-0-cans",
+    "slug": "guinness-0-0-cans",
+    "name": "Guinness 0.0 Cans",
+    "brand": "Guinness",
+    "category": "beer-premix-wine",
+    "subCategorySlug": "non-alcoholic-beer",
+    "subCategory": "Non-Alcoholic Beer",
+    "country": "",
+    "price": 16.99,
+    "abv": "",
+    "size": "440ml",
+    "images": [
+      "/images/products/non-alcoholic-beer/guinness-0-0-cans.jpg"
+    ],
+    "description": "Guinness 0.0 Cans (440ml) is a non-alcoholic beer from Guinness. Buy it online from Doctors of Whisky with insured delivery across Australia.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-GUINNESS00CANS",
+    "primaryKeyword": "guinness 0 0 cans",
+    "secondaryKeywords": [
+      "guinness beer bottle",
+      "beer guinness",
+      "zero alcohol beer",
+      "alcohol free wine",
+      "non alcoholic beverages",
+      "non wine",
+      "non alcoholic gin",
+      "zero alcohol wine",
+      "best non alcoholic wine",
+      "alcohol free beer",
+      "low alcohol beer",
+      "non alcoholic red wine",
+      "no alcohol beer",
+      "non alc wines",
+      "non alcoholic fizzy wine"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Guinness 0.0 Cans cost in Australia?",
+        "answer": "Guinness 0.0 Cans is priced at $16.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where do I buy beer guinness online in Australia?",
+        "answer": "You can buy Guinness 0.0 Cans from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Guinness 0.0 Cans?",
+        "answer": "Guinness 0.0 Cans is sold in a 440ml format. It is a non-alcoholic beer. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Guinness 0.0 Cans?",
+        "answer": "Serve non-alcoholic beer well chilled in a beer glass."
+      },
+      {
+        "question": "Is Guinness 0.0 Cans a good gift?",
+        "answer": "Non-alcoholic beer is a considerate gift for drivers and anyone cutting back on alcohol. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Guinness 0.0 Cans",
+    "metaDescription": "Buy Guinness 0.0 Cans (440ml) online in Australia for $16.99 AUD. Non-Alcoholic Beer from Guinness. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "non alcoholic sparkling wine",
+      "alcohol free champagne",
+      "sparkling champagne non alcoholic",
+      "best non alcoholic beer australia",
+      "best zero alcohol beer",
+      "non alcoholic wine drinks",
+      "non alcoholic spirits",
+      "0 alcohol beer",
+      "alcohol free gin",
+      "alcohol free red wine",
+      "beer for gluten free",
+      "gluten and wheat free beer",
+      "non alcoholic cider",
+      "best non alcoholic drinks",
+      "good non alcoholic wine",
+      "non alcoholic beers",
+      "low alcohol sparkling wine",
+      "non alcoholic wines",
+      "zero alcohol red wine",
+      "alcohol free rose"
+    ],
+    "longDescription": [
+      "Guinness 0.0 Cans is Guinness’s expression in this style. Non-alcoholic beer is brewed like regular beer but has the alcohol removed or limited, typically to 0.5% ABV or less.",
+      "Serve non-alcoholic beer well chilled in a beer glass. Guinness 0.0 Cans is sold in a 440ml format.",
+      "Guinness 0.0 Cans is $16.99 AUD at Doctors of Whisky, shipped Australia-wide from Sydney. Pay by PayID, bank transfer, Bitcoin or USDT (12% crypto discount), spend $500 AUD or more for free express delivery, and remember that every order needs an adult signature."
+    ],
+    "h1": "Guinness 0.0 Cans"
+  },
+  {
+    "id": "prod-matso-s-broome-brewery-ginger-beer-bottles",
+    "slug": "matso-s-broome-brewery-ginger-beer-bottles",
+    "name": "Matso's Broome Brewery Ginger Beer Bottles",
+    "brand": "Matso's",
+    "category": "beer-premix-wine",
+    "subCategorySlug": "ginger-beer",
+    "subCategory": "Ginger Beer",
+    "country": "",
+    "price": 31.99,
+    "abv": "",
+    "size": "330ml",
+    "images": [
+      "/images/products/ginger-beer/matso-s-broome-brewery-ginger-beer-bottles.jpg"
+    ],
+    "description": "Matso's Broome Brewery Ginger Beer Bottles (330ml) is a ginger beer from Matso's. Buy it online from Doctors of Whisky with insured delivery across Australia. Searching for matso broome? This page lists the price, size and insured delivery details.",
+    "stock": 6,
+    "featured": false,
+    "sku": "SMR-MATSOSBROOMEBREWERYGINGE",
+    "primaryKeyword": "matso broome",
+    "secondaryKeywords": [
+      "matso ginger beer",
+      "ginger beer matso",
+      "matso beer",
+      "james squire ginger beer",
+      "alcoholic ginger beer",
+      "brookvale union ginger beer",
+      "ginger beer alcoholic",
+      "brookvale ginger beer",
+      "great northern ginger beer",
+      "matso's ginger beer",
+      "green ginger wine",
+      "ginger bear",
+      "alcoholic ginger beer australia",
+      "cascade ginger beer",
+      "ginger beer is non alcoholic"
+    ],
+    "faqs": [
+      {
+        "question": "How much does Matso's Broome Brewery Ginger Beer Bottles cost in Australia?",
+        "answer": "Matso's Broome Brewery Ginger Beer Bottles is priced at $31.99 AUD at Doctors of Whisky. Paying with Bitcoin or USDT takes 12% off, orders of $500 AUD or more ship free, and the minimum order is $250 AUD."
+      },
+      {
+        "question": "Where can I buy Matso's Broome Brewery Ginger Beer Bottles online in Australia?",
+        "answer": "You can buy Matso's Broome Brewery Ginger Beer Bottles from Doctors of Whisky, a Sydney-based bottle shop that delivers Australia-wide. Add it to your cart, or message the team on WhatsApp (+61 420 128 746) to confirm your order. Buyers must be 18 or over."
+      },
+      {
+        "question": "What size and strength is Matso's Broome Brewery Ginger Beer Bottles?",
+        "answer": "Matso's Broome Brewery Ginger Beer Bottles is sold in a 330ml format. It is a ginger beer. Check the label for the exact strength of the batch you receive."
+      },
+      {
+        "question": "How should I serve Matso's Broome Brewery Ginger Beer Bottles?",
+        "answer": "Serve ginger beer over ice with lime, or mix it with rum or vodka."
+      },
+      {
+        "question": "Is Matso's Broome Brewery Ginger Beer Bottles a good gift?",
+        "answer": "Ginger beer suits gifting alongside rum or vodka for cocktails. To arrange a gift order or ask about delivery, message the team on WhatsApp (+61 420 128 746) before you check out."
+      }
+    ],
+    "metaTitle": "Matso Broome | Matso's Broome Brewery Ginger Beer Bottles",
+    "metaDescription": "Matso Broome: Buy Matso's Broome Brewery Ginger Beer Bottles (330ml) online in Australia for $31.99 AUD. Ginger Beer from Matso's. Insured delivery, 18+ only, pay by PayID, bank transfer or crypto.",
+    "tags": [
+      "diet ginger beer",
+      "alcohol ginger beer",
+      "hard ginger beer",
+      "spicy ginger beer",
+      "best alcoholic ginger beer",
+      "james squires ginger beer",
+      "remedy ginger beer",
+      "ginger beer alcoholic australia",
+      "ginger beer james squire",
+      "capi ginger beer",
+      "ginger beer cans",
+      "alcoholic ginger beer brands",
+      "ginger beer can",
+      "ginger beer with low sugar",
+      "best ginger beer",
+      "sugar free ginger beer",
+      "bertie ginger beer",
+      "brown snake ginger beer"
+    ],
+    "longDescription": [
+      "Matso's Broome Brewery Ginger Beer Bottles sits in our ginger beer range. If you are searching for matso broome, this is the listing, with price, size and insured delivery shown above. Ginger beer is a ginger-flavoured drink, either non-alcoholic or brewed alcoholic, and a classic mixer for the Dark and Stormy and Moscow Mule.",
+      "Serve ginger beer over ice with lime, or mix it with rum or vodka. Matso's Broome Brewery Ginger Beer Bottles is sold in a 330ml format.",
+      "Buy Matso's Broome Brewery Ginger Beer Bottles online in Australia for $31.99 AUD. Orders of $500 AUD or more ship free by express courier; below that a flat $75 AUD fee applies. There is a $250 AUD minimum order, delivery is insured, and an adult (18+) must sign for every parcel."
+    ],
+    "h1": "Matso Broome: Matso's Broome Brewery Ginger Beer Bottles"
   }
 ];
 

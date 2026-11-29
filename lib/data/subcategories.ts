@@ -5,7 +5,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "scotch-whisky",
     "name": "Scotch Whisky",
     "category": "whisky",
-    "description": "Buy Scotch Whisky online in Australia: 94 bottles from Macallan and Laphroaig, $6.99 to $14,999.99 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Buy Scotch Whisky online in Australia: 100 bottles from Macallan and Laphroaig, $6.99 to $14,999.99 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/scotch-whisky/macallan--tds-macallan-12-sherry-oak-new.jpg",
     "primaryKeyword": "scotch whisky",
     "secondaryKeywords": [
@@ -52,7 +52,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Scotch whisky is whisky made in Scotland from malted barley and other cereals, distilled and matured in oak casks for at least three years under the Scotch Whisky Regulations 2009. Doctors of Whisky lists 94 scotch whisky bottles across 19 brands, including Macallan, Laphroaig, Royal Salute and GlenDronach, priced from $6.99 to $14,999.99 AUD.",
+      "Scotch whisky is whisky made in Scotland from malted barley and other cereals, distilled and matured in oak casks for at least three years under the Scotch Whisky Regulations 2009. Doctors of Whisky lists 100 scotch whisky bottles across 22 brands, including Macallan, Laphroaig, Royal Salute and GlenDronach, priced from $6.99 to $14,999.99 AUD.",
       "The Macallan is a Speyside single malt distillery in Craigellachie, Scotland, licensed in 1824 and known for maturing its whisky in sherry-seasoned oak casks. Laphroaig is an Islay single malt distillery, founded in 1815 and famous for its peat-smoke and seaweed character. Sip single malt neat or with a few drops of water to open it up; blended Scotch also works over ice or in a highball.",
       "To buy scotch whisky online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ],
@@ -83,7 +83,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "bourbon",
     "name": "Bourbon Whiskey",
     "category": "whisky",
-    "description": "Buy Bourbon Online: 17 Bourbon Whiskey bottles from Jim Beam and Woodford Reserve, $43.99 to $3,400 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Buy Bourbon Online: 21 Bourbon Whiskey bottles from Jim Beam and Woodford Reserve, $43.99 to $3,400 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/bourbon/bourbon--tds-buffalo-trace-1l-45.jpg",
     "primaryKeyword": "buy bourbon online",
     "secondaryKeywords": [
@@ -130,7 +130,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Bourbon is American whiskey made from a mash of at least 51% corn and aged in new charred oak containers, which gives its vanilla and caramel character. Doctors of Whisky lists 17 bourbon whiskey bottles across 12 brands, including Jim Beam, Woodford Reserve, Wild Turkey and Pappy Van Winkle, priced from $43.99 to $3,400 AUD.",
+      "Bourbon is American whiskey made from a mash of at least 51% corn and aged in new charred oak containers, which gives its vanilla and caramel character. Doctors of Whisky lists 21 bourbon whiskey bottles across 16 brands, including Jim Beam, Woodford Reserve, Wild Turkey and Pappy Van Winkle, priced from $43.99 to $3,400 AUD.",
       "Enjoy bourbon neat, over ice, or in classics such as the Old Fashioned, Manhattan and Whiskey Sour.",
       "To buy bourbon whiskey online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ],
@@ -317,7 +317,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "australian-whisky",
     "name": "Australian Whisky",
     "category": "whisky",
-    "description": "Lark Whisky: 17 Australian Whisky bottles from Lark and Starward, $54.99 to $1,990 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Lark Whisky: 18 Australian Whisky bottles from Lark, Starward and Sullivans Cove, $54.99 to $1,990 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/australian-whisky/lark--tds-dark-lark-2026.jpg",
     "primaryKeyword": "lark whisky",
     "secondaryKeywords": [
@@ -348,7 +348,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       },
       {
         "question": "Which australian whisky brands do you sell?",
-        "answer": "Our australian whisky range includes Lark (11) and Starward (6). Open any brand or bottle for size, strength and price."
+        "answer": "Our australian whisky range includes Lark (11), Starward (6) and Sullivans Cove (1). Open any brand or bottle for size, strength and price."
       },
       {
         "question": "What is australian whisky?",
@@ -364,7 +364,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Australian whisky is made by craft distilleries, notably in Tasmania, often using local barley and ex-wine or ex-fortified-wine casks. Doctors of Whisky lists 17 australian whisky bottles across 2 brands, including Lark and Starward, priced from $54.99 to $1,990 AUD.",
+      "Australian whisky is made by craft distilleries, notably in Tasmania, often using local barley and ex-wine or ex-fortified-wine casks. Doctors of Whisky lists 18 australian whisky bottles across 3 brands, including Lark, Starward and Sullivans Cove, priced from $54.99 to $1,990 AUD.",
       "Lark Distillery in Tasmania was founded by Bill Lark in 1992 and is widely credited with reviving Australian whisky making. Try Australian single malt neat first, then with a splash of water to reveal more fruit and spice.",
       "To buy australian whisky online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ],
@@ -1121,7 +1121,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "white-tequila",
     "name": "White Tequila",
     "category": "spirit",
-    "description": "Tequila For Sale: 11 White Tequila bottles from Padre, Cabo and Gran Patron, $64.99 to $290 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Tequila For Sale: 12 White Tequila bottles from Padre, Cabo and Gran Patron, $64.99 to $290 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/white-tequila/white-tequila--tds-cabo-wabo-blanco-new.jpg",
     "primaryKeyword": "tequila for sale",
     "secondaryKeywords": [
@@ -1168,7 +1168,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Blanco (white or silver) tequila is unaged or aged for no more than two months, and tastes of fresh agave, citrus and pepper. Doctors of Whisky lists 11 white tequila bottles across 10 brands, including Padre, Cabo, Gran Patron and Kah, priced from $64.99 to $290 AUD.",
+      "Blanco (white or silver) tequila is unaged or aged for no more than two months, and tastes of fresh agave, citrus and pepper. Doctors of Whisky lists 12 white tequila bottles across 11 brands, including Padre, Cabo, Gran Patron and Kah, priced from $64.99 to $290 AUD.",
       "Patrón is a premium tequila made in Jalisco, Mexico from 100% Weber blue agave. Use blanco tequila in margaritas, palomas and tequila sodas, or sip it neat.",
       "To buy white tequila online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ],
@@ -1199,7 +1199,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "gold-tequila",
     "name": "Gold Tequila",
     "category": "spirit",
-    "description": "Buy Tequila: 13 Gold Tequila bottles from Jose Cuervo, Herradurra and Casamigos, $60.99 to $295 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Buy Tequila: 15 Gold Tequila bottles from Jose Cuervo, Herradurra and Casamigos, $60.99 to $295 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/gold-tequila/gold-tequila--tds-cabo-wabo-anejo-new.jpg",
     "primaryKeyword": "buy tequila",
     "secondaryKeywords": [
@@ -1230,7 +1230,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       },
       {
         "question": "Which gold tequila brands do you sell?",
-        "answer": "Our gold tequila range includes Jose Cuervo (3), Herradurra (2), Casamigos (2), Espolon (2), Cabo (1), Clase (1), Don Julio (1) and Rio (1). Open any brand or bottle for size, strength and price."
+        "answer": "Our gold tequila range includes Jose Cuervo (3), Herradurra (2), Casamigos (2), Espolon (2), Fortaleza (2), Cabo (1), Clase (1) and Don Julio (1). Open any brand or bottle for size, strength and price."
       },
       {
         "question": "What is gold tequila?",
@@ -1246,7 +1246,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Gold tequila (joven) is often a blend of unaged tequila with aged tequila or added colouring and flavouring, and is popular for mixing. Doctors of Whisky lists 13 gold tequila bottles across 8 brands, including Jose Cuervo, Herradurra, Casamigos and Espolon, priced from $60.99 to $295 AUD.",
+      "Gold tequila (joven) is often a blend of unaged tequila with aged tequila or added colouring and flavouring, and is popular for mixing. Doctors of Whisky lists 15 gold tequila bottles across 9 brands, including Jose Cuervo, Herradurra, Casamigos and Espolon, priced from $60.99 to $295 AUD.",
       "Jose Cuervo is one of the oldest tequila houses in the world, producing tequila in Jalisco, Mexico. Gold tequila works well in margaritas, tequila sunrises and shots with lime.",
       "To buy gold tequila online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ],
@@ -1433,7 +1433,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "gin",
     "name": "Gin",
     "category": "spirit",
-    "description": "Buy Gin Online: 13 Gin bottles from Roku, Gordons and Hendricks, $55 to $155 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Buy Gin Online: 16 Gin bottles from Roku, Beefeater and Gordons, $55 to $155 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/gin/gin--tds-bombay-sapphire-be97ac0d-3a44-4d13-b66c-ecd440264060.jpg",
     "primaryKeyword": "buy gin online",
     "secondaryKeywords": [
@@ -1464,7 +1464,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       },
       {
         "question": "Which gin brands do you sell?",
-        "answer": "Our gin range includes Roku (3), Gordons (2), Hendricks (2), Bombay (1), Def (1), Ghost (1), Hickson (1) and Malfy (1). Open any brand or bottle for size, strength and price."
+        "answer": "Our gin range includes Roku (3), Beefeater (3), Gordons (2), Hendricks (2), Bombay (1), Def (1), Ghost (1) and Hickson (1). Open any brand or bottle for size, strength and price."
       },
       {
         "question": "What is gin?",
@@ -1480,7 +1480,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Gin is a spirit flavoured mainly with juniper berries alongside other botanicals such as coriander, citrus peel and angelica. Doctors of Whisky lists 13 gin bottles across 9 brands, including Roku, Gordons, Hendricks and Bombay, priced from $55 to $155 AUD.",
+      "Gin is a spirit flavoured mainly with juniper berries alongside other botanicals such as coriander, citrus peel and angelica. Doctors of Whisky lists 16 gin bottles across 10 brands, including Roku, Beefeater, Gordons and Hendricks, priced from $55 to $155 AUD.",
       "Serve gin with tonic and a citrus twist, or in a martini, Negroni or Gimlet.",
       "To buy gin online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ],
@@ -2545,7 +2545,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "non-alcoholic-beer",
     "name": "Non-Alcoholic Beer",
     "category": "beer-premix-wine",
-    "description": "Zero Beer: 3 Non-Alcoholic Beer bottles from Heineken and Clausthaler, $25 to $45 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Zero Beer: 4 Non-Alcoholic Beer bottles from Heineken, Clausthaler and Guinness, $16.99 to $45 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/non-alcoholic-beer/non-alcoholic-beer--tds-clausthaler-original-500ml.jpg",
     "primaryKeyword": "zero beer",
     "secondaryKeywords": [
@@ -2568,7 +2568,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "faqs": [
       {
         "question": "How much does non-alcoholic beer cost in Australia?",
-        "answer": "Non-Alcoholic Beer at Doctors of Whisky ranges from $25 AUD (Heineken Zero Stubs Non-Alcoholic Beer) to $45 AUD (Clausthaler Original 500ml). Paying with Bitcoin or USDT takes 12% off, and orders of $500 AUD or more ship free."
+        "answer": "Non-Alcoholic Beer at Doctors of Whisky ranges from $16.99 AUD (Guinness 0.0 Cans) to $45 AUD (Clausthaler Original 500ml). Paying with Bitcoin or USDT takes 12% off, and orders of $500 AUD or more ship free."
       },
       {
         "question": "Where can I buy non-alcoholic beer online in Australia?",
@@ -2576,7 +2576,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       },
       {
         "question": "Which non-alcoholic beer brands do you sell?",
-        "answer": "Our non-alcoholic beer range includes Heineken (2) and Clausthaler (1). Open any brand or bottle for size, strength and price."
+        "answer": "Our non-alcoholic beer range includes Heineken (2), Clausthaler (1) and Guinness (1). Open any brand or bottle for size, strength and price."
       },
       {
         "question": "What is non-alcoholic beer?",
@@ -2592,7 +2592,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Non-alcoholic beer is brewed like regular beer but has the alcohol removed or limited, typically to 0.5% ABV or less. Doctors of Whisky lists 3 non-alcoholic beer bottles across 2 brands, including Heineken and Clausthaler, priced from $25 to $45 AUD.",
+      "Non-alcoholic beer is brewed like regular beer but has the alcohol removed or limited, typically to 0.5% ABV or less. Doctors of Whisky lists 4 non-alcoholic beer bottles across 3 brands, including Heineken, Clausthaler and Guinness, priced from $16.99 to $45 AUD.",
       "Serve non-alcoholic beer well chilled in a beer glass.",
       "To buy non-alcoholic beer online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ],
@@ -2623,7 +2623,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "ginger-beer",
     "name": "Ginger Beer",
     "category": "beer-premix-wine",
-    "description": "Buy Ginger Beer: 1 Ginger Beer bottle, $96.99 AUD. Insured delivery Australia-wide, 18+ only. Pay by PayID, bank transfer or crypto.",
+    "description": "Buy Ginger Beer: 2 Ginger Beer bottles from Ginger Beer and Matso's, $31.99 to $96.99 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/ginger-beer/ginger-beer--tds-ginger-kid-ginger-beer.jpg",
     "primaryKeyword": "buy ginger beer",
     "secondaryKeywords": [
@@ -2646,15 +2646,15 @@ export const SUBCATEGORIES: Subcategory[] = [
     "faqs": [
       {
         "question": "How much does ginger beer cost in Australia?",
-        "answer": "Ginger Beer at Doctors of Whisky ranges from $96.99 AUD (Ginger Kid Ginger Beer) to $96.99 AUD (Ginger Kid Ginger Beer). Paying with Bitcoin or USDT takes 12% off, and orders of $500 AUD or more ship free."
+        "answer": "Ginger Beer at Doctors of Whisky ranges from $31.99 AUD (Matso's Broome Brewery Ginger Beer Bottles) to $96.99 AUD (Ginger Kid Ginger Beer). Paying with Bitcoin or USDT takes 12% off, and orders of $500 AUD or more ship free."
       },
       {
         "question": "Where can I buy ginger beer online in Australia?",
         "answer": "Order ginger beer from Doctors of Whisky, a Sydney-based bottle shop that delivers across Australia. Add bottles to your cart, choose PayID, bank transfer, Bitcoin or USDT, and an adult (18+) signs for delivery. The minimum order is $250 AUD."
       },
       {
-        "question": "Which ginger beer bottles do you stock?",
-        "answer": "Our ginger beer range includes Ginger Beer (1). Open any brand or bottle for size, strength and price."
+        "question": "Which ginger beer brands do you sell?",
+        "answer": "Our ginger beer range includes Ginger Beer (1) and Matso's (1). Open any brand or bottle for size, strength and price."
       },
       {
         "question": "What is ginger beer?",
@@ -2670,7 +2670,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Ginger beer is a ginger-flavoured drink, either non-alcoholic or brewed alcoholic, and a classic mixer for the Dark and Stormy and Moscow Mule. Doctors of Whisky lists 1 ginger beer bottle across 1 brand, including Ginger Beer, priced from $96.99 to $96.99 AUD.",
+      "Ginger beer is a ginger-flavoured drink, either non-alcoholic or brewed alcoholic, and a classic mixer for the Dark and Stormy and Moscow Mule. Doctors of Whisky lists 2 ginger beer bottles across 2 brands, including Ginger Beer and Matso's, priced from $31.99 to $96.99 AUD.",
       "Serve ginger beer over ice with lime, or mix it with rum or vodka.",
       "To buy ginger beer online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ],
@@ -2701,7 +2701,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "red-wine",
     "name": "Red Wine",
     "category": "beer-premix-wine",
-    "description": "Buy Red Wine: 10 Red Wine bottles from Penfolds, Stefani and Alexander, $17.99 to $950 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Buy Red Wine: 11 Red Wine bottles from Penfolds, Stefani and Alexander, $17.99 to $950 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/red-wine/red-wine--stefaniestateshirazcopy.jpg",
     "primaryKeyword": "buy red wine",
     "secondaryKeywords": [
@@ -2748,7 +2748,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Red wine is made from dark-skinned grapes fermented with their skins; Australian favourites include Shiraz, Cabernet Sauvignon and Pinot Noir. Doctors of Whisky lists 10 red wine bottles across 10 brands, including Penfolds, Stefani, Alexander and Alexanderhill, priced from $17.99 to $950 AUD.",
+      "Red wine is made from dark-skinned grapes fermented with their skins; Australian favourites include Shiraz, Cabernet Sauvignon and Pinot Noir. Doctors of Whisky lists 11 red wine bottles across 11 brands, including Penfolds, Stefani, Alexander and Alexanderhill, priced from $17.99 to $950 AUD.",
       "Serve red wine at cool room temperature, around 16 to 18 degrees Celsius, and open fuller reds an hour before drinking.",
       "To buy red wine online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ],
@@ -3251,7 +3251,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "cider",
     "name": "Cider",
     "category": "beer-premix-wine",
-    "description": "Mercury Hard Cider: 6 Cider bottles from Little, Mercury and Somersby, $20.99 to $50 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Mercury Hard Cider: 8 Cider bottles from Little, Rekorderlig and Mercury, $10.99 to $50 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/cider/cider--tds-little-fat-lamb-creaming-soda.jpg",
     "primaryKeyword": "mercury hard cider",
     "secondaryKeywords": [
@@ -3274,7 +3274,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "faqs": [
       {
         "question": "How much does cider cost in Australia?",
-        "answer": "Cider at Doctors of Whisky ranges from $20.99 AUD (Somersby Apple Cider Bottles) to $50 AUD (Little Fat Lamb Strawberry Lime Cider). Paying with Bitcoin or USDT takes 12% off, and orders of $500 AUD or more ship free."
+        "answer": "Cider at Doctors of Whisky ranges from $10.99 AUD (Rekorderlig Wild Berries Cider) to $50 AUD (Little Fat Lamb Strawberry Lime Cider). Paying with Bitcoin or USDT takes 12% off, and orders of $500 AUD or more ship free."
       },
       {
         "question": "Where can I buy cider online in Australia?",
@@ -3282,7 +3282,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       },
       {
         "question": "Which cider brands do you sell?",
-        "answer": "Our cider range includes Little (3), Mercury (1), Somersby (1) and Strongbow (1). Open any brand or bottle for size, strength and price."
+        "answer": "Our cider range includes Little (3), Rekorderlig (2), Mercury (1), Somersby (1) and Strongbow (1). Open any brand or bottle for size, strength and price."
       },
       {
         "question": "What is cider?",
@@ -3298,7 +3298,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Cider is a fermented apple (or pear) drink that ranges from dry to sweet, and is popular across Australia. Doctors of Whisky lists 6 cider bottles across 4 brands, including Little, Mercury, Somersby and Strongbow, priced from $20.99 to $50 AUD.",
+      "Cider is a fermented apple (or pear) drink that ranges from dry to sweet, and is popular across Australia. Doctors of Whisky lists 8 cider bottles across 5 brands, including Little, Rekorderlig, Mercury and Somersby, priced from $10.99 to $50 AUD.",
       "Serve cider cold over ice, or straight from the fridge in a tall glass.",
       "To buy cider online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ],
@@ -3645,7 +3645,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "champagne",
     "name": "Champagne",
     "category": "beer-premix-wine",
-    "description": "Champagne Sale: 23 Champagne bottles from Laurent-Perrier, Pol Roger and Taittinger, $70.99 to $289.99 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Champagne Sale: 24 Champagne bottles from Laurent-Perrier, Pol Roger and Taittinger, $70.99 to $289.99 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/champagne/laurent-perrier-la-cuvee-brut-rose-champagne-nv-magnum.jpg",
     "primaryKeyword": "champagne sale",
     "secondaryKeywords": [
@@ -3718,7 +3718,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Champagne is sparkling wine from the Champagne region of France, made by the traditional method with a second fermentation in the bottle. Doctors of Whisky lists 23 champagne bottles across 10 brands, including Laurent-Perrier, Pol Roger, Taittinger and Moet & Chandon, priced from $70.99 to $289.99 AUD.",
+      "Champagne is sparkling wine from the Champagne region of France, made by the traditional method with a second fermentation in the bottle. Doctors of Whisky lists 24 champagne bottles across 11 brands, including Laurent-Perrier, Pol Roger, Taittinger and Moet & Chandon, priced from $70.99 to $289.99 AUD.",
       "Serve Champagne well chilled in a tulip or flute glass.",
       "To buy champagne online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ]
@@ -3727,7 +3727,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "liqueur",
     "name": "Liqueurs",
     "category": "spirit",
-    "description": "Kahlua Liqueur Price: 13 Liqueurs bottles from Wet Pussy, Licor 43 and Jagermeister, $20.99 to $96.99 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Kahlua Liqueur Price: 17 Liqueurs bottles from Wet Pussy, Licor 43 and Jagermeister, $20.99 to $96.99 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/liqueur/licor-43-spanish-liqueur.jpg",
     "primaryKeyword": "kahlua liqueur price",
     "secondaryKeywords": [
@@ -3796,7 +3796,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Liqueurs are sweetened spirits flavoured with fruit, herbs, spices, cream or other ingredients. Doctors of Whisky lists 13 liqueurs bottles across 8 brands, including Wet Pussy, Licor 43, Jagermeister and Southern Comfort, priced from $20.99 to $96.99 AUD.",
+      "Liqueurs are sweetened spirits flavoured with fruit, herbs, spices, cream or other ingredients. Doctors of Whisky lists 17 liqueurs bottles across 12 brands, including Wet Pussy, Licor 43, Jagermeister and Southern Comfort, priced from $20.99 to $96.99 AUD.",
       "Serve liqueurs neat, over ice, in coffee or as a cocktail ingredient.",
       "To buy liqueurs online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ]
@@ -3883,7 +3883,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "prosecco",
     "name": "Prosecco",
     "category": "beer-premix-wine",
-    "description": "Buy Prosecco: 3 Prosecco bottles from Nua, De Bortoli and Brown Brothers, $10.99 to $16.99 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Buy Prosecco: 5 Prosecco bottles from Nua, De Bortoli and Brown Brothers, $10.99 to $16.99 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/prosecco/brown-brothers-king-valley-prosecco-nv.jpg",
     "primaryKeyword": "buy prosecco",
     "secondaryKeywords": [
@@ -3936,7 +3936,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       },
       {
         "question": "Which prosecco brands do you sell?",
-        "answer": "Our prosecco range includes Nua (1), De Bortoli (1) and Brown Brothers (1). Open any brand or bottle for size, strength and price."
+        "answer": "Our prosecco range includes Nua (1), De Bortoli (1), Brown Brothers (1), Tempus Two (1) and Tread Softly (1). Open any brand or bottle for size, strength and price."
       },
       {
         "question": "What is prosecco?",
@@ -3952,7 +3952,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Prosecco is an Italian sparkling wine from north-eastern Italy, made mainly from Glera grapes. Doctors of Whisky lists 3 prosecco bottles across 3 brands, including Nua, De Bortoli and Brown Brothers, priced from $10.99 to $16.99 AUD.",
+      "Prosecco is an Italian sparkling wine from north-eastern Italy, made mainly from Glera grapes. Doctors of Whisky lists 5 prosecco bottles across 5 brands, including Nua, De Bortoli, Brown Brothers and Tempus Two, priced from $10.99 to $16.99 AUD.",
       "Serve prosecco well chilled, on its own or in a spritz or Bellini.",
       "To buy prosecco online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ]
@@ -4039,7 +4039,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "sauvignon-blanc",
     "name": "Sauvignon Blanc",
     "category": "beer-premix-wine",
-    "description": "Sauvignon White Wine: 5 Sauvignon Blanc bottles from Gentleman's Duel and Taylor Ferguson & Co, $9.99 to $14.99 AUD. Insured delivery, 18+.",
+    "description": "Sauvignon White Wine: 6 Sauvignon Blanc bottles from Gentleman's Duel and Taylor Ferguson & Co, $9.99 to $18.99 AUD. Insured delivery, 18+.",
     "heroImage": "/images/products/sauvignon-blanc/vine-hill-mclaren-vale-sauvignon-blanc-2021.jpg",
     "primaryKeyword": "sauvignon white wine",
     "secondaryKeywords": [
@@ -4084,7 +4084,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "faqs": [
       {
         "question": "How much does sauvignon blanc cost in Australia?",
-        "answer": "Sauvignon Blanc at Doctors of Whisky ranges from $9.99 AUD (Gentleman's Duel South Australian Sauvignon Blanc) to $14.99 AUD (Vine Hill McLaren Vale Sauvignon Blanc 2021). Paying with Bitcoin or USDT takes 12% off, and orders of $500 AUD or more ship free."
+        "answer": "Sauvignon Blanc at Doctors of Whisky ranges from $9.99 AUD (Gentleman's Duel South Australian Sauvignon Blanc) to $18.99 AUD (Giesen Estate Sauvignon Blanc). Paying with Bitcoin or USDT takes 12% off, and orders of $500 AUD or more ship free."
       },
       {
         "question": "Where can I buy sauvignon blanc online in Australia?",
@@ -4092,7 +4092,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       },
       {
         "question": "Which sauvignon blanc brands do you sell?",
-        "answer": "Our sauvignon blanc range includes Gentleman's Duel (1), Taylor Ferguson & Co (1), Charlotte’s Inlet (1), Rosetta Estate (1) and Vine Hill (1). Open any brand or bottle for size, strength and price."
+        "answer": "Our sauvignon blanc range includes Gentleman's Duel (1), Taylor Ferguson & Co (1), Charlotte’s Inlet (1), Rosetta Estate (1), Vine Hill (1) and Giesen (1). Open any brand or bottle for size, strength and price."
       },
       {
         "question": "What is sauvignon blanc?",
@@ -4108,7 +4108,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Sauvignon blanc is a white wine grape known for fresh, zesty, herbaceous wines. Doctors of Whisky lists 5 sauvignon blanc bottles across 5 brands, including Gentleman's Duel, Taylor Ferguson & Co, Charlotte’s Inlet and Rosetta Estate, priced from $9.99 to $14.99 AUD.",
+      "Sauvignon blanc is a white wine grape known for fresh, zesty, herbaceous wines. Doctors of Whisky lists 6 sauvignon blanc bottles across 6 brands, including Gentleman's Duel, Taylor Ferguson & Co, Charlotte’s Inlet and Rosetta Estate, priced from $9.99 to $18.99 AUD.",
       "Serve sauvignon blanc well chilled with seafood, salads and goat cheese.",
       "To buy sauvignon blanc online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ]
@@ -4117,7 +4117,7 @@ export const SUBCATEGORIES: Subcategory[] = [
     "slug": "pink-gin",
     "name": "Pink Gin",
     "category": "spirit",
-    "description": "Buy Pink Gin online in Australia: 1 bottle from Elsker, $84.99 AUD. Insured delivery Australia-wide, 18+ only.",
+    "description": "Buy Pink Gin online in Australia: 2 bottles from Elsker and Beefeater, $69.99 to $84.99 AUD. Insured delivery Australia-wide, 18+ only.",
     "heroImage": "/images/products/pink-gin/elsker-dry-pink-gin.jpg",
     "primaryKeyword": "pink gin",
     "secondaryKeywords": [
@@ -4162,15 +4162,15 @@ export const SUBCATEGORIES: Subcategory[] = [
     "faqs": [
       {
         "question": "How much does pink gin cost in Australia?",
-        "answer": "Pink Gin at Doctors of Whisky ranges from $84.99 AUD (Elsker Dry Pink Gin) to $84.99 AUD (Elsker Dry Pink Gin). Paying with Bitcoin or USDT takes 12% off, and orders of $500 AUD or more ship free."
+        "answer": "Pink Gin at Doctors of Whisky ranges from $69.99 AUD (Beefeater Pink Gin) to $84.99 AUD (Elsker Dry Pink Gin). Paying with Bitcoin or USDT takes 12% off, and orders of $500 AUD or more ship free."
       },
       {
         "question": "Where can I buy pink gin online in Australia?",
         "answer": "Order pink gin from Doctors of Whisky, a Sydney-based bottle shop that delivers across Australia. Add bottles to your cart, choose PayID, bank transfer, Bitcoin or USDT, and an adult (18+) signs for delivery. The minimum order is $250 AUD."
       },
       {
-        "question": "Which pink gin bottles do you stock?",
-        "answer": "Our pink gin range includes Elsker (1). Open any brand or bottle for size, strength and price."
+        "question": "Which pink gin brands do you sell?",
+        "answer": "Our pink gin range includes Elsker (1) and Beefeater (1). Open any brand or bottle for size, strength and price."
       },
       {
         "question": "What is pink gin?",
@@ -4186,7 +4186,7 @@ export const SUBCATEGORIES: Subcategory[] = [
       }
     ],
     "longDescription": [
-      "Pink gin is gin flavoured or coloured with red fruit or botanicals. Doctors of Whisky lists 1 pink gin bottle across 1 brand, including Elsker, priced from $84.99 to $84.99 AUD.",
+      "Pink gin is gin flavoured or coloured with red fruit or botanicals. Doctors of Whisky lists 2 pink gin bottles across 2 brands, including Elsker and Beefeater, priced from $69.99 to $84.99 AUD.",
       "Serve pink gin chilled, with tonic or lemonade and plenty of ice.",
       "To buy pink gin online in Australia, choose a bottle above and add it to your cart. Orders of $500 AUD or more ship free by express courier, while smaller orders pay a flat $75 AUD fee, with a $250 AUD minimum order. Every delivery is insured, needs an adult (18+) signature, and can be paid by PayID, bank transfer, Bitcoin or USDT with 12% off for crypto."
     ]
