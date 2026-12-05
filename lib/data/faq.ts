@@ -32,7 +32,7 @@ export const HOMEPAGE_FAQS: FaqItem[] = [
   },
   {
     question: 'What are the minimum order and free shipping thresholds?',
-    answer: 'To ensure white-glove packaging and dedicated insured courier handling for every parcel, Doctors of Whisky operates with a minimum order value of $250 AUD. All orders of $500 AUD and above receive complimentary Australia-wide Express courier shipping. For orders between $250 and $499 AUD, a flat shipping fee of $75 AUD applies.'
+    answer: 'To ensure white-glove packaging and dedicated insured courier handling for every parcel, Doctors of Whisky operates with a minimum order value of $100 AUD. All orders of $250 AUD and above receive complimentary Australia-wide Express courier shipping. For orders between $100 and $249 AUD, a flat shipping fee of $20 AUD applies.'
   }
 ];
 

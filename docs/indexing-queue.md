@@ -126,3 +126,6 @@ Next GSC top-5 when quota allows: /brands/beefeater/, /brands/fortaleza/, /shop/
 
 ## 2026-11-29
 GSC requests done by the owner in the morning; next session 2026-11-30 (top-5 from the lists above).
+
+## 2026-12-05 audit
+Next GSC requests (Discovered - not indexed): /brands/casamigos/, /brands/kraken/, /shop/spirit/collection/mezcal/, /shop/whisky/collection/japanese-whisky/, /shop/spirit/collection/grey-goose/. Report: docs/seo-audit-2026-12-05.html

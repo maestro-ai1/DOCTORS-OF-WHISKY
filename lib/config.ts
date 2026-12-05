@@ -30,9 +30,9 @@ export const CONTACT = {
 };
 
 export const SHOP_RULES = {
-  minOrder: 250, // $250 AUD minimum order
-  freeShippingThreshold: 500, // $500 AUD free express courier
-  shippingFee: 75, // $75 AUD flat fee under $500
+  minOrder: 100, // $100 AUD minimum order
+  freeShippingThreshold: 250, // $250 AUD free express courier
+  shippingFee: 20, // $20 AUD flat fee under $250
   cryptoDiscountPercent: 12, // 12% auto discount on Crypto
 };
 
