@@ -230,7 +230,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                     <span>{faq.question}</span>
                     <ChevronRight className="w-4 h-4 shrink-0 text-neutral-400 group-open:rotate-90 transition-transform" />
                   </summary>
-                  <p className="mt-3 text-xs sm:text-sm text-neutral-300 leading-relaxed font-light">{faq.answer}</p>
+                  <p className="mt-3 text-xs sm:text-sm text-neutral-300 leading-relaxed font-light"><RichText text={faq.answer} /></p>
                 </details>
               ))}
             </div>

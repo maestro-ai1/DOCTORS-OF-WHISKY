@@ -3,5 +3,20 @@
  ["jameson-whiskey-price-guide","jameson whiskey price","jameson|caskmates",""],
  ["baileys-whiskey-price-guide","baileys whiskey price","bail(e)?ys|irish cream",""],
  ["vodka-on-sale-australia","vodka on sale","vodka","absolut vodka flavou"],
- ["gin-on-sale-australia","gin on sale","(^| )gins?( |$)","ginger|made from"]
+ ["gin-on-sale-australia","gin on sale","(^| )gins?( |$)","ginger|made from"],
+ ["tequila-on-sale-australia","tequila on sale","tequila","margarita"],
+ ["bourbon-on-sale-australia","bourbon on sale","bourbon",""],
+ ["kahlua-drink-price-guide","kahlua drink price","kahlua|coffee liqueur",""],
+ ["chivas-whisky-price-guide","chivas whisky price","chivas",""],
+ ["laphroaig-whisky-price-guide","laphroaig whisky price","laphroaig",""],
+ ["cointreau-liqueur-price-guide","cointreau liqueur price","cointreau|orange liqueur|triple sec","cocktail"],
+ ["cheap-scotch-whisky-australia","cheap scotch whisky","scotch","japan|chivas|laphroaig"],
+ ["best-american-whiskey-australia","best american whiskey","american whisk|rye whisk|tennessee|corn whisk|jack daniel|wild turkey",""],
+ ["good-irish-whiskey-guide","good irish whiskey","irish whisk|bushmills|redbreast|tullamore|teeling","jameson"],
+ ["top-rated-japanese-whisky-guide","top rated japanese whisky","japanese whisk|nikka|hibiki|yamazaki|hakushu",""],
+ ["cheap-cognac-australia","cheap cognac","cognac|brandy|armagnac|calvados",""],
+ ["good-australian-sparkling-wine","good australian sparkling wine","sparkling|chandon",""],
+ ["cheap-bubbly-guide","cheap bubbly","bubbly|prosecco",""],
+ ["good-white-wine-guide","good white wine","white wine|sauvignon blanc|sauv blanc|pinot gri|chardonnay|riesling",""],
+ ["best-white-rum-for-cocktails","best white rum","white rum|bacardi|light rum",""]
 ]

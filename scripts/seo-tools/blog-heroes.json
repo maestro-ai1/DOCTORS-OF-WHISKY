@@ -1,7 +1,126 @@
 {
- "whiskey-on-sale-australia": ["jim-beam-white-label-kentucky-bourbon-whiskey","ballantine-s-finest-blended-scotch-whisky","monkey-shoulder-batch-27-blended-malt-scotch-whisky","jameson-irish-whiskey","the-glenlivet-12-year-old"],
- "jameson-whiskey-price-guide": ["jameson-irish-whiskey","jameson-caskmates-ipa-edition","jameson-black-barrel","jameson-single-pot-still-whiskey","jameson-18-year-old-irish-whiskey"],
- "baileys-whiskey-price-guide": ["baileys-700-baileys-irish-cream","baileys-1l-baileys-irish-cream","baileys-apple-pie-baileys-irish-cream","baileys-cinnamon-scroll-baileys-irish-cream"],
- "vodka-on-sale-australia": ["absolut-swedish-vodka","russian-standard-vodka","russian-standard-gold-russian-vodka","grey-goose-essences-watermelon-basil-french-vodka"],
- "gin-on-sale-australia": ["gordons-gin","beefeater-london-dry-gin","bombay-sapphire-gin","roku-gin","beefeater-pink-gin"]
+ "whiskey-on-sale-australia": [
+  "jim-beam-white-label-kentucky-bourbon-whiskey",
+  "ballantine-s-finest-blended-scotch-whisky",
+  "monkey-shoulder-batch-27-blended-malt-scotch-whisky",
+  "jameson-irish-whiskey",
+  "the-glenlivet-12-year-old"
+ ],
+ "jameson-whiskey-price-guide": [
+  "jameson-irish-whiskey",
+  "jameson-caskmates-ipa-edition",
+  "jameson-black-barrel",
+  "jameson-single-pot-still-whiskey",
+  "jameson-18-year-old-irish-whiskey"
+ ],
+ "baileys-whiskey-price-guide": [
+  "baileys-700-baileys-irish-cream",
+  "baileys-1l-baileys-irish-cream",
+  "baileys-apple-pie-baileys-irish-cream",
+  "baileys-cinnamon-scroll-baileys-irish-cream"
+ ],
+ "vodka-on-sale-australia": [
+  "absolut-swedish-vodka",
+  "russian-standard-vodka",
+  "russian-standard-gold-russian-vodka",
+  "grey-goose-essences-watermelon-basil-french-vodka"
+ ],
+ "gin-on-sale-australia": [
+  "gordons-gin",
+  "beefeater-london-dry-gin",
+  "bombay-sapphire-gin",
+  "roku-gin",
+  "beefeater-pink-gin"
+ ],
+ "tequila-on-sale-australia": [
+  "jose-cuervo-gold-gold-tequila",
+  "espolon-blanco",
+  "casamigos-tequila-blanco-tequila",
+  "don-julio-reposado-don-julio",
+  "tequila-fortaleza-blanco"
+ ],
+ "bourbon-on-sale-australia": [
+  "jim-beam-white-label-kentucky-bourbon-whiskey",
+  "wild-turkey-kentucky-spirit-1l-bourbon-whiskey",
+  "woodford-reserve-double-oaked-kentucky-straight-bourbon-whiskey",
+  "four-roses-single-barrel-bourbon-whiskey",
+  "eagle-rare-bourbon-whiskey"
+ ],
+ "kahlua-drink-price-guide": [
+  "kahlua-coffee-liqueur-1l",
+  "kahlua-liqueur",
+  "kahlua-16abv-coffee-liqueur"
+ ],
+ "chivas-whisky-price-guide": [
+  "chivas-regal-12-year-old-signature-blend-blended-scotch-whisky",
+  "chivas-regal-18-year-old-gold-signature-scotch-whisky",
+  "chivas-regal-18-year-old-pauillac-cask-finish-blended-scotch-whisky"
+ ],
+ "laphroaig-whisky-price-guide": [
+  "laphroaig-oak-select-scotch-whisky",
+  "laphroaig-10-sherry-oak-scotch-whisky",
+  "laphroaig-lore-scotch-whisky",
+  "laphroaig-px-cask-1l-scotch-whisky"
+ ],
+ "cointreau-liqueur-price-guide": [
+  "cointreau-orange-liqueur",
+  "cointreau-triple-sec-liqueur-1l",
+  "cointreau-pourer-orange-liqueur"
+ ],
+ "cheap-scotch-whisky-australia": [
+  "ballantine-s-finest-blended-scotch-whisky",
+  "dimple-12-year-old-fine-blended-scotch-whisky",
+  "monkey-shoulder-batch-27-blended-malt-scotch-whisky",
+  "the-glenlivet-founder-s-reserve"
+ ],
+ "best-american-whiskey-australia": [
+  "jim-beam-white-label-kentucky-bourbon-whiskey",
+  "woodford-reserve-double-oaked-kentucky-straight-bourbon-whiskey",
+  "four-roses-single-barrel-bourbon-whiskey",
+  "eagle-rare-bourbon-whiskey",
+  "mellow-corn-bourbon-bourbon-whiskey"
+ ],
+ "good-irish-whiskey-guide": [
+  "bushmills-original-blended-irish-whiskey",
+  "jameson-irish-whiskey",
+  "redbreast-12-year-old-single-pot-still-irish-whiskey",
+  "bushmills-14-year-old-malaga-cask-finish-single-malt-irish-whiskey"
+ ],
+ "top-rated-japanese-whisky-guide": [
+  "nikka-miyagikyo-japanese-whisky",
+  "nikka-yoichi-japanese-whisky",
+  "hibiki-harmony-suntory-japanese-blended-whisky",
+  "nikka-coffey-malt-japanese-whisky"
+ ],
+ "cheap-cognac-australia": [
+  "naud-vs-cognac-brandy",
+  "hennessy-vs-cognac",
+  "janneau-12-year-old-grand-armagnac",
+  "courvoisier-vs-cognac"
+ ],
+ "good-australian-sparkling-wine": [
+  "brown-brothers-king-valley-prosecco-nv",
+  "de-bortoli-king-valley-prosecco",
+  "chandon-rose-nv",
+  "mumm-tasmania-brut-prestige-nv"
+ ],
+ "cheap-bubbly-guide": [
+  "nua-nv-prosecco",
+  "tempus-two-varietal-prosecco",
+  "tread-softly-prosecco",
+  "brown-brothers-king-valley-prosecco-nv"
+ ],
+ "good-white-wine-guide": [
+  "gentleman-s-duel-south-australian-sauvignon-blanc",
+  "charlotte-s-inlet-adelaide-hills-sauvignon-blanc",
+  "giesen-estate-sauvignon-blanc",
+  "three-trails-south-eastern-australian-pinot-grigio",
+  "farmer-and-the-scientist-heathcote-pinot-grigio-2021"
+ ],
+ "best-white-rum-for-cocktails": [
+  "bacardi-carta-blanca-white-rum",
+  "captain-morgan-white-rum",
+  "saint-james-brut-de-colonne-white-rum",
+  "probitas-white-rum"
+ ]
 }
