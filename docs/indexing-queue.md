@@ -129,3 +129,10 @@ GSC requests done by the owner in the morning; next session 2026-11-30 (top-5 fr
 
 ## 2026-12-05 audit
 Next GSC requests (Discovered - not indexed): /brands/casamigos/, /brands/kraken/, /shop/spirit/collection/mezcal/, /shop/whisky/collection/japanese-whisky/, /shop/spirit/collection/grey-goose/. Report: docs/seo-audit-2026-12-05.html
+
+## New buyer blog posts (5 Dec 2026), request after the five links above, about 5 a day
+https://doctorsofwhisky.com.au/blog/whiskey-on-sale-australia/
+https://doctorsofwhisky.com.au/blog/jameson-whiskey-price-guide/
+https://doctorsofwhisky.com.au/blog/baileys-whiskey-price-guide/
+https://doctorsofwhisky.com.au/blog/kahlua-drink-price-guide/
+https://doctorsofwhisky.com.au/blog/vodka-on-sale-australia/
