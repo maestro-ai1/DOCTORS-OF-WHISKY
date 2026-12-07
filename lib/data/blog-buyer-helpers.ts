@@ -30,3 +30,12 @@ export const FEE = money(SHOP_RULES.shippingFee);
 
 export const HEALTH = { text: 'Australian Department of Health: alcohol', url: 'https://www.health.gov.au/topics/alcohol' };
 export const wiki = (page: string, label: string) => ({ text: `Wikipedia: ${label}`, url: `https://en.wikipedia.org/wiki/${page}` });
+
+/** Name and link only: used where the catalogue's pack-size label is unreliable. */
+export const named = (slug: string) => {
+  const p = item(slug);
+  return `[${p.name}](/shop/${p.category}/${p.slug}/)`;
+};
+
+export const s = (heading: string, ...paragraphs: string[]) => ({ heading, paragraphs });
+export const qa = (question: string, answer: string) => ({ question, answer });

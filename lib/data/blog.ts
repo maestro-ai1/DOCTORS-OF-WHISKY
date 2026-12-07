@@ -10,6 +10,9 @@ import { NEW_GUIDES_5 } from '@/lib/data/blog-new-5';
 import { NEW_GUIDES_6 } from '@/lib/data/blog-new-6';
 import { NEW_GUIDES_7 } from '@/lib/data/blog-new-7';
 import { NEW_GUIDES_8 } from '@/lib/data/blog-new-8';
+import { NEW_GUIDES_9 } from '@/lib/data/blog-new-9';
+import { NEW_GUIDES_10 } from '@/lib/data/blog-new-10';
+import { NEW_GUIDES_11 } from '@/lib/data/blog-new-11';
 
 const BASE_POSTS: BlogPost[] = [
   {
@@ -1536,7 +1539,7 @@ function withExtras(post: BlogPost): BlogPost {
   return merged;
 }
 
-export const BLOG_POSTS: BlogPost[] = [...NEW_GUIDES_8, ...NEW_GUIDES_7, ...NEW_GUIDES_6, ...NEW_GUIDES_5, ...NEW_GUIDES_4, ...BASE_POSTS, ...NEW_GUIDES_1, ...NEW_GUIDES_2, ...NEW_GUIDES_3].map(withExtras);
+export const BLOG_POSTS: BlogPost[] = [...NEW_GUIDES_11, ...NEW_GUIDES_10, ...NEW_GUIDES_9, ...NEW_GUIDES_8, ...NEW_GUIDES_7, ...NEW_GUIDES_6, ...NEW_GUIDES_5, ...NEW_GUIDES_4, ...BASE_POSTS, ...NEW_GUIDES_1, ...NEW_GUIDES_2, ...NEW_GUIDES_3].map(withExtras);
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {
   return BLOG_POSTS.find((p) => p.slug === slug);

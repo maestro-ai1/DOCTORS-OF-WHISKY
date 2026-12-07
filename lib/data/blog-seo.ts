@@ -3050,5 +3050,353 @@ export const BLOG_SEO: Record<string, { primaryKeyword: string; secondaryKeyword
    "bacardi limon",
    "what is in bacardi"
   ]
+ },
+ "french-champagne-buying-guide": {
+  "primaryKeyword": "french champagne",
+  "secondaryKeywords": [
+   "mumm champagne winery",
+   "dom p champagne",
+   "lanson champagne",
+   "bollinger champagne",
+   "champagne moet et chandon imperial",
+   "bollinger champagne bollinger",
+   "champagne brands dom perignon",
+   "gh mumm champagne",
+   "pommery champagne",
+   "salmon champagne",
+   "and chandon champagne",
+   "champagner moet chandon",
+   "don perridon champagne",
+   "non alcoholic champagne",
+   "piper champagne price"
+  ],
+  "tags": [
+   "krug champagne price",
+   "champagne from champagne",
+   "veuve clicquot champagne brut yellow label",
+   "veuve clicquot yellow label brut champagne",
+   "zero alcohol champagne",
+   "lallier champagne",
+   "champagne lallier",
+   "kr ger champagne",
+   "don paragon champagne",
+   "pierre jouet champagne",
+   "chardonnay champagne",
+   "remy martin fine champagne cognac",
+   "non alcoholic sparkling champagne",
+   "champagne dom perignon"
+  ]
+ },
+ "small-booze-bottles-guide": {
+  "primaryKeyword": "small booze bottles",
+  "secondaryKeywords": [
+   "mini alcohol bottles",
+   "tiny liquor bottles",
+   "au miniature",
+   "whisky miniatures gift set",
+   "small bottles of bubbly",
+   "baileys miniature",
+   "small bottles of gin"
+  ],
+  "tags": []
+ },
+ "alcohol-gift-pack-guide": {
+  "primaryKeyword": "alcohol gift pack",
+  "secondaryKeywords": [
+   "alcohol gift boxes",
+   "alcohol gifts",
+   "alcohol gift delivery",
+   "alcohol gift delivery melbourne",
+   "send alcohol gift",
+   "aperol spritz gift pack",
+   "glenfiddich gift pack",
+   "johnnie walker gift set",
+   "great whiskey gifts",
+   "johnnie walker blue label gift set",
+   "red wine gift",
+   "red wine for gift",
+   "corporate wine gifts",
+   "whisky gifts australia",
+   "whisky gift sets"
+  ],
+  "tags": [
+   "gin gift sets",
+   "gin gift box",
+   "glenfiddich gift set",
+   "wines gifts",
+   "rum gift pack"
+  ]
+ },
+ "premium-tequila-guide": {
+  "primaryKeyword": "premium tequila",
+  "secondaryKeywords": [
+   "1800 coconut tequila",
+   "tequila rose",
+   "tequilla",
+   "altos tequila",
+   "jose tequila",
+   "tequila 1l",
+   "tequila 818",
+   "1880 tequila",
+   "don tequila",
+   "tequilas",
+   "tequila ocho",
+   "komos tequila",
+   "teramont tequila",
+   "g4 tequila",
+   "blue and white bottle of tequila"
+  ],
+  "tags": [
+   "tequila el espol n",
+   "glas azul tequila",
+   "sierra tequila silver",
+   "818 tequila blanco",
+   "tequila cost",
+   "tequila olmeca altos",
+   "ocho tequila",
+   "olmeca altos reposado tequila",
+   "espol n tequila",
+   "casa micos tequila",
+   "reposado tequila blue bottle",
+   "tequila 1 liter",
+   "rooster rojo tequila",
+   "tequila au",
+   "cheapest tequila",
+   "cheapest reposado tequila",
+   "maestro dobel tequila",
+   "tequila dobel",
+   "clase azul reposado tequila 750ml",
+   "tequila gold"
+  ]
+ },
+ "premium-scotch-guide": {
+  "primaryKeyword": "premium scotch",
+  "secondaryKeywords": [
+   "single highland malt scotch",
+   "yamazaki scotch",
+   "dimple scotch price",
+   "japanese scotch suntory",
+   "scotch scotch",
+   "scotch whisky brands",
+   "scotch whisky blended malt",
+   "single malt scotch whisky whiskey",
+   "whisky scotch single malt",
+   "grants scotch whiskey",
+   "premium blended scotch whisky",
+   "johnny walker scotch",
+   "scotch alcohol",
+   "scotch brands",
+   "red label scotch whisky"
+  ],
+  "tags": [
+   "grants scotch whisky",
+   "black douglas scotch whisky",
+   "black douglas scotch whiskey",
+   "johnnie walker black label scotch whisky 700ml",
+   "scotch whisky islay single malt",
+   "best scotch whisky australia",
+   "balvenie scotch",
+   "nice scotch whiskey",
+   "whisky scotch glenfiddich",
+   "talisker scotch",
+   "johnnie walker blue label blended scotch whisky 700ml",
+   "chivas regal scotch whisky",
+   "single malt scotch whisky islay",
+   "different scotch whiskeys",
+   "good scotch liquor",
+   "good drinking scotch",
+   "good scotch whiskey",
+   "scotch on special",
+   "singleton scotch",
+   "drinking single malt scotch"
+  ]
+ },
+ "alcohol-delivery-sydney-guide": {
+  "primaryKeyword": "alcohol delivery sydney",
+  "secondaryKeywords": [
+   "liquor delivery"
+  ],
+  "tags": []
+ },
+ "wine-delivery-melbourne-guide": {
+  "primaryKeyword": "wine delivery melbourne",
+  "secondaryKeywords": [
+   "wine delivery service"
+  ],
+  "tags": []
+ },
+ "non-alcoholic-drinks-guide": {
+  "primaryKeyword": "non alcoholic drinks",
+  "secondaryKeywords": [
+   "non alcoholic alcoholic drinks",
+   "na beer",
+   "low alcohol wine",
+   "lyre non alcoholic",
+   "lyres non alcoholic",
+   "naked life non alcoholic",
+   "edenvale non alcoholic",
+   "best non alcoholic wine australia",
+   "best alcohol free beer",
+   "non alcoholic drink",
+   "alcohol free spirits",
+   "alcohol free white wine",
+   "best zero alcohol wine",
+   "non alcoholic beer australia",
+   "best alcohol free red wine"
+  ],
+  "tags": [
+   "alcohol free guinness",
+   "best alcohol free beer australia",
+   "low carb low alcohol beer",
+   "best non alcoholic beverages",
+   "nice non alcoholic wine",
+   "zero alcohol beers",
+   "heaps normal non alcoholic beer",
+   "best non alcoholic red wine",
+   "non alcoholic guinness stout",
+   "alcohol free rum",
+   "non alcoholic guinness",
+   "non alcoholic rum",
+   "non alcoholic craft beer",
+   "non alcoholic spirit",
+   "non alcoholic rose",
+   "non alcoholic guinness beer",
+   "non alcoholic stout",
+   "beer zero alcohol",
+   "alcohol free scotch",
+   "alcohol free breweries"
+  ]
+ },
+ "port-and-tawny-guide": {
+  "primaryKeyword": "port and tawny",
+  "secondaryKeywords": [
+   "talisker port ruighe"
+  ],
+  "tags": []
+ },
+ "hard-seltzer-guide": {
+  "primaryKeyword": "hard seltzer",
+  "secondaryKeywords": [
+   "seltzer water soda",
+   "south ave seltzer",
+   "hard sparkling seltzer",
+   "smirnoff seltzers"
+  ],
+  "tags": []
+ },
+ "ready-to-drink-mixed-drinks-guide": {
+  "primaryKeyword": "ready to drink mixed drinks",
+  "secondaryKeywords": [
+   "rtd alcohol",
+   "smirnoff premix",
+   "divas vodka premix",
+   "aperol ready to drink",
+   "pre mix drinks",
+   "premix cocktails",
+   "margarita premix",
+   "pre mix alcoholic drinks",
+   "vodka premix drinks",
+   "premixed alcoholic beverages",
+   "pre mixed liquor drinks",
+   "premixed liquor drinks",
+   "vodka premixes",
+   "premix alcohol",
+   "alcoholic premixed drinks"
+  ],
+  "tags": [
+   "lemon vodka cans",
+   "best premix drinks",
+   "premix vodka drinks",
+   "premixed vodka",
+   "vodka pre mix",
+   "premix whiskey",
+   "premix cans",
+   "pre mixed alcoholic beverages",
+   "pre mixers",
+   "whiskey premix",
+   "vodka and soda premix",
+   "premixed vodka soda",
+   "ready to drink coctail",
+   "premixed alcoholic drinks",
+   "premixed cocktail",
+   "pre mix cocktails",
+   "premixed negroni"
+  ]
+ },
+ "chinese-distilled-spirit-baijiu-guide": {
+  "primaryKeyword": "chinese distilled spirit",
+  "secondaryKeywords": [
+   "maotai price",
+   "maotai spirit",
+   "moutai melbourne",
+   "chinese liquor"
+  ],
+  "tags": []
+ },
+ "italian-beer-guide": {
+  "primaryKeyword": "italian beer",
+  "secondaryKeywords": [
+   "birreria moretti",
+   "birra moretti",
+   "peroni nastro azzurro",
+   "moretti beer",
+   "peroni cans",
+   "peroni beer price",
+   "peroni red beer"
+  ],
+  "tags": []
+ },
+ "cocktail-mixers-guide": {
+  "primaryKeyword": "cocktail mixers",
+  "secondaryKeywords": [
+   "tonic water",
+   "angostura bitters",
+   "agave nectar agave syrup",
+   "club soda",
+   "tonic water tonic water",
+   "soda water carbonated water",
+   "fever tree tonic water",
+   "fever tree tonic",
+   "margarita mix",
+   "soda water",
+   "bitters",
+   "monin syrup",
+   "monin syrup company",
+   "syrup",
+   "grenadine syrup"
+  ],
+  "tags": [
+   "tonic water ai",
+   "coconut syrup",
+   "lychee syrup",
+   "monin syrups",
+   "orange bitters",
+   "indian tonic water",
+   "tonic water water",
+   "where to purchase grenadine",
+   "no sugar syrup",
+   "zero calorie syrup",
+   "sugar free syrup vanilla",
+   "sugarfree syrup",
+   "syrups for coffee sugar free",
+   "canada dry club soda",
+   "tonic water for gin and tonic",
+   "zero sugar maple syrup",
+   "angostura bitters aromatic",
+   "premium indian tonic",
+   "premium indian tonic water",
+   "bombay sapphire gin tonic"
+  ]
+ },
+ "japanese-drinks-guide": {
+  "primaryKeyword": "japanese drinks",
+  "secondaryKeywords": [
+   "toki suntory whisky",
+   "kirin drink",
+   "asahi japanese beer",
+   "japanese whiskey toki",
+   "kirin peach"
+  ],
+  "tags": []
  }
 };

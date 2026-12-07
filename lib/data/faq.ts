@@ -64,7 +64,7 @@ export const ALL_FAQS: FaqItem[] = [
   },
   {
     question: 'Do you deliver whisky to Melbourne, Brisbane, Perth and other cities?',
-    answer: 'Yes. We deliver to every Australian state and territory, including Sydney, Melbourne, Brisbane, Perth, Adelaide, Canberra, Hobart and Darwin. Delivery is insured, needs an adult signature, and orders of $500 AUD or more ship free by express courier.'
+    answer: 'Yes. We deliver to every Australian state and territory, including Sydney, Melbourne, Brisbane, Perth, Adelaide, Canberra, Hobart and Darwin. Delivery is insured, needs an adult signature, and orders of $250 AUD or more ship free by express courier.'
   },
   {
     question: 'What are the legal age verification requirements for Australian orders?',

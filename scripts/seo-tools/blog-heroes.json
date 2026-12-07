@@ -122,5 +122,93 @@
   "captain-morgan-white-rum",
   "saint-james-brut-de-colonne-white-rum",
   "probitas-white-rum"
+ ],
+ "french-champagne-buying-guide": [
+  "laurent-perrier-la-cuvee-brut-champagne-nv",
+  "veuve-clicquot-yellow-label-nv-champagne",
+  "taittinger-brut-reserve-champagne-nv",
+  "bollinger-special-cuvee-nv"
+ ],
+ "small-booze-bottles-guide": [
+  "johnnie-walker-black-50ml-scotch-whisky",
+  "grey-goose-50ml-grey-goose",
+  "jose-cuervo-gold-50ml-jose-cuervo",
+  "cointreau-50ml-orange-liqueur",
+  "johnnie-blue-200ml-scotch-whisky"
+ ],
+ "alcohol-gift-pack-guide": [
+  "laphroaig-10-glass-pack-scotch-whisky",
+  "villa-massa-spritz-glass-pack-limoncello",
+  "pol-roger-brut-reserve-nv-gift-box-375ml",
+  "cointreau-pourer-orange-liqueur"
+ ],
+ "premium-tequila-guide": [
+  "don-julio-blanco-don-julio",
+  "tequila-fortaleza-blanco",
+  "don-julio-reposado-don-julio",
+  "casamigos-anejo-tequila"
+ ],
+ "premium-scotch-guide": [
+  "glenmorangie-14-year-old-the-quinta-ruban-port-cask-single-malt-scotch-whisky",
+  "glenlivet-18-year-old-43-single-malt-scotch-whisky",
+  "chivas-regal-18-year-old-gold-signature-scotch-whisky",
+  "laphroaig-lore-scotch-whisky"
+ ],
+ "alcohol-delivery-sydney-guide": [
+  "brown-brothers-king-valley-prosecco-nv",
+  "pepperjack-shiraz-red-wine",
+  "absolut-swedish-vodka",
+  "bombay-sapphire-gin"
+ ],
+ "wine-delivery-melbourne-guide": [
+  "de-bortoli-king-valley-prosecco",
+  "giesen-estate-sauvignon-blanc",
+  "pepperjack-shiraz-red-wine",
+  "st-hugo-barossa-shiraz"
+ ],
+ "non-alcoholic-drinks-guide": [
+  "guinness-0-0-cans",
+  "heineken-zero-cans-330ml-non-alcoholic-beer",
+  "clausthaler-original-500ml",
+  "san-pel-plastic-1l-mixers-water-condiments"
+ ],
+ "port-and-tawny-guide": [
+  "penfolds-grandfather-port",
+  "penfolds-30yo-great-grandfather-port"
+ ],
+ "hard-seltzer-guide": [
+  "saint-d9-sparkling-lemon-zero-sugar",
+  "saint-d9-sparkling-peach-zero-sugar",
+  "d9-sparkling-grape-zero-sugar"
+ ],
+ "ready-to-drink-mixed-drinks-guide": [
+  "vodka-cruiser-sugar-free-mixed-berry-6-x-4-pack-bottles",
+  "smirnoff-ice-original-pre-mix-vodka-case-bottles",
+  "24-ice-margarita-vodka-premix",
+  "24-ice-mojito-vodka-premix"
+ ],
+ "chinese-distilled-spirit-baijiu-guide": [
+  "shui-jing-fang-red-fortune-baijiu",
+  "xijiu-jiocang-1998-baijiu",
+  "kweichow-moutai-flying-fairy-baijiu-53-percent",
+  "moutai-by-camus-baijiu"
+ ],
+ "italian-beer-guide": [
+  "peroni-nastro-6pack-lager",
+  "pilsner-urquell-imported-beer-case-cans",
+  "grolsch-premium-pilsner-imported-beer-case-cans",
+  "warsteiner-german-pilsner-imported-beer-case-bottles"
+ ],
+ "cocktail-mixers-guide": [
+  "san-pel-plastic-1l-mixers-water-condiments",
+  "cointreau-orange-liqueur",
+  "kahlua-coffee-liqueur-1l",
+  "amaro-averna"
+ ],
+ "japanese-drinks-guide": [
+  "kirin-ichiban-japanese-beer-case-4-x-6-bottles",
+  "roku-gin",
+  "nikka-miyagikyo-japanese-whisky",
+  "hibiki-harmony-suntory-japanese-blended-whisky"
  ]
 }
