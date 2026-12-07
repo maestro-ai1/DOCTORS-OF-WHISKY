@@ -136,3 +136,35 @@ https://doctorsofwhisky.com.au/blog/jameson-whiskey-price-guide/
 https://doctorsofwhisky.com.au/blog/baileys-whiskey-price-guide/
 https://doctorsofwhisky.com.au/blog/kahlua-drink-price-guide/
 https://doctorsofwhisky.com.au/blog/vodka-on-sale-australia/
+
+## 2026-12-07 gap batch (15 new posts)
+- IndexNow (api.indexnow.org and bing.com) accepted all 904 sitemap URLs with HTTP 200. This is a submission, not proof of indexing.
+- Google: Search Console was signed out in the built-in pane, so nothing was requested.
+- Semrush: session expired, nothing added to Position Tracking. Import list: docs/semrush-tracking-2026-12-07.csv
+
+**Google requests, about 5 a day, in this order** (the 5 money pages are carried over from 5 Dec; skip any already done)
+
+| # | URL | Primary keyword (intent, volume, KD) |
+|---|---|---|
+| 1 | https://doctorsofwhisky.com.au/brands/casamigos/ | money page |
+| 2 | https://doctorsofwhisky.com.au/brands/kraken/ | money page |
+| 3 | https://doctorsofwhisky.com.au/shop/spirit/collection/mezcal/ | money page |
+| 4 | https://doctorsofwhisky.com.au/shop/whisky/collection/japanese-whisky/ | money page |
+| 5 | https://doctorsofwhisky.com.au/shop/spirit/collection/grey-goose/ | money page |
+| 6 | https://doctorsofwhisky.com.au/blog/alcohol-gift-pack-guide/ | alcohol gift pack (T, 1900, KD 9) |
+| 7 | https://doctorsofwhisky.com.au/blog/hard-seltzer-guide/ | hard seltzer (I T, 1600, KD 26) |
+| 8 | https://doctorsofwhisky.com.au/blog/italian-beer-guide/ | italian beer (T, 1300, KD 24) |
+| 9 | https://doctorsofwhisky.com.au/blog/small-booze-bottles-guide/ | small booze bottles (C, 2400, KD 16) |
+| 10 | https://doctorsofwhisky.com.au/blog/premium-tequila-guide/ | premium tequila (C, 2400, KD 10) |
+| 11 | https://doctorsofwhisky.com.au/blog/non-alcoholic-drinks-guide/ | non alcoholic drinks (C, 2400, KD 21) |
+| 12 | https://doctorsofwhisky.com.au/blog/french-champagne-buying-guide/ | french champagne (C, 1900, KD 10) |
+| 13 | https://doctorsofwhisky.com.au/blog/alcohol-delivery-sydney-guide/ | alcohol delivery sydney (C, 1900, KD 27) |
+| 14 | https://doctorsofwhisky.com.au/blog/wine-delivery-melbourne-guide/ | wine delivery melbourne (C, 1900, KD 21) |
+| 15 | https://doctorsofwhisky.com.au/blog/chinese-distilled-spirit-baijiu-guide/ | chinese distilled spirit (C I, 1900, KD 23) |
+| 16 | https://doctorsofwhisky.com.au/blog/port-and-tawny-guide/ | port and tawny (C I, 1600, KD 15) |
+| 17 | https://doctorsofwhisky.com.au/blog/ready-to-drink-mixed-drinks-guide/ | ready to drink mixed drinks (C, 1600, KD 28) |
+| 18 | https://doctorsofwhisky.com.au/blog/premium-scotch-guide/ | premium scotch (C I, 1000, KD 12) |
+| 19 | https://doctorsofwhisky.com.au/blog/cocktail-mixers-guide/ | cocktail mixers (C, 1000, KD 16) |
+| 20 | https://doctorsofwhisky.com.au/blog/japanese-drinks-guide/ | japanese drinks (C I, 1000, KD 14) |
+
+After these: the 5 Dec buyer posts listed above.
