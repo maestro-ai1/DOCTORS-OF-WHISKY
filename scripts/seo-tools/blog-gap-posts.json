@@ -1,17 +1,62 @@
 [
- ["french-champagne-buying-guide","french champagne","champagne|champagner","delivery|sparkling wine"],
- ["small-booze-bottles-guide","small booze bottles","miniature|mini alcohol|small booze|tiny liquor|small bottles","beer"],
- ["alcohol-gift-pack-guide","alcohol gift pack","gift","miniature|cognac"],
- ["premium-tequila-guide","premium tequila","tequila|tequilla","margarita|sale"],
- ["premium-scotch-guide","premium scotch","(^| )scotch|highland malt","cheap|gift"],
- ["alcohol-delivery-sydney-guide","alcohol delivery sydney","alcohol delivery|liquor delivery|alcohol delivered|online liquor|online bottle","wine|beer|near me|perth|brisbane|gold coast|adelaide"],
- ["wine-delivery-melbourne-guide","wine delivery melbourne","wine delivery|wine online|buy wine","near me|perth|brisbane|gold coast|adelaide|hobart|sydney"],
- ["non-alcoholic-drinks-guide","non alcoholic drinks","non alcoholic|alcohol free|(^| )na beer|zero alcohol|low alcohol","champagne|gin|whisk"],
- ["port-and-tawny-guide","port and tawny","tawny|(^| )port( |$)","cask|whisk|adelaide|melbourne"],
- ["hard-seltzer-guide","hard seltzer","seltzer",""],
- ["ready-to-drink-mixed-drinks-guide","ready to drink mixed drinks","rtd|ready to drink|premix|pre mix|vodka cans",""],
- ["chinese-distilled-spirit-baijiu-guide","chinese distilled spirit","baijiu|chinese (distilled|liquor|wine|spirit|alcohol)|moutai|maotai",""],
- ["italian-beer-guide","italian beer","italian beer|peroni|moretti",""],
- ["cocktail-mixers-guide","cocktail mixers","mixer|tonic|soda water|club soda|bitters|syrup|grenadine|margarita mix","lemon lime"],
- ["japanese-drinks-guide","japanese drinks","japanese (drink|alcohol|beer|gin|liquor|spirit)|kirin|roku|toki",""]
+ [
+  "rekorderlig-hard-cider-guide",
+  "rekorderlig hard cider"
+ ],
+ [
+  "cabernet-merlot-guide",
+  "cabernet merlot"
+ ],
+ [
+  "tempus-two-prosecco-guide",
+  "tempus two prosecco"
+ ],
+ [
+  "san-pellegrino-sparkling-water-guide",
+  "san pellegrino sparkling water"
+ ],
+ [
+  "premium-red-wine-guide",
+  "premium red wine"
+ ],
+ [
+  "buy-beer-online-australia-guide",
+  "buy beer online australia"
+ ],
+ [
+  "beluga-vodka-guide",
+  "beluga vodka"
+ ],
+ [
+  "kraken-rum-drinks-guide",
+  "drink kraken rum"
+ ],
+ [
+  "stone-and-wood-pale-ale-guide",
+  "stone and wood pale ale"
+ ],
+ [
+  "best-single-malt-whisky-guide",
+  "best single malt whisky"
+ ],
+ [
+  "gordons-gin-1-litre-guide",
+  "gordons gin 1 litre"
+ ],
+ [
+  "best-brandy-guide",
+  "best brandy"
+ ],
+ [
+  "ginger-beer-specials-guide",
+  "ginger beer specials"
+ ],
+ [
+  "white-wine-australia-guide",
+  "white wine australia"
+ ],
+ [
+  "bourbon-whiskey-australia-guide",
+  "bourbon whiskey australia"
+ ]
 ]

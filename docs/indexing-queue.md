@@ -168,3 +168,20 @@ https://doctorsofwhisky.com.au/blog/vodka-on-sale-australia/
 | 20 | https://doctorsofwhisky.com.au/blog/japanese-drinks-guide/ | japanese drinks (C I, 1000, KD 14) |
 
 After these: the 5 Dec buyer posts listed above.
+
+## 2026-12-08 gap batch 2 (request after the 7 Dec list)
+https://doctorsofwhisky.com.au/blog/kraken-rum-drinks-guide/
+https://doctorsofwhisky.com.au/blog/buy-beer-online-australia-guide/
+https://doctorsofwhisky.com.au/blog/stone-and-wood-pale-ale-guide/
+https://doctorsofwhisky.com.au/blog/tempus-two-prosecco-guide/
+https://doctorsofwhisky.com.au/blog/rekorderlig-hard-cider-guide/
+https://doctorsofwhisky.com.au/blog/san-pellegrino-sparkling-water-guide/
+https://doctorsofwhisky.com.au/blog/beluga-vodka-guide/
+https://doctorsofwhisky.com.au/blog/cabernet-merlot-guide/
+https://doctorsofwhisky.com.au/blog/best-single-malt-whisky-guide/
+https://doctorsofwhisky.com.au/blog/gordons-gin-1-litre-guide/
+https://doctorsofwhisky.com.au/blog/ginger-beer-specials-guide/
+https://doctorsofwhisky.com.au/blog/best-brandy-guide/
+https://doctorsofwhisky.com.au/blog/white-wine-australia-guide/
+https://doctorsofwhisky.com.au/blog/premium-red-wine-guide/
+https://doctorsofwhisky.com.au/blog/bourbon-whiskey-australia-guide/

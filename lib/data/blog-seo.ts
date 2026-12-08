@@ -3398,5 +3398,211 @@ export const BLOG_SEO: Record<string, { primaryKeyword: string; secondaryKeyword
    "kirin peach"
   ],
   "tags": []
+ },
+ "rekorderlig-hard-cider-guide": {
+  "primaryKeyword": "rekorderlig hard cider",
+  "secondaryKeywords": [
+   "au cider",
+   "apple ciders",
+   "ciders",
+   "apple cider australia",
+   "sommersby cider",
+   "mercury ciders",
+   "mercury apple cider",
+   "low sugar cider",
+   "sugar free cider",
+   "cidery"
+  ],
+  "tags": []
+ },
+ "cabernet-merlot-guide": {
+  "primaryKeyword": "cabernet merlot",
+  "secondaryKeywords": [
+   "cabernet cabernet",
+   "merlot merlot",
+   "coonawarra cabernet sauvignon",
+   "cabernet so"
+  ],
+  "tags": []
+ },
+ "tempus-two-prosecco-guide": {
+  "primaryKeyword": "tempus two prosecco",
+  "secondaryKeywords": [
+   "proseco",
+   "dry prosecco",
+   "doc prosecco",
+   "italia prosecco",
+   "prosecco bottle",
+   "good prosecco"
+  ],
+  "tags": []
+ },
+ "san-pellegrino-sparkling-water-guide": {
+  "primaryKeyword": "san pellegrino sparkling water",
+  "secondaryKeywords": [
+   "mineral water",
+   "sparkling water soda",
+   "carbonated water soda",
+   "carbonated water beverages",
+   "light sparkling water",
+   "natural mineral sparkling water",
+   "san pellegrino sparkling mineral water",
+   "sparkling water bottle",
+   "mineral water and sparkling water",
+   "glass sparkling water bottles"
+  ],
+  "tags": []
+ },
+ "premium-red-wine-guide": {
+  "primaryKeyword": "premium red wine",
+  "secondaryKeywords": [
+   "red wine price",
+   "red wine bottles",
+   "soft red wine",
+   "cases of red wine",
+   "carbonated red wine",
+   "red wine pinot noir",
+   "shiraz viognier",
+   "shiraz shiraz"
+  ],
+  "tags": []
+ },
+ "buy-beer-online-australia-guide": {
+  "primaryKeyword": "buy beer online australia",
+  "secondaryKeywords": [
+   "beer delivery service",
+   "beer delivery sydney",
+   "beer delivery gold coast",
+   "beer online shop",
+   "beer center",
+   "purchase craft beer online"
+  ],
+  "tags": []
+ },
+ "beluga-vodka-guide": {
+  "primaryKeyword": "beluga vodka",
+  "secondaryKeywords": [
+   "russian vodka types",
+   "vodka alc vol",
+   "vodka alc",
+   "vodka alcohol volume",
+   "cuir beluga"
+  ],
+  "tags": []
+ },
+ "kraken-rum-drinks-guide": {
+  "primaryKeyword": "drink kraken rum",
+  "secondaryKeywords": [
+   "kraken ron",
+   "kraken rum and",
+   "the kraken liquor",
+   "kraken liquor",
+   "the kraken black spiced rum"
+  ],
+  "tags": []
+ },
+ "stone-and-wood-pale-ale-guide": {
+  "primaryKeyword": "stone and wood pale ale",
+  "secondaryKeywords": [
+   "stone wood pale ale",
+   "pale ale australia",
+   "aussie pale ale",
+   "pale ales",
+   "pacific pale ale",
+   "best pale ale australia"
+  ],
+  "tags": []
+ },
+ "best-single-malt-whisky-guide": {
+  "primaryKeyword": "best single malt whisky",
+  "secondaryKeywords": [
+   "nice single malt",
+   "good single malt whiskey",
+   "single malt whisky australia",
+   "single malt australia",
+   "premium single malt scotch whisky",
+   "speyside single malt",
+   "balvenie double wood single malt",
+   "the singleton single malt",
+   "single malt highlands",
+   "highest rated single malt scotch"
+  ],
+  "tags": []
+ },
+ "gordons-gin-1-litre-guide": {
+  "primaryKeyword": "gordons gin 1 litre",
+  "secondaryKeywords": [
+   "gordans gin",
+   "gin bottles",
+   "gin brands australia",
+   "gin varieties",
+   "gin australian",
+   "deals on gin",
+   "gin offers",
+   "gin pack",
+   "green gin"
+  ],
+  "tags": []
+ },
+ "best-brandy-guide": {
+  "primaryKeyword": "best brandy",
+  "secondaryKeywords": [
+   "brandy australia",
+   "brandy spirit",
+   "cooking brandy",
+   "brandy brands",
+   "brandy price",
+   "cognac price",
+   "brandy and cognac",
+   "good brandy",
+   "best brandy to drink",
+   "brand of cognac"
+  ],
+  "tags": []
+ },
+ "ginger-beer-specials-guide": {
+  "primaryKeyword": "ginger beer specials",
+  "secondaryKeywords": [
+   "ginger beers",
+   "ginger beer au",
+   "aussie ginger beer",
+   "ginger beer from australia",
+   "good ginger beer",
+   "alcholic ginger beer",
+   "its ginger beer alcoholic",
+   "ginger ginger beer"
+  ],
+  "tags": []
+ },
+ "white-wine-australia-guide": {
+  "primaryKeyword": "white wine australia",
+  "secondaryKeywords": [
+   "white wine good",
+   "excellent white wine",
+   "recommended white wine",
+   "white wine specials",
+   "chardonnay wine price",
+   "white wine chardonnay",
+   "dry white wine wine",
+   "white wine dry",
+   "cask white wine"
+  ],
+  "tags": []
+ },
+ "bourbon-whiskey-australia-guide": {
+  "primaryKeyword": "bourbon whiskey australia",
+  "secondaryKeywords": [
+   "whisky makers mark bourbon",
+   "bourbon american",
+   "bourbon in australia",
+   "bourbons australia",
+   "bottle of bourbon",
+   "bourbon whiskey kentucky",
+   "whisky bourbon",
+   "bourbon bottles",
+   "wild turkey 101 bourbon whiskey",
+   "james b beam bourbon"
+  ],
+  "tags": []
  }
 };
