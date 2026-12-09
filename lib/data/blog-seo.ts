@@ -3604,5 +3604,20 @@ export const BLOG_SEO: Record<string, { primaryKeyword: string; secondaryKeyword
    "james b beam bourbon"
   ],
   "tags": []
+ },
+ "corona-24-pack-guide": {
+  "primaryKeyword": "corona 24 pack",
+  "secondaryKeywords": [
+   "24 pack corona extra",
+   "24-pack corona beer",
+   "corona extra",
+   "corona twelve pack",
+   "corona 6 pack",
+   "corona beer price",
+   "12 pack corona extra",
+   "corona beer cost",
+   "6-pack corona beer"
+  ],
+  "tags": []
  }
 };
