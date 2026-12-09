@@ -18,3 +18,4 @@ Every 2 days publish **1 new blog post** on an unused Transactional or Commercia
 ## Log
 | Date | Slug | Keyword | Intent | KD | Volume | Google |
 |---|---|---|---|---|---|---|
+| 2026-12-09 | corona-24-pack-guide | corona 24 pack | I T (T priority) | 17 | 2900 | pending: GSC signed out; IndexNow 200 |

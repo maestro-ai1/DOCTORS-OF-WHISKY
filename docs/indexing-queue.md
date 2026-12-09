@@ -7,6 +7,7 @@ Scheduled posts from docs/blog-schedule.md are added here. They share the daily 
 
 | URL | Published | Primary keyword | Google status |
 |---|---|---|---|
+| /blog/corona-24-pack-guide/ | 2026-12-09 | corona 24 pack | pending (GSC signed out 9 Dec; IndexNow sent) |
 
 ## Where we are (30 Oct 2026)
 - Search performance, last 28 days: 2 clicks, 1,360 impressions, average position 41.8, 259 queries (top queries are champagne terms).
