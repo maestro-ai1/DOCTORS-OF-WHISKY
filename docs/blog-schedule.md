@@ -1,0 +1,20 @@
+# Scheduled blog posting (owner order, 9 Dec 2026)
+
+Every 2 days publish **1 new blog post** on an unused Transactional or Commercial keyword from the keyword bank, then index it together with the priority links. Run by the local scheduled task `dow-blog-every-2-days` (12:00, odd days of the month). It runs only while the Claude app is open; a missed run starts on next launch.
+
+## Steps for each run
+1. **Guard.** `git status` must show no unfinished work on tracked files, and `git pull --ff-only` must succeed. If the log below has an entry less than 2 days old, stop.
+2. **Pick the keyword.** `node scripts/seo-tools/blog-candidates.mjs 80` (sources: `../Whisky Keywords Bank/` and `../SEO Analysis/gap-export-2026-11-28.json`). Take the highest-volume row that is T or C, KD 28 or lower, and names something the shop really stocks (check the catalogue). Skip repeated-word variants ("ouzo ouzo"), misspellings, "near me", unstocked brands, and anything that is only a rewording of an existing page's keyword.
+3. **Unique only.** Primary, secondaries and tags must not be used on any other URL. Up to 5 visible secondaries; fewer is better than a duplicate.
+4. **Write the post** (golden keyword rule + `docs/PROJECT-SEO-GUIDE.md`): `lib/data/blog-new-N.ts` with `newGuide`, helpers in `blog-buyer-helpers.ts`, register in `lib/data/blog.ts`. At least 1,500 words, table of contents, 5 FAQs, H2/H3 with secondaries, product and internal links, authority outbound links, updated date. No markdown links in `lead` or takeaways. Shop rules: minimum order $100, delivery $20, free from $250. No health claims, no payment details.
+5. **Keywords file.** Add to `../SEO Analysis/blog-seo.json`, then `node scripts/apply-keywords-v2.mjs`. Never hand-edit `blog-seo.ts`.
+6. **Image** (golden image rule): add to `scripts/seo-tools/blog-heroes.json`, run `node scripts/seo-tools/make-blog-heroes.cjs <slug>`, check it with `node scripts/seo-tools/blog-hero-sheet.cjs <slug>` (output `.image-work/sheet.jpg`). Real stocked product, no badges or wrong bottle, alt text = primary keyword.
+7. **Checks.** Add `[slug, keyword]` to `scripts/seo-tools/blog-gap-posts.json`. `npx tsc --noEmit`, `npx next build`, `npx next start -p 3100`, then `blog-linkcheck.mjs`, `scripts/blog-audit.mjs`, `scripts/live-audit.mjs`, `scripts/seo-tools/dup-keywords.mjs`. Any failure that cannot be fixed: do not push.
+8. **Publish.** Commit only this run's files, push `main`, wait for the page to return 200 on the live site.
+9. **Index.** `node scripts/seo-tools/indexnow.mjs` (Bing and others). Add the URL to the "New blog posts" table in `docs/indexing-queue.md`.
+10. **Google.** In the built-in browser pane (owner signed in): new blog posts first, then the priority links, about 5 in total, one click per URL, stop at "Quota Exceeded", log results in the queue. If signed out, leave them pending and say so. Never sign in for the owner.
+11. **Record.** Add a line to the log below and the keyword to `docs/semrush-tracking-2026-12-07.csv`, then commit and push the docs. Report keyword, intent, KD, volume, URL and indexing result.
+
+## Log
+| Date | Slug | Keyword | Intent | KD | Volume | Google |
+|---|---|---|---|---|---|---|

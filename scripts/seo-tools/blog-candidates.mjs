@@ -1,0 +1,20 @@
+// Unused T/C keywords (KD<=28, vol>=50) not on any live URL. Run from repo root: node scripts/seo-tools/blog-candidates.mjs [rows]
+import fs from 'fs';
+const B='https://doctorsofwhisky.com.au';const get=async u=>(await fetch(u,{headers:{'user-agent':'Mozilla/5.0 Chrome/130'}})).text();
+const maps=[...(await get(B+'/sitemap.xml')).matchAll(/<loc>([^<]+)/g)].map(m=>m[1]);
+let urls=[];for(const m of maps)urls.push(...[...(await get(m)).matchAll(/<url><loc>([^<]+)/g)].map(u=>u[1]));urls=[...new Set(urls)];
+const norm=s=>s.toLowerCase().replace(/&amp;/g,'&').replace(/&#x27;|&#39;|’|'/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+const used=new Set(),heads=[],primaries=[];let i=0;
+await Promise.all(Array.from({length:12},async()=>{while(i<urls.length){const u=urls[i++];const h=await get(u);
+const k=(h.match(/<meta name="keywords" content="([^"]*)"/)||[])[1]||'';const kws=k.split(',').map(norm).filter(Boolean);kws.forEach(x=>used.add(x));if(kws[0])primaries.push(kws[0]);
+const t=(h.match(/<title[^>]*>([^<]*)/)||[])[1]||'';const h1=((h.match(/<h1[\s\S]*?<\/h1>/)||[''])[0]).replace(/<[^>]+>/g,' ');heads.push(norm(t),norm(h1))}}));
+const bs=JSON.parse(fs.readFileSync('../SEO Analysis/blog-seo.json'));for(const v of Object.values(bs))[v.primary,...v.secondary,...v.tags].forEach(x=>used.add(norm(x)));
+const inHead=k=>heads.some(h=>(' '+h+' ').includes(' '+k+' '));
+const num=s=>{const m=String(s).replace(/,/g,'').match(/([\d.]+)([KM]?)/);return m?Math.round(+m[1]*(m[2]==='K'?1000:m[2]==='M'?1e6:1)):0};
+const gap=JSON.parse(fs.readFileSync('../SEO Analysis/gap-export-2026-11-28.json')).map(r=>({kw:norm(r[1]),intent:r[2],vol:num(r[8]),kd:+r[9],src:'gap'}));
+const bank=fs.readFileSync('../Whisky Keywords Bank/_SUMMARY/keyword-bank-summary-vol50plus.csv','utf8').split(/\r?\n/).slice(1).map(l=>l.match(/^"([^"]*)","([^"]*)",(\w*),(\d+),(\d*)/)).filter(Boolean).map(m=>({kw:norm(m[1]),intent:m[2].split(',').map(s=>s.trim()[0]).join(','),vol:+m[4],kd:m[5]===''?NaN:+m[5],src:'bank'}));
+const ok=r=>/[TC]/.test(r.intent)&&r.intent!=='n/a'&&r.kd<=28&&r.vol>=50&&!/near me|near by|nearby/.test(r.kw)&&!used.has(r.kw)&&!inHead(r.kw);
+const G=gap.filter(ok),gk=new Set(gap.map(r=>r.kw)),Bk=bank.filter(r=>ok(r)&&!gk.has(r.kw));
+fs.writeFileSync('../SEO Analysis/blog-candidates.json',JSON.stringify({G,B:Bk,used:[...used]}));
+console.log('urls',urls.length,'| unused T/C KD<=28: gap',G.length,'bank',Bk.length);
+console.log([...G,...Bk].sort((a,b)=>b.vol-a.vol).slice(0,Number(process.argv[2]||60)).map(r=>[r.kw,r.intent,r.vol,r.kd,r.src].join('|')).join(String.fromCharCode(10)));

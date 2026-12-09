@@ -2,6 +2,12 @@
 
 Last updated 2026-10-30. Property: https://doctorsofwhisky.com.au/ (URL prefix; open in the built-in browser pane, signed in as the owner).
 
+## New blog posts (request these first in every session, then the priority tables below)
+Scheduled posts from docs/blog-schedule.md are added here. They share the daily quota of about 5.
+
+| URL | Published | Primary keyword | Google status |
+|---|---|---|---|
+
 ## Where we are (30 Oct 2026)
 - Search performance, last 28 days: 2 clicks, 1,360 impressions, average position 41.8, 259 queries (top queries are champagne terms).
 - Page indexing: 10 indexed, 684 "Discovered - currently not indexed" (Google knows the URLs from the sitemaps but has not crawled them), 0 "Crawled - currently not indexed". There is no quality rejection; the gap is crawl demand, so internal links, backlinks and fresh content are what move it.

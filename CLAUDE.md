@@ -17,3 +17,6 @@ engine2.js, blogs.js, blogs2.js and blogmerge.js are retired: never regenerate t
 - Prices must be a little under Australian market (Dan Murphy's/BWS); floor = supplier cost +2%. Compare The Drink Society cost for products where Bottle Stop is dearer. ~88 SMR- products still unpriced against market.
 - Semrush refresh still pending: blue curacao, roku gin, drambuie, woodford reserve, glenlivet, moet et chandon imperial; Kahlua/Heineken KD conflict.
 - GSC indexing is done by the owner each morning (quota ~5); next batch in `docs/indexing-queue.md`. "Index now" = IndexNow (`node scripts/seo-tools/indexnow.mjs` after deploy) + sitemap.
+
+## Scheduled blog posting (owner order, 2026-12-09)
+Every 2 days: 1 new post on an unused T/C keyword (KD 28 or lower, unique site-wide), blog and image rules, IndexNow after deploy, and the post goes into the Google indexing session ahead of the other priority links. Full steps and log: `docs/blog-schedule.md`.
