@@ -3619,5 +3619,49 @@ export const BLOG_SEO: Record<string, { primaryKeyword: string; secondaryKeyword
    "6-pack corona beer"
   ],
   "tags": []
+ },
+ "monkey-shoulder-whiskey-guide": {
+  "primaryKeyword": "monkey shoulder whiskey",
+  "secondaryKeywords": [
+   "blended malt whiskey",
+   "blended malt scotch whiskey"
+  ],
+  "tags": []
+ },
+ "pure-blonde-beer-guide": {
+  "primaryKeyword": "pure blonde beer",
+  "secondaryKeywords": [
+   "pure blonde beers",
+   "blonde pure",
+   "low carbohydrate beer",
+   "beer low carb",
+   "low carbs beer"
+  ],
+  "tags": []
+ },
+ "whispering-angel-rose-guide": {
+  "primaryKeyword": "whispering angel rose",
+  "secondaryKeywords": [
+   "rose wine rose"
+  ],
+  "tags": []
+ },
+ "absolut-vodka-1l-guide": {
+  "primaryKeyword": "absolut vodka 1l",
+  "secondaryKeywords": [
+   "absolute vodka 1l"
+  ],
+  "tags": []
+ },
+ "baileys-drink-guide": {
+  "primaryKeyword": "baileys drink",
+  "secondaryKeywords": [
+   "bailey 1 litre price",
+   "1 litre of baileys",
+   "baileys original",
+   "irish bailey",
+   "bailey cream"
+  ],
+  "tags": []
  }
 };
