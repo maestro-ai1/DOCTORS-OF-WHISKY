@@ -19,4 +19,4 @@ engine2.js, blogs.js, blogs2.js and blogmerge.js are retired: never regenerate t
 - GSC indexing is done by the owner each morning (quota ~5); next batch in `docs/indexing-queue.md`. "Index now" = IndexNow (`node scripts/seo-tools/indexnow.mjs` after deploy) + sitemap.
 
 ## Scheduled blog posting (owner order, 2026-12-09)
-Every 2 days: 1 new post on an unused T/C keyword (KD 28 or lower, unique site-wide), blog and image rules, IndexNow after deploy, and the post goes into the Google indexing session ahead of the other priority links. Full steps and log: `docs/blog-schedule.md`.
+Every 2 days: 5 new posts (owner 2026-12-11) on an unused T/C keyword (KD 28 or lower, unique site-wide), blog and image rules, IndexNow after deploy, and the post goes into the Google indexing session ahead of the other priority links. Full steps and log: `docs/blog-schedule.md`.
