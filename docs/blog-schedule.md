@@ -19,3 +19,8 @@ Every 2 days publish **5 new blog posts per run (owner, 11 Dec 2026)** on an unu
 | Date | Slug | Keyword | Intent | KD | Volume | Google |
 |---|---|---|---|---|---|---|
 | 2026-12-09 | corona-24-pack-guide | corona 24 pack | I T (T priority) | 17 | 2900 | pending: GSC signed out; IndexNow 200 |
+| 2026-12-11 | monkey-shoulder-whiskey-guide | monkey shoulder whiskey | C | 17 | 3600 | pending: GSC signed out; IndexNow 200 |
+| 2026-12-11 | pure-blonde-beer-guide | pure blonde beer | C | 14 | 2900 | pending: GSC signed out; IndexNow 200 |
+| 2026-12-11 | whispering-angel-rose-guide | whispering angel rose | C I | 16 | 1600 | pending: GSC signed out; IndexNow 200 |
+| 2026-12-11 | absolut-vodka-1l-guide | absolut vodka 1l | C | 11 | 1900 | pending: GSC signed out; IndexNow 200 |
+| 2026-12-11 | baileys-drink-guide | baileys drink | T | 20 | 1300 | pending: GSC signed out; IndexNow 200 |
