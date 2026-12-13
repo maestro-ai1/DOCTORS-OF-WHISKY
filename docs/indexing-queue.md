@@ -7,12 +7,14 @@ Scheduled posts from docs/blog-schedule.md are added here. They share the daily 
 
 | URL | Published | Primary keyword | Google status |
 |---|---|---|---|
-| /blog/monkey-shoulder-whiskey-guide/ | 2026-12-11 | monkey shoulder whiskey (C, 3600) | pending |
-| /blog/pure-blonde-beer-guide/ | 2026-12-11 | pure blonde beer (C, 2900) | pending |
+| /blog/monkey-shoulder-whiskey-guide/ | 2026-12-11 | monkey shoulder whiskey (C, 3600) | requested 2026-12-13 |
+| /blog/pure-blonde-beer-guide/ | 2026-12-11 | pure blonde beer (C, 2900) | requested 2026-12-13 |
 | /blog/whispering-angel-rose-guide/ | 2026-12-11 | whispering angel rose (C I, 1600) | pending |
 | /blog/absolut-vodka-1l-guide/ | 2026-12-11 | absolut vodka 1l (C, 1900) | pending |
 | /blog/baileys-drink-guide/ | 2026-12-11 | baileys drink (T, 1300) | pending |
 | /blog/corona-24-pack-guide/ | 2026-12-09 | corona 24 pack | pending (GSC signed out 9 Dec; IndexNow sent) |
+
+> 2026-12-13: quota ran out after 2 requests (Monkey Shoulder was clicked twice by mistake, which cost one). Next session start with whispering-angel, absolut-vodka-1l, baileys-drink, then corona-24-pack, then the priority tables. Use the Request button once per URL and dismiss by its on-screen position.
 
 ## Where we are (30 Oct 2026)
 - Search performance, last 28 days: 2 clicks, 1,360 impressions, average position 41.8, 259 queries (top queries are champagne terms).
