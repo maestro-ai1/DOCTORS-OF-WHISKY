@@ -24,3 +24,8 @@ Every 2 days publish **5 new blog posts per run (owner, 11 Dec 2026)** on an unu
 | 2026-12-11 | whispering-angel-rose-guide | whispering angel rose | C I | 16 | 1600 | pending: GSC signed out; IndexNow 200 |
 | 2026-12-11 | absolut-vodka-1l-guide | absolut vodka 1l | C | 11 | 1900 | pending: GSC signed out; IndexNow 200 |
 | 2026-12-11 | baileys-drink-guide | baileys drink | T | 20 | 1300 | pending: GSC signed out; IndexNow 200 |
+| 2026-12-13 | smokehead-shop-guide | smokehead shop | T | 11 | 1900 | pending: GSC quota exceeded 13 Dec; IndexNow 200 |
+| 2026-12-13 | fire-ball-fireball-guide | fire ball | I T | 17 | 1900 | pending: GSC quota exceeded 13 Dec; IndexNow 200 |
+| 2026-12-13 | pils-pilsner-guide | pils pilsner | C | 16 | 1900 | pending: GSC quota exceeded 13 Dec; IndexNow 200 |
+| 2026-12-13 | sullivans-cove-australia-guide | sullivans cove australia | C N | 16 | 1900 | pending: GSC quota exceeded 13 Dec; IndexNow 200 |
+| 2026-12-13 | jagermeister-drink-price-guide | jagermeister drink price | T | 12 | 720 | pending: GSC quota exceeded 13 Dec; IndexNow 200 |
