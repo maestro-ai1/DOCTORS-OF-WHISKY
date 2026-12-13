@@ -3663,5 +3663,39 @@ export const BLOG_SEO: Record<string, { primaryKeyword: string; secondaryKeyword
    "bailey cream"
   ],
   "tags": []
+ },
+ "smokehead-shop-guide": {
+  "primaryKeyword": "smokehead shop",
+  "secondaryKeywords": [
+   "peated whisky"
+  ],
+  "tags": []
+ },
+ "fire-ball-fireball-guide": {
+  "primaryKeyword": "fire ball",
+  "secondaryKeywords": [
+   "fire cinnamon whiskey"
+  ],
+  "tags": []
+ },
+ "pils-pilsner-guide": {
+  "primaryKeyword": "pils pilsner",
+  "secondaryKeywords": [
+   "pils beer"
+  ],
+  "tags": []
+ },
+ "sullivans-cove-australia-guide": {
+  "primaryKeyword": "sullivans cove australia",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "jagermeister-drink-price-guide": {
+  "primaryKeyword": "jagermeister drink price",
+  "secondaryKeywords": [
+   "jager bottle",
+   "jager alcohol"
+  ],
+  "tags": []
  }
 };

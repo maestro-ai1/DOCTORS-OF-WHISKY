@@ -311,5 +311,27 @@
   "baileys-700-baileys-irish-cream",
   "baileys-river-mint-baileys-irish-cream",
   "baileys-colada-baileys-irish-cream"
+ ],
+ "smokehead-shop-guide": [
+  "smokehead-high-voltage-islay-single-malt-whisky",
+  "smokehead-rum-revel-islay-single-malt-whisky"
+ ],
+ "fire-ball-fireball-guide": [
+  "fireball-whisky",
+  "fireball-1l-cinnamon-liqueur",
+  "fireball-200ml-cinnamon-liqueur"
+ ],
+ "pils-pilsner-guide": [
+  "carlsberg-green-pilsner-beer-case-cans",
+  "pilsner-urquell-imported-beer-case-cans",
+  "grolsch-premium-pilsner-imported-beer-case-cans"
+ ],
+ "sullivans-cove-australia-guide": [
+  "sullivans-cove-american-oak-old-and-rare-single-malt-whisky"
+ ],
+ "jagermeister-drink-price-guide": [
+  "jagermeister-herbal-liqueur",
+  "jagermeister-herbal-liqueur-1l",
+  "jagermeister-cold-brew-coffee-liqueur-1l"
  ]
 }
