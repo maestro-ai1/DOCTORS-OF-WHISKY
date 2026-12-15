@@ -333,5 +333,28 @@
   "jagermeister-herbal-liqueur",
   "jagermeister-herbal-liqueur-1l",
   "jagermeister-cold-brew-coffee-liqueur-1l"
+ ],
+ "chivas-whisky-chivas-guide": [
+  "chivas-regal-12-year-old-signature-blend-blended-scotch-whisky",
+  "chivas-regal-18-year-old-gold-signature-scotch-whisky",
+  "chivas-regal-18-year-old-pauillac-cask-finish-blended-scotch-whisky"
+ ],
+ "sour-puss-cans-guide": [
+  "sour-puss-apple-blended-liqueur",
+  "sour-puss-sour-peach-blended-liqueur",
+  "sour-puss-sour-cola-blended-liqueur"
+ ],
+ "guinness-beer-guide": [
+  "guinness-0-0-cans",
+  "jameson-caskmates-stout-edition"
+ ],
+ "jameson-1l-guide": [
+  "jameson-irish-whiskey-1l",
+  "jameson-irish-whiskey",
+  "jameson-black-barrel"
+ ],
+ "ouzo-drink-guide": [
+  "ouzo-12",
+  "ouzo-mini"
  ]
 }

@@ -3697,5 +3697,45 @@ export const BLOG_SEO: Record<string, { primaryKeyword: string; secondaryKeyword
    "jager alcohol"
   ],
   "tags": []
+ },
+ "chivas-whisky-chivas-guide": {
+  "primaryKeyword": "chivas whisky chivas",
+  "secondaryKeywords": [
+   "chivas 18",
+   "chivas regal price",
+   "chivas regal 700ml",
+   "chivas regal whisky"
+  ],
+  "tags": []
+ },
+ "sour-puss-cans-guide": {
+  "primaryKeyword": "sour puss cans",
+  "secondaryKeywords": [
+   "sour puss liquor",
+   "sour puss shots"
+  ],
+  "tags": []
+ },
+ "guinness-beer-guide": {
+  "primaryKeyword": "guinness beer",
+  "secondaryKeywords": [
+   "guinness zero",
+   "buy guinness stout"
+  ],
+  "tags": []
+ },
+ "jameson-1l-guide": {
+  "primaryKeyword": "jameson 1l",
+  "secondaryKeywords": [
+   "1 l jameson"
+  ],
+  "tags": []
+ },
+ "ouzo-drink-guide": {
+  "primaryKeyword": "ouzo drink",
+  "secondaryKeywords": [
+   "ouzo and"
+  ],
+  "tags": []
  }
 };
