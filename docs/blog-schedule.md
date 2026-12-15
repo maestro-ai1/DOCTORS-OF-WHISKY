@@ -29,3 +29,8 @@ Every 2 days publish **5 new blog posts per run (owner, 11 Dec 2026)** on an unu
 | 2026-12-13 | pils-pilsner-guide | pils pilsner | C | 16 | 1900 | pending: GSC quota exceeded 13 Dec; IndexNow 200 |
 | 2026-12-13 | sullivans-cove-australia-guide | sullivans cove australia | C N | 16 | 1900 | pending: GSC quota exceeded 13 Dec; IndexNow 200 |
 | 2026-12-13 | jagermeister-drink-price-guide | jagermeister drink price | T | 12 | 720 | pending: GSC quota exceeded 13 Dec; IndexNow 200 |
+| 2026-12-15 | chivas-whisky-chivas-guide | chivas whisky chivas | I T | 15 | 4400 | pending: GSC signed out 15 Dec; IndexNow 200 |
+| 2026-12-15 | sour-puss-cans-guide | sour puss cans | C I | 12 | 2400 | pending: GSC signed out 15 Dec; IndexNow 200 |
+| 2026-12-15 | guinness-beer-guide | guinness beer | C I | 22 | 4400 | pending: GSC signed out 15 Dec; IndexNow 200 |
+| 2026-12-15 | jameson-1l-guide | jameson 1l | C I | 17 | 1000 | pending: GSC signed out 15 Dec; IndexNow 200 |
+| 2026-12-15 | ouzo-drink-guide | ouzo drink | I T | 28 | 1000 | pending: GSC signed out 15 Dec; IndexNow 200 |

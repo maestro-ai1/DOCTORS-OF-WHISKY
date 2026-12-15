@@ -7,6 +7,11 @@ Scheduled posts from docs/blog-schedule.md are added here. They share the daily 
 
 | URL | Published | Primary keyword | Google status |
 |---|---|---|---|
+| /blog/chivas-whisky-chivas-guide/ | 2026-12-15 | chivas whisky chivas (I T, 4400) | pending (GSC signed out 15 Dec) |
+| /blog/sour-puss-cans-guide/ | 2026-12-15 | sour puss cans (C I, 2400) | pending (GSC signed out 15 Dec) |
+| /blog/guinness-beer-guide/ | 2026-12-15 | guinness beer (C I, 4400) | pending (GSC signed out 15 Dec) |
+| /blog/jameson-1l-guide/ | 2026-12-15 | jameson 1l (C I, 1000) | pending (GSC signed out 15 Dec) |
+| /blog/ouzo-drink-guide/ | 2026-12-15 | ouzo drink (I T, 1000) | pending (GSC signed out 15 Dec) |
 | /blog/smokehead-shop-guide/ | 2026-12-13 | smokehead shop (T, 1900) | pending (quota exceeded 13 Dec) |
 | /blog/fire-ball-fireball-guide/ | 2026-12-13 | fire ball (I T, 1900) | pending (quota exceeded 13 Dec) |
 | /blog/pils-pilsner-guide/ | 2026-12-13 | pils pilsner (C, 1900) | pending (quota exceeded 13 Dec) |
