@@ -7,6 +7,11 @@ Scheduled posts from docs/blog-schedule.md are added here. They share the daily 
 
 | URL | Published | Primary keyword | Google status |
 |---|---|---|---|
+| /blog/cruisers-vodka-cruiser-guide/ | 2026-12-17 | cruisers (C I, 6600) | pending (GSC signed out 17 Dec) |
+| /blog/liqueurs-triple-sec-cointreau-guide/ | 2026-12-17 | liqueurs triple sec (I T, 4400) | pending (GSC signed out 17 Dec) |
+| /blog/riesling-wine-guide/ | 2026-12-17 | riesling wine (I T, 1600) | pending (GSC signed out 17 Dec) |
+| /blog/chandon-brut-price-guide/ | 2026-12-17 | chandon brut price (T, 880) | pending (GSC signed out 17 Dec) |
+| /blog/jack-daniel-whiskey-guide/ | 2026-12-17 | jack daniel (C I, 1300) | pending (GSC signed out 17 Dec) |
 | /blog/chivas-whisky-chivas-guide/ | 2026-12-15 | chivas whisky chivas (I T, 4400) | pending (GSC signed out 15 Dec) |
 | /blog/sour-puss-cans-guide/ | 2026-12-15 | sour puss cans (C I, 2400) | pending (GSC signed out 15 Dec) |
 | /blog/guinness-beer-guide/ | 2026-12-15 | guinness beer (C I, 4400) | pending (GSC signed out 15 Dec) |
