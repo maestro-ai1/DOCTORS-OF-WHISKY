@@ -3737,5 +3737,39 @@ export const BLOG_SEO: Record<string, { primaryKeyword: string; secondaryKeyword
    "ouzo and"
   ],
   "tags": []
+ },
+ "cruisers-vodka-cruiser-guide": {
+  "primaryKeyword": "cruisers",
+  "secondaryKeywords": [
+   "4 pack cruisers",
+   "raspberry cruisers",
+   "carton of cruisers",
+   "cruisers 24 pack",
+   "slab of cruisers"
+  ],
+  "tags": []
+ },
+ "liqueurs-triple-sec-cointreau-guide": {
+  "primaryKeyword": "liqueurs triple sec",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "riesling-wine-guide": {
+  "primaryKeyword": "riesling wine",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "chandon-brut-price-guide": {
+  "primaryKeyword": "chandon brut price",
+  "secondaryKeywords": [
+   "cost of chandon brut",
+   "chandon brut nv"
+  ],
+  "tags": []
+ },
+ "jack-daniel-whiskey-guide": {
+  "primaryKeyword": "jack daniel",
+  "secondaryKeywords": [],
+  "tags": []
  }
 };
