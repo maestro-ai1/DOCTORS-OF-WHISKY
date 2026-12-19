@@ -7,6 +7,11 @@ Scheduled posts from docs/blog-schedule.md are added here. They share the daily 
 
 | URL | Published | Primary keyword | Google status |
 |---|---|---|---|
+| /blog/bottle-shop-online-australia-guide/ | 2026-12-19 | bottle shop (C, 40500) | pending (GSC signed out 19 Dec) |
+| /blog/southern-comfort-and-mixers-guide/ | 2026-12-19 | southern comfort and (C, 2900) | pending (GSC signed out 19 Dec) |
+| /blog/fat-little-lamb-cider-guide/ | 2026-12-19 | fat little lamb (C, 1300) | pending (GSC signed out 19 Dec) |
+| /blog/vb-cans-victoria-bitter-guide/ | 2026-12-19 | vb cans (C, 1000) | pending (GSC signed out 19 Dec) |
+| /blog/red-bull-250ml-mixers-guide/ | 2026-12-19 | red bull 250ml (I T, 720) | pending (GSC signed out 19 Dec) |
 | /blog/cruisers-vodka-cruiser-guide/ | 2026-12-17 | cruisers (C I, 6600) | pending (GSC signed out 17 Dec) |
 | /blog/liqueurs-triple-sec-cointreau-guide/ | 2026-12-17 | liqueurs triple sec (I T, 4400) | pending (GSC signed out 17 Dec) |
 | /blog/riesling-wine-guide/ | 2026-12-17 | riesling wine (I T, 1600) | pending (GSC signed out 17 Dec) |
