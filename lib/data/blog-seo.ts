@@ -3771,5 +3771,37 @@ export const BLOG_SEO: Record<string, { primaryKeyword: string; secondaryKeyword
   "primaryKeyword": "jack daniel",
   "secondaryKeywords": [],
   "tags": []
+ },
+ "bottle-shop-online-australia-guide": {
+  "primaryKeyword": "bottle shop",
+  "secondaryKeywords": [
+   "nearest bottle shop",
+   "the bottleshop"
+  ],
+  "tags": []
+ },
+ "southern-comfort-and-mixers-guide": {
+  "primaryKeyword": "southern comfort and",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "fat-little-lamb-cider-guide": {
+  "primaryKeyword": "fat little lamb",
+  "secondaryKeywords": [
+   "little fat lambs"
+  ],
+  "tags": []
+ },
+ "vb-cans-victoria-bitter-guide": {
+  "primaryKeyword": "vb cans",
+  "secondaryKeywords": [
+   "vb long neck"
+  ],
+  "tags": []
+ },
+ "red-bull-250ml-mixers-guide": {
+  "primaryKeyword": "red bull 250ml",
+  "secondaryKeywords": [],
+  "tags": []
  }
 };
