@@ -3803,5 +3803,25 @@ export const BLOG_SEO: Record<string, { primaryKeyword: string; secondaryKeyword
   "primaryKeyword": "red bull 250ml",
   "secondaryKeywords": [],
   "tags": []
+ },
+ "cuvee-dom-perignon-rose-guide": {
+  "primaryKeyword": "cuvee dom perignon",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "penfolds-grange-hermitage-guide": {
+  "primaryKeyword": "grange hermitage penfolds",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "matsos-brewery-broome-ginger-beer-guide": {
+  "primaryKeyword": "matsos brewery broome",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "four-gin-four-pillars-guide": {
+  "primaryKeyword": "four gin",
+  "secondaryKeywords": [],
+  "tags": []
  }
 };
