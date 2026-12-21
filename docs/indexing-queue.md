@@ -7,6 +7,10 @@ Scheduled posts from docs/blog-schedule.md are added here. They share the daily 
 
 | URL | Published | Primary keyword | Google status |
 |---|---|---|---|
+| /blog/cuvee-dom-perignon-rose-guide/ | 2026-12-21 | cuvee dom perignon (T, 1900) | pending (GSC signed out 21 Dec) |
+| /blog/penfolds-grange-hermitage-guide/ | 2026-12-21 | grange hermitage penfolds (I T, 2400) | pending (GSC signed out 21 Dec) |
+| /blog/matsos-brewery-broome-ginger-beer-guide/ | 2026-12-21 | matsos brewery broome (N T, 1300) | pending (GSC signed out 21 Dec) |
+| /blog/four-gin-four-pillars-guide/ | 2026-12-21 | four gin (T, 3600) | pending (GSC signed out 21 Dec) |
 | /blog/bottle-shop-online-australia-guide/ | 2026-12-19 | bottle shop (C, 40500) | pending (GSC signed out 19 Dec) |
 | /blog/southern-comfort-and-mixers-guide/ | 2026-12-19 | southern comfort and (C, 2900) | pending (GSC signed out 19 Dec) |
 | /blog/fat-little-lamb-cider-guide/ | 2026-12-19 | fat little lamb (C, 1300) | pending (GSC signed out 19 Dec) |

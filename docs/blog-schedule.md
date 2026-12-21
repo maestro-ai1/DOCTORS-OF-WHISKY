@@ -44,3 +44,9 @@ Every 2 days publish **5 new blog posts per run (owner, 11 Dec 2026)** on an unu
 | 2026-12-19 | fat-little-lamb-cider-guide | fat little lamb | C | 17 | 1300 | pending: GSC signed out 19 Dec; IndexNow 200 |
 | 2026-12-19 | vb-cans-victoria-bitter-guide | vb cans | C | 10 | 1000 | pending: GSC signed out 19 Dec; IndexNow 200 |
 | 2026-12-19 | red-bull-250ml-mixers-guide | red bull 250ml | I T | 15 | 720 | pending: GSC signed out 19 Dec; IndexNow 200 |
+| 2026-12-21 | cuvee-dom-perignon-rose-guide | cuvee dom perignon | T | 13 | 1900 | pending: GSC signed out 21 Dec; IndexNow 200 |
+| 2026-12-21 | penfolds-grange-hermitage-guide | grange hermitage penfolds | I T | 17 | 2400 | pending: GSC signed out 21 Dec; IndexNow 200 |
+| 2026-12-21 | matsos-brewery-broome-ginger-beer-guide | matsos brewery broome | N T | 23 | 1300 | pending: GSC signed out 21 Dec; IndexNow 200 |
+| 2026-12-21 | four-gin-four-pillars-guide | four gin | T | 26 | 3600 | pending: GSC signed out 21 Dec; IndexNow 200 |
+
+Note 21 Dec: only 4 posts this run. "stone and wood brewery" was dropped (it duplicates the existing stone-and-wood-pale-ale-guide). Catalogue issue: Penfolds Grange 2018 and Dom Perignon Vintage Rose 2008 product photos show a Pepperjack bottle and a Moet Rose bottle, so their hero images use other bottles.
