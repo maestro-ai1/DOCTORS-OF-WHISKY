@@ -425,5 +425,30 @@
   "gordons-gin",
   "beefeater-london-dry-gin",
   "roku-gin"
+ ],
+ "hot-toddy-whisky-guide": [
+  "jameson-irish-whiskey",
+  "monkey-shoulder-batch-27-blended-malt-scotch-whisky",
+  "jim-beam-white-label-kentucky-bourbon-whiskey"
+ ],
+ "bloody-mary-absolut-tabasco-guide": [
+  "absolut-tabasco-chilli-pepper-flavoured-swedish-vodka",
+  "absolut-swedish-vodka",
+  "grey-goose-700ml-french-vodka"
+ ],
+ "cc-and-dry-canadian-club-guide": [
+  "canadian-club-1858-whisky",
+  "canadian-club-12-year-old",
+  "ginger-kid-ginger-beer"
+ ],
+ "grog-liquor-australia-guide": [
+  "grog-lemon-ice-vodka-premix",
+  "hard-rated-30-pack-vodka-premix",
+  "24-ice-mojito-vodka-premix"
+ ],
+ "soft-drink-mixers-guide": [
+  "san-pellegrino-500ml-plastic-mixers-water-condiments",
+  "red-bull-cans-250ml-mixers-water-condiments",
+  "ginger-kid-ginger-beer"
  ]
 }

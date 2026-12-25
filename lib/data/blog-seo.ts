@@ -3823,5 +3823,30 @@ export const BLOG_SEO: Record<string, { primaryKeyword: string; secondaryKeyword
   "primaryKeyword": "four gin",
   "secondaryKeywords": [],
   "tags": []
+ },
+ "hot-toddy-whisky-guide": {
+  "primaryKeyword": "hot toddy",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "bloody-mary-absolut-tabasco-guide": {
+  "primaryKeyword": "bloody mary",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "cc-and-dry-canadian-club-guide": {
+  "primaryKeyword": "cc and dry",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "grog-liquor-australia-guide": {
+  "primaryKeyword": "grog liquor",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "soft-drink-mixers-guide": {
+  "primaryKeyword": "soft drink",
+  "secondaryKeywords": [],
+  "tags": []
  }
 };
