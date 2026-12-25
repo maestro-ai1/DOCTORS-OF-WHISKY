@@ -29,17 +29,17 @@ Every 2 days publish **5 new blog posts per run (owner, 11 Dec 2026)** on an unu
 | 2026-12-13 | pils-pilsner-guide | pils pilsner | C | 16 | 1900 | pending: GSC quota exceeded 13 Dec; IndexNow 200 |
 | 2026-12-13 | sullivans-cove-australia-guide | sullivans cove australia | C N | 16 | 1900 | pending: GSC quota exceeded 13 Dec; IndexNow 200 |
 | 2026-12-13 | jagermeister-drink-price-guide | jagermeister drink price | T | 12 | 720 | pending: GSC quota exceeded 13 Dec; IndexNow 200 |
-| 2026-12-15 | chivas-whisky-chivas-guide | chivas whisky chivas | I T | 15 | 4400 | pending: GSC signed out 15 Dec; IndexNow 200 |
+| 2026-12-15 | chivas-whisky-chivas-guide | chivas whisky chivas | I T | 15 | 4400 | requested 2026-12-25 in Chrome; IndexNow 200 |
 | 2026-12-15 | sour-puss-cans-guide | sour puss cans | C I | 12 | 2400 | pending: GSC signed out 15 Dec; IndexNow 200 |
-| 2026-12-15 | guinness-beer-guide | guinness beer | C I | 22 | 4400 | pending: GSC signed out 15 Dec; IndexNow 200 |
+| 2026-12-15 | guinness-beer-guide | guinness beer | C I | 22 | 4400 | requested 2026-12-25 in Chrome; IndexNow 200 |
 | 2026-12-15 | jameson-1l-guide | jameson 1l | C I | 17 | 1000 | pending: GSC signed out 15 Dec; IndexNow 200 |
 | 2026-12-15 | ouzo-drink-guide | ouzo drink | I T | 28 | 1000 | pending: GSC signed out 15 Dec; IndexNow 200 |
-| 2026-12-17 | cruisers-vodka-cruiser-guide | cruisers | C I | 21 | 6600 | pending: GSC signed out 17 Dec; IndexNow 200 |
-| 2026-12-17 | liqueurs-triple-sec-cointreau-guide | liqueurs triple sec | I T | 12 | 4400 | pending: GSC signed out 17 Dec; IndexNow 200 |
+| 2026-12-17 | cruisers-vodka-cruiser-guide | cruisers | C I | 21 | 6600 | requested 2026-12-25 in Chrome; IndexNow 200 |
+| 2026-12-17 | liqueurs-triple-sec-cointreau-guide | liqueurs triple sec | I T | 12 | 4400 | requested 2026-12-25 in Chrome; IndexNow 200 |
 | 2026-12-17 | riesling-wine-guide | riesling wine | I T | 20 | 1600 | pending: GSC signed out 17 Dec; IndexNow 200 |
 | 2026-12-17 | chandon-brut-price-guide | chandon brut price | T | 13 | 880 | pending: GSC signed out 17 Dec; IndexNow 200 |
 | 2026-12-17 | jack-daniel-whiskey-guide | jack daniel | C I | 17 | 1300 | pending: GSC signed out 17 Dec; IndexNow 200 |
-| 2026-12-19 | bottle-shop-online-australia-guide | bottle shop | C | 13 | 40500 | pending: GSC signed out 19 Dec; IndexNow 200 |
+| 2026-12-19 | bottle-shop-online-australia-guide | bottle shop | C | 13 | 40500 | requested 2026-12-25 in Chrome; IndexNow 200 |
 | 2026-12-19 | southern-comfort-and-mixers-guide | southern comfort and | C | 17 | 2900 | pending: GSC signed out 19 Dec; IndexNow 200 |
 | 2026-12-19 | fat-little-lamb-cider-guide | fat little lamb | C | 17 | 1300 | pending: GSC signed out 19 Dec; IndexNow 200 |
 | 2026-12-19 | vb-cans-victoria-bitter-guide | vb cans | C | 10 | 1000 | pending: GSC signed out 19 Dec; IndexNow 200 |

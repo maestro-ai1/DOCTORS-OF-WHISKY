@@ -47,6 +47,8 @@ Scheduled posts from docs/blog-schedule.md are added here. They share the daily 
 
 > 2026-12-13 (second session): Google showed "Quota Exceeded" on the first request (smokehead-shop-guide), so nothing more was requested. Order next time: the 5 new 13 Dec posts, then whispering-angel, absolut-vodka-1l, baileys-drink, corona-24-pack, then the priority tables.
 
+> 2026-12-25 (Claude in Chrome, account Propps Ptyltd, switched via the account menu): requested bottle-shop-online-australia, cruisers-vodka-cruiser, chivas-whisky-chivas, guinness-beer, liqueurs-triple-sec-cointreau; no quota error after 5. Next in order by volume: four-gin-four-pillars, southern-comfort-and-mixers, penfolds-grange-hermitage, whispering-angel-rose, sour-puss-cans, then the rest of the pending log rows.
+
 ## Where we are (30 Oct 2026)
 - Search performance, last 28 days: 2 clicks, 1,360 impressions, average position 41.8, 259 queries (top queries are champagne terms).
 - Page indexing: 10 indexed, 684 "Discovered - currently not indexed" (Google knows the URLs from the sitemaps but has not crawled them), 0 "Crawled - currently not indexed". There is no quality rejection; the gap is crawl demand, so internal links, backlinks and fresh content are what move it.
