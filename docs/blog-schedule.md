@@ -12,7 +12,7 @@ Every 2 days publish **5 new blog posts per run (owner, 11 Dec 2026)** on an unu
 7. **Checks.** Add `[slug, keyword]` to `scripts/seo-tools/blog-gap-posts.json`. `npx tsc --noEmit`, `npx next build`, `npx next start -p 3100`, then `blog-linkcheck.mjs`, `scripts/blog-audit.mjs`, `scripts/live-audit.mjs`, `scripts/seo-tools/dup-keywords.mjs`. Any failure that cannot be fixed: do not push.
 8. **Publish.** Commit only this run's files, push `main`, wait for the page to return 200 on the live site.
 9. **Index.** `node scripts/seo-tools/indexnow.mjs` (Bing and others). Add the URL to the "New blog posts" table in `docs/indexing-queue.md`.
-10. **Google.** In the built-in browser pane (owner signed in): new blog posts first, then the priority links, about 5 in total, one click per URL, stop at "Quota Exceeded", log results in the queue. If signed out, leave them pending and say so. Never sign in for the owner.
+10. **Google.** In Claude in Chrome (the extension, owner signed in; never the built-in web pane): new blog posts first, then the priority links, about 5 in total, one click per URL, stop at "Quota Exceeded", log results in the queue. If signed out, leave them pending and say so. Never sign in for the owner.
 11. **Record.** Add a line to the log below and the keyword to `docs/semrush-tracking-2026-12-07.csv`, then commit and push the docs. Report keyword, intent, KD, volume, URL and indexing result.
 
 ## Log
@@ -48,5 +48,10 @@ Every 2 days publish **5 new blog posts per run (owner, 11 Dec 2026)** on an unu
 | 2026-12-21 | penfolds-grange-hermitage-guide | grange hermitage penfolds | I T | 17 | 2400 | pending: GSC signed out 21 Dec; IndexNow 200 |
 | 2026-12-21 | matsos-brewery-broome-ginger-beer-guide | matsos brewery broome | N T | 23 | 1300 | pending: GSC signed out 21 Dec; IndexNow 200 |
 | 2026-12-21 | four-gin-four-pillars-guide | four gin | T | 26 | 3600 | pending: GSC signed out 21 Dec; IndexNow 200 |
+| 2026-12-25 | hot-toddy-whisky-guide | hot toddy | I T | 15 | 4400 | pending: GSC no property access in Chrome 25 Dec; IndexNow 200 |
+| 2026-12-25 | bloody-mary-absolut-tabasco-guide | bloody mary | I T | 28 | 8100 | pending: GSC no property access in Chrome 25 Dec; IndexNow 200 |
+| 2026-12-25 | cc-and-dry-canadian-club-guide | cc and dry | C I | 17 | 1300 | pending: GSC no property access in Chrome 25 Dec; IndexNow 200 |
+| 2026-12-25 | grog-liquor-australia-guide | grog liquor | I T | 13 | 2900 | pending: GSC no property access in Chrome 25 Dec; IndexNow 200 |
+| 2026-12-25 | soft-drink-mixers-guide | soft drink | I T | 21 | 2900 | pending: GSC no property access in Chrome 25 Dec; IndexNow 200 |
 
 Note 21 Dec: only 4 posts this run. "stone and wood brewery" was dropped (it duplicates the existing stone-and-wood-pale-ale-guide). Catalogue issue: Penfolds Grange 2018 and Dom Perignon Vintage Rose 2008 product photos show a Pepperjack bottle and a Moet Rose bottle, so their hero images use other bottles.

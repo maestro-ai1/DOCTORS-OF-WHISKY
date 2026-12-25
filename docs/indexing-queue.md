@@ -7,6 +7,11 @@ Scheduled posts from docs/blog-schedule.md are added here. They share the daily 
 
 | URL | Published | Primary keyword | Google status |
 |---|---|---|---|
+| /blog/hot-toddy-whisky-guide/ | 2026-12-25 | hot toddy (I T, 4400) | pending (GSC: Chrome account has no access to the property 25 Dec; IndexNow 200) |
+| /blog/bloody-mary-absolut-tabasco-guide/ | 2026-12-25 | bloody mary (I T, 8100) | pending (GSC: Chrome account has no access to the property 25 Dec; IndexNow 200) |
+| /blog/cc-and-dry-canadian-club-guide/ | 2026-12-25 | cc and dry (C I, 1300) | pending (GSC: Chrome account has no access to the property 25 Dec; IndexNow 200) |
+| /blog/grog-liquor-australia-guide/ | 2026-12-25 | grog liquor (I T, 2900) | pending (GSC: Chrome account has no access to the property 25 Dec; IndexNow 200) |
+| /blog/soft-drink-mixers-guide/ | 2026-12-25 | soft drink (I T, 2900) | pending (GSC: Chrome account has no access to the property 25 Dec; IndexNow 200) |
 | /blog/cuvee-dom-perignon-rose-guide/ | 2026-12-21 | cuvee dom perignon (T, 1900) | pending (GSC signed out 21 Dec) |
 | /blog/penfolds-grange-hermitage-guide/ | 2026-12-21 | grange hermitage penfolds (I T, 2400) | pending (GSC signed out 21 Dec) |
 | /blog/matsos-brewery-broome-ginger-beer-guide/ | 2026-12-21 | matsos brewery broome (N T, 1300) | pending (GSC signed out 21 Dec) |
@@ -47,7 +52,7 @@ Scheduled posts from docs/blog-schedule.md are added here. They share the daily 
 - Page indexing: 10 indexed, 684 "Discovered - currently not indexed" (Google knows the URLs from the sitemaps but has not crawled them), 0 "Crawled - currently not indexed". There is no quality rejection; the gap is crawl demand, so internal links, backlinks and fresh content are what move it.
 - Daily quota: "Request indexing" allowed 5 successful requests, then "Quota Exceeded" (resets next day). Do not click Request twice on the same URL (each click used quota). One URL takes about 40 seconds.
 
-## How to run a session (built-in browser pane, tab on search.google.com)
+## How to run a session (Claude in Chrome, owner rule 25 Dec 2026; never the built-in web pane)
 1. Top search icon -> paste the full URL -> Enter (URL Inspection).
 2. If "URL is on Google" the page is already indexed: skip unless its content changed.
 3. If "URL is not on Google": click REQUEST INDEXING once, wait for "Indexing requested", click Dismiss (wait 2 s), next URL.
