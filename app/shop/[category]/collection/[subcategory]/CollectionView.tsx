@@ -8,6 +8,7 @@ import { BLOG_POSTS } from '@/lib/data/blog';
 import { ProductCardServer as ProductCard } from '@/components/ProductCardServer';
 import { Pager } from '@/components/Pager';
 import { SHOP_PAGE_SIZE } from '@/lib/shop-pages';
+import { SHOP_RULES } from '@/lib/config';
 import { ArrowLeft, ChevronRight, HelpCircle, Sparkles } from 'lucide-react';
 import { subcategoryTags, breadcrumbLd, itemListLd, faqLd, webPageLd, ld, titleCase, h1With } from '@/lib/seo';
 import { TagCloud } from '@/components/TagCloud';
@@ -84,6 +85,11 @@ export function CollectionView({ catSlug, subSlug, page }: { catSlug: string; su
             <p className="text-xs sm:text-sm text-neutral-400 max-w-2xl font-light leading-relaxed">
               {sub.description}
             </p>
+            {page === 1 && (
+              <p className="text-xs sm:text-sm text-neutral-300 max-w-2xl font-light leading-relaxed">
+                Order {sub.name.toLowerCase()} online and have it delivered across Australia. Minimum order ${SHOP_RULES.minOrder}, delivery ${SHOP_RULES.shippingFee}, free from ${SHOP_RULES.freeShippingThreshold}. Metro Sydney and Melbourne take 1 to 2 business days.
+              </p>
+            )}
           </div>
         </div>
 

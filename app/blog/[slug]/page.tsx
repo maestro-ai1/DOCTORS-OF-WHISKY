@@ -5,14 +5,15 @@ import Image from 'next/image';
 import type { Metadata } from 'next';
 import { BLOG_POSTS, getBlogPostBySlug, getRelatedBlogPosts } from '@/lib/data/blog';
 import { getSubcategoryBySlug } from '@/lib/data/subcategories';
-import { getProductsBySubCategory } from '@/lib/data/products';
+import { getProductsBySubCategory, getProductBySlug } from '@/lib/data/products';
+import { BLOG_FEATURED_PRODUCTS } from '@/lib/data/blog-featured-products';
 import { ProductCardServer as ProductCard } from '@/components/ProductCardServer';
 import { JsonLd } from '@/components/JsonLd';
 import { TagCloud } from '@/components/TagCloud';
 import { RelatedSearches } from '@/components/RelatedSearches';
 import { inlineImageFor, topicFor } from '@/lib/data/blog-images';
 import { VISIBLE_TAGS, buildTagLinks, linkList, collectionTagTemplates } from '@/lib/tag-links';
-import { SITE } from '@/lib/config';
+import { SITE, SHOP_RULES } from '@/lib/config';
 import { buildMetadata, breadcrumbLd, faqLd, absoluteUrl, subcategoryTags, blogTags, CONTENT_UPDATED, h1With, titleStartsWith, descWith } from '@/lib/seo';
 import { ChevronRight, Calendar, Clock, ExternalLink, ArrowRight, HelpCircle } from 'lucide-react';
 
@@ -76,6 +77,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const related = getRelatedBlogPosts(post, 6);
   const sub = getSubcategoryBySlug(post.relatedSubcategory);
   const relatedProducts = sub ? getProductsBySubCategory(sub.slug).slice(0, 3) : [];
+  const featured = (BLOG_FEATURED_PRODUCTS[post.slug] ?? []).map((s) => getProductBySlug(s)).filter((p): p is NonNullable<typeof p> => !!p);
+  const stripProducts = featured.length > 0 ? featured : relatedProducts;
   const inline = inlineImageFor(post.slug);
   const collectionPath = sub ? `/shop/${sub.category}/collection/${sub.slug}/` : '/shop/';
   const directTags = post.tags && post.tags.length >= VISIBLE_TAGS ? linkList(post.tags, collectionPath, `/blog/${post.slug}/`, VISIBLE_TAGS) : [];
@@ -152,6 +155,26 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 <li key={i}>{k}</li>
               ))}
             </ul>
+          </aside>
+        )}
+
+        {stripProducts.length > 0 && sub && (
+          <aside aria-label={`Shop ${sub.name}`} className="rounded-2xl border border-amber-800/40 bg-neutral-900/60 p-5 space-y-3">
+            <div className="flex items-center justify-between gap-4">
+              <h2 className="text-sm font-serif font-bold text-amber-300 uppercase tracking-wider">Buy {sub.name} online</h2>
+              <Link href={collectionPath} className="text-xs font-semibold text-amber-400 hover:text-amber-300 flex items-center gap-1 shrink-0">
+                View collection <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+            <ul className="space-y-1.5 text-sm text-neutral-300">
+              {stripProducts.map((p) => (
+                <li key={p.id} className="flex items-baseline justify-between gap-3">
+                  <Link href={`/shop/${p.category}/${p.slug}/`} className="text-amber-400 hover:text-amber-300 underline underline-offset-2">{p.name}</Link>
+                  <span className="shrink-0 font-semibold text-neutral-100">${p.price.toLocaleString()} AUD</span>
+                </li>
+              ))}
+            </ul>
+            <p className="text-xs text-neutral-400">Minimum order ${SHOP_RULES.minOrder}. Delivery ${SHOP_RULES.shippingFee}, free from ${SHOP_RULES.freeShippingThreshold}.</p>
           </aside>
         )}
 
