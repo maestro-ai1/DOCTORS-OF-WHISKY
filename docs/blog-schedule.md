@@ -53,5 +53,10 @@ Every 2 days publish **5 new blog posts per run (owner, 11 Dec 2026)** on an unu
 | 2026-12-25 | cc-and-dry-canadian-club-guide | cc and dry | C I | 17 | 1300 | pending: GSC no property access in Chrome 25 Dec; IndexNow 200 |
 | 2026-12-25 | grog-liquor-australia-guide | grog liquor | I T | 13 | 2900 | pending: GSC no property access in Chrome 25 Dec; IndexNow 200 |
 | 2026-12-25 | soft-drink-mixers-guide | soft drink | I T | 21 | 2900 | pending: GSC no property access in Chrome 25 Dec; IndexNow 200 |
+| 2026-12-30 | cost-of-blue-label-johnnie-walker-guide | cost of blue label | C I | 17 | 1900 | pending: GSC no property access in Chrome 30 Dec; IndexNow 200 |
+| 2026-12-30 | hard-rated-10-pack-vodka-premix-guide | hard rated 10 pack | C | 12 | 3600 | pending: GSC no property access in Chrome 30 Dec; IndexNow 200 |
+| 2026-12-30 | budweiser-beer-guide | budweiser beer | I T | 20 | 880 | pending: GSC no property access in Chrome 30 Dec; IndexNow 200 |
+| 2026-12-30 | peach-schnapps-guide | peach schnapps | C I | 28 | 4400 | pending: GSC no property access in Chrome 30 Dec; IndexNow 200 |
+| 2026-12-30 | butterscotch-schnapps-guide | butterscotch schnapps | C I | 10 | 1900 | pending: GSC no property access in Chrome 30 Dec; IndexNow 200 |
 
 Note 21 Dec: only 4 posts this run. "stone and wood brewery" was dropped (it duplicates the existing stone-and-wood-pale-ale-guide). Catalogue issue: Penfolds Grange 2018 and Dom Perignon Vintage Rose 2008 product photos show a Pepperjack bottle and a Moet Rose bottle, so their hero images use other bottles.

@@ -7,6 +7,11 @@ Scheduled posts from docs/blog-schedule.md are added here. They share the daily 
 
 | URL | Published | Primary keyword | Google status |
 |---|---|---|---|
+| /blog/cost-of-blue-label-johnnie-walker-guide/ | 2026-12-30 | cost of blue label (C I, 1900) | pending (GSC: Chrome account has no access to the property 30 Dec; IndexNow 200) |
+| /blog/hard-rated-10-pack-vodka-premix-guide/ | 2026-12-30 | hard rated 10 pack (C, 3600) | pending (GSC: Chrome account has no access to the property 30 Dec; IndexNow 200) |
+| /blog/budweiser-beer-guide/ | 2026-12-30 | budweiser beer (I T, 880) | pending (GSC: Chrome account has no access to the property 30 Dec; IndexNow 200) |
+| /blog/peach-schnapps-guide/ | 2026-12-30 | peach schnapps (C I, 4400) | pending (GSC: Chrome account has no access to the property 30 Dec; IndexNow 200) |
+| /blog/butterscotch-schnapps-guide/ | 2026-12-30 | butterscotch schnapps (C I, 1900) | pending (GSC: Chrome account has no access to the property 30 Dec; IndexNow 200) |
 | /blog/hot-toddy-whisky-guide/ | 2026-12-25 | hot toddy (I T, 4400) | pending (GSC: Chrome account has no access to the property 25 Dec; IndexNow 200) |
 | /blog/bloody-mary-absolut-tabasco-guide/ | 2026-12-25 | bloody mary (I T, 8100) | pending (GSC: Chrome account has no access to the property 25 Dec; IndexNow 200) |
 | /blog/cc-and-dry-canadian-club-guide/ | 2026-12-25 | cc and dry (C I, 1300) | pending (GSC: Chrome account has no access to the property 25 Dec; IndexNow 200) |
