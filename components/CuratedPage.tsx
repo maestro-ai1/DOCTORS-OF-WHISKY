@@ -8,6 +8,7 @@ import { breadcrumbLd, faqLd, itemListLd, webPageLd, ld } from '@/lib/seo';
 import { AuthorityLinks } from '@/components/AuthorityLinks';
 import { authorityFor } from '@/lib/data/authority-links';
 import type { CuratedConfig } from '@/lib/data/curated';
+import { SHOP_RULES } from '@/lib/config';
 
 /** Server-rendered curated landing page (tequila hub, Smirnoff, Absolut, gin gifts). */
 export function CuratedPage({ cfg }: { cfg: CuratedConfig }) {
@@ -36,6 +37,7 @@ export function CuratedPage({ cfg }: { cfg: CuratedConfig }) {
           </nav>
           <h1 className="text-3xl sm:text-5xl font-serif font-bold text-neutral-100 tracking-tight">{cfg.h1}</h1>
           <p className="text-sm sm:text-base text-neutral-300 max-w-3xl font-light leading-relaxed">{cfg.intro}</p>
+          <p className="text-xs sm:text-sm text-neutral-300 max-w-3xl font-light leading-relaxed">Order online with delivery across Australia. Minimum order ${SHOP_RULES.minOrder}, delivery ${SHOP_RULES.shippingFee}, free from ${SHOP_RULES.freeShippingThreshold}. Metro Sydney and Melbourne take 1 to 2 business days.</p>
           <div className="flex flex-wrap gap-3 pt-1">
             {first && <a href={`#${first}`} className="px-6 py-3 rounded-lg bg-amber-600 hover:bg-amber-500 text-neutral-950 font-bold text-sm transition-colors">View the range</a>}
             <Link href={cfg.ctaHref} className="px-6 py-3 rounded-lg border border-amber-700/60 text-amber-300 hover:bg-neutral-900 font-semibold text-sm transition-colors">{cfg.ctaLabel}</Link>

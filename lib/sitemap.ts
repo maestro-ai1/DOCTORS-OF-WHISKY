@@ -100,10 +100,22 @@ export const productEntries = (): SitemapEntry[] =>
     images: p.images.filter((i) => !i.endsWith('.svg')).slice(0, 3).map((i) => ({ url: i.startsWith('http') ? i : BASE_URL + i, title: p.name })),
   }));
 
+/** Real last-modified date: the post's updated date, else its publish date (parsed from ISO or "December 11, 2026"), never older than the retarget date for retargeted posts. */
+function blogLastmod(b: { slug: string; date: string; updated?: string }): string {
+  const parse = (s?: string) => {
+    if (!s) return undefined;
+    if (/^\d{4}-\d{2}-\d{2}/.test(s)) return s.slice(0, 10);
+    const ms = Date.parse(s + ' 12:00 UTC');
+    return Number.isNaN(ms) ? undefined : new Date(ms).toISOString().slice(0, 10);
+  };
+  const own = parse(b.updated) ?? parse(b.date) ?? CONTENT_UPDATED;
+  return BLOG_RETARGETED.has(b.slug) && own < SITE_UPDATED ? SITE_UPDATED : own;
+}
+
 export const blogEntries = (): SitemapEntry[] =>
   BLOG_POSTS.map((b) => ({
     path: `/blog/${b.slug}/`,
-    lastmod: BLOG_RETARGETED.has(b.slug) ? SITE_UPDATED : /^\d{4}-\d{2}-\d{2}/.test(b.date) ? b.date.slice(0, 10) : CONTENT_UPDATED,
+    lastmod: blogLastmod(b),
     changefreq: 'monthly',
     priority: 0.65,
   }));
