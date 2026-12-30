@@ -3848,5 +3848,30 @@ export const BLOG_SEO: Record<string, { primaryKeyword: string; secondaryKeyword
   "primaryKeyword": "soft drink",
   "secondaryKeywords": [],
   "tags": []
+ },
+ "cost-of-blue-label-johnnie-walker-guide": {
+  "primaryKeyword": "cost of blue label",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "hard-rated-10-pack-vodka-premix-guide": {
+  "primaryKeyword": "hard rated 10 pack",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "budweiser-beer-guide": {
+  "primaryKeyword": "budweiser beer",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "peach-schnapps-guide": {
+  "primaryKeyword": "peach schnapps",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "butterscotch-schnapps-guide": {
+  "primaryKeyword": "butterscotch schnapps",
+  "secondaryKeywords": [],
+  "tags": []
  }
 };
