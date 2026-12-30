@@ -16,7 +16,7 @@ engine2.js, blogs.js, blogs2.js and blogmerge.js are retired: never regenerate t
 - KD limit is **28 and below** (owner). Align scripts (`build-brand-pages.cjs`, `new-product-keywords.cjs`, `add-blog-keywords.cjs`, `keyword-summary.mjs`, remap scripts still use 29) and remap primaries above 28: kraken rum (32), ouzo collection (30), johnnie walker, chandon australia, victoria bitter (29).
 - Prices must be a little under Australian market (Dan Murphy's/BWS); floor = supplier cost +2%. Compare The Drink Society cost for products where Bottle Stop is dearer. ~88 SMR- products still unpriced against market.
 - Semrush refresh still pending: blue curacao, roku gin, drambuie, woodford reserve, glenlivet, moet et chandon imperial; Kahlua/Heineken KD conflict.
-- GSC indexing is done by the owner each morning (quota ~5); next batch in `docs/indexing-queue.md`. "Index now" = IndexNow (`node scripts/seo-tools/indexnow.mjs` after deploy) + sitemap.
+- GSC indexing is done by the owner each morning (quota ~5); next batch in `docs/indexing-queue.md`. "Index now" = IndexNow (`node scripts/seo-tools/indexnow.mjs` after deploy: sends only URLs changed in the last 3 days, one request each, Bing dislikes batch mode; pass URLs or `--days=N` to override) + sitemap.
 
 ## Scheduled blog posting (owner order, 2026-12-09)
 Every 2 days: 5 new posts (owner 2026-12-11) on an unused T/C keyword (KD 28 or lower, unique site-wide), blog and image rules, IndexNow after deploy, and the post goes into the Google indexing session ahead of the other priority links. Full steps and log: `docs/blog-schedule.md`.
