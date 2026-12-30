@@ -1,8 +1,8 @@
 import { notFound } from 'next/navigation';
-import { buildMetadata } from '@/lib/seo';
+import { buildMetadata, breadcrumbLd, itemListLd, webPageLd, ld } from '@/lib/seo';
 import { PAGE_SEO } from '@/lib/data/page-seo';
 import { PRODUCTS } from '@/lib/data/products';
-import { SHOP_PAGE_COUNT, shopPagePath } from '@/lib/shop-pages';
+import { SHOP_PAGE_COUNT, shopPagePath, shopPageProducts } from '@/lib/shop-pages';
 import { ShopView } from '../../ShopView';
 
 export const dynamicParams = false;
@@ -25,5 +25,19 @@ export default async function ShopPageN({ params }: { params: Promise<{ n: strin
   const { n } = await params;
   const page = Number(n);
   if (!Number.isInteger(page) || page < 2 || page > SHOP_PAGE_COUNT) notFound();
-  return <ShopView page={page} />;
+  const path = shopPagePath(page);
+  const name = `Buy whisky, spirits, wine and beer online in Australia: page ${page}`;
+  const schema = [
+    webPageLd({ type: 'CollectionPage', name, description: `Page ${page} of ${SHOP_PAGE_COUNT} of the Doctors of Whisky shop.`, path }),
+    itemListLd(name, shopPageProducts(page), path),
+    breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Shop', path: '/shop/' }, { name: `Page ${page}`, path }]),
+  ];
+  return (
+    <>
+      {schema.map((s, i) => (
+        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: ld(s) }} />
+      ))}
+      <ShopView page={page} />
+    </>
+  );
 }
