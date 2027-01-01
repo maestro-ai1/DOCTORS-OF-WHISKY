@@ -6850,7 +6850,7 @@ export const PRODUCTS: Product[] = [
     "style": "Single Malt / Blended Scotch",
     "country": "Scotland",
     "region": "Scotland",
-    "price": 1525,
+    "price": 249,
     "abv": "40.0% - 46.0%",
     "size": "700ml",
     "images": [

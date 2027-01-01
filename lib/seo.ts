@@ -250,8 +250,8 @@ export function productLd(product: Product) {
       hasMerchantReturnPolicy: {
         '@type': 'MerchantReturnPolicy',
         applicableCountry: 'AU',
-        returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
-        merchantReturnDays: 7,
+        // matches /refund-policy/: no change-of-mind returns on alcohol; faults and shipping discrepancies are reported within 7 days and handled under Australian Consumer Law
+        returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
         merchantReturnLink: absoluteUrl('/refund-policy/'),
       },
     },

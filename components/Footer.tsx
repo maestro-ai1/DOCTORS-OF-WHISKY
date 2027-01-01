@@ -2,6 +2,7 @@ import React from 'react';
 import Link from '@/components/PlainLink';
 import { SITE, CONTACT } from '@/lib/config';
 import { Wine, ShieldCheck } from 'lucide-react';
+import { BRAND_HUBS } from '@/lib/data/brand-hubs';
 
 /** Shop and topic pages (new landing pages live here, not under policies). */
 const QUICK_LINKS = [
@@ -98,6 +99,17 @@ export function Footer() {
             </p>
           </div>
         </div>
+
+        <nav aria-label="Shop by brand" className="border-t border-neutral-900 pt-3 pb-3 space-y-1">
+          <h2 className="text-xs uppercase font-bold tracking-widest text-amber-400 pb-1">Shop by brand</h2>
+          <ul className="flex flex-wrap gap-x-4 text-xs">
+            {BRAND_HUBS.map((h) => (
+              <li key={h.path}>
+                <Link href={h.path} className="inline-block text-neutral-400 hover:text-amber-300 transition-colors py-1.5">{h.breadcrumb[h.breadcrumb.length - 1].name}</Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
 
         <div className="border-t border-neutral-900 pt-3 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-neutral-400">
           <p>© {new Date().getFullYear()} {SITE.name} Pty Ltd. All rights reserved. Sydney, NSW, Australia.</p>
