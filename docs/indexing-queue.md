@@ -237,3 +237,7 @@ https://doctorsofwhisky.com.au/blog/best-brandy-guide/
 https://doctorsofwhisky.com.au/blog/white-wine-australia-guide/
 https://doctorsofwhisky.com.au/blog/premium-red-wine-guide/
 https://doctorsofwhisky.com.au/blog/bourbon-whiskey-australia-guide/
+
+## Money pages discovered but not indexed (GSC, 28 Dec 2026): request these first
+Collections: /shop/spirit/collection/grey-goose/, /mezcal/, /ouzo/, /polish-vodka/, /white-rum/, /jose-cuervo/, /absinthe/; /shop/whisky/collection/japanese-whisky/; /shop/beer-premix-wine/collection/australian-beer/, /low-carb-beer/, /non-alcoholic-beer/, /sauvignon-blanc/, /white-wine/, /grenache/.
+Brand hubs: /brands/roku/, /casamigos/, /jagermeister/, /malibu/, /kraken/, /glenlivet/, /canadian-club/, /beefeater/, /fortaleza/, /chartreuse/.
