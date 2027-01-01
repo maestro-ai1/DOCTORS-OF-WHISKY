@@ -246,3 +246,5 @@ https://doctorsofwhisky.com.au/blog/bourbon-whiskey-australia-guide/
 ## Money pages discovered but not indexed (GSC, 28 Dec 2026): request these first
 Collections: /shop/spirit/collection/grey-goose/, /mezcal/, /ouzo/, /polish-vodka/, /white-rum/, /jose-cuervo/, /absinthe/; /shop/whisky/collection/japanese-whisky/; /shop/beer-premix-wine/collection/australian-beer/, /low-carb-beer/, /non-alcoholic-beer/, /sauvignon-blanc/, /white-wine/, /grenache/.
 Brand hubs: /brands/roku/, /casamigos/, /jagermeister/, /malibu/, /kraken/, /glenlivet/, /canadian-club/, /beefeater/, /fortaleza/, /chartreuse/.
+
+> 2027-01-01 (Claude in Chrome, account Propps Ptyltd): 10 requests accepted, no quota error. Collections: japanese-whisky, mezcal, grey-goose, australian-beer, white-wine. Brand hubs: roku, casamigos, jagermeister, malibu, kraken. Next in this list: collections polish-vodka, ouzo, white-rum, jose-cuervo, absinthe, low-carb-beer, non-alcoholic-beer, sauvignon-blanc, grenache; brand hubs glenlivet, canadian-club, beefeater, fortaleza, chartreuse. Quota is at least 10 a day when requests are spaced out.
