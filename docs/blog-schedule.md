@@ -58,5 +58,12 @@ Every 2 days publish **5 new blog posts per run (owner, 11 Dec 2026)** on an unu
 | 2026-12-30 | budweiser-beer-guide | budweiser beer | I T | 20 | 880 | pending: GSC no property access in Chrome 30 Dec; IndexNow 200 |
 | 2026-12-30 | peach-schnapps-guide | peach schnapps | C I | 28 | 4400 | pending: GSC no property access in Chrome 30 Dec; IndexNow 200 |
 | 2026-12-30 | butterscotch-schnapps-guide | butterscotch schnapps | C I | 10 | 1900 | pending: GSC no property access in Chrome 30 Dec; IndexNow 200 |
+| 2027-01-01 | lagavulin-16-islay-guide | lagavulin 16 islay | T | 19 | 2400 | pending: GSC no property access in Chrome 1 Jan; IndexNow 200 |
+| 2027-01-01 | champagne-delivery-australia-guide | champagne delivery | C | 20 | 1300 | pending: GSC no property access in Chrome 1 Jan; IndexNow 200 |
+| 2027-01-01 | lambrusco-wine-guide | lambrusco wine | I C | 19 | 1000 | pending: GSC no property access in Chrome 1 Jan; IndexNow 200 |
+| 2027-01-01 | glenfiddich-price-guide | glenfiddich price | T | 10 | 390 | pending: GSC no property access in Chrome 1 Jan; IndexNow 200 |
+| 2027-01-01 | somersby-pear-cider-guide | somersby pear cider | C | 10 | 1300 | pending: GSC no property access in Chrome 1 Jan; IndexNow 200 |
 
 Note 21 Dec: only 4 posts this run. "stone and wood brewery" was dropped (it duplicates the existing stone-and-wood-pale-ale-guide). Catalogue issue: Penfolds Grange 2018 and Dom Perignon Vintage Rose 2008 product photos show a Pepperjack bottle and a Moet Rose bottle, so their hero images use other bottles.
+
+Note 1 Jan: Lagavulin 16, Glenfiddich 12 and Somersby pear are not in the catalogue, so those posts say so openly and point to the bottles we do list (Lagavulin 8/12, Glenfiddich range, Somersby apple). Suspect catalogue prices (DonCamillo Lambrusco 605, Somersby case 20.99, several Glenfiddich) are not quoted in copy.

@@ -7,6 +7,11 @@ Scheduled posts from docs/blog-schedule.md are added here. They share the daily 
 
 | URL | Published | Primary keyword | Google status |
 |---|---|---|---|
+| /blog/lagavulin-16-islay-guide/ | 2027-01-01 | lagavulin 16 islay (T, 2400) | pending (GSC: Chrome account has no access to the property 1 Jan; IndexNow 200) |
+| /blog/champagne-delivery-australia-guide/ | 2027-01-01 | champagne delivery (C, 1300) | pending (GSC: Chrome account has no access to the property 1 Jan; IndexNow 200) |
+| /blog/lambrusco-wine-guide/ | 2027-01-01 | lambrusco wine (I C, 1000) | pending (GSC: Chrome account has no access to the property 1 Jan; IndexNow 200) |
+| /blog/glenfiddich-price-guide/ | 2027-01-01 | glenfiddich price (T, 390) | pending (GSC: Chrome account has no access to the property 1 Jan; IndexNow 200) |
+| /blog/somersby-pear-cider-guide/ | 2027-01-01 | somersby pear cider (C, 1300) | pending (GSC: Chrome account has no access to the property 1 Jan; IndexNow 200) |
 | /blog/cost-of-blue-label-johnnie-walker-guide/ | 2026-12-30 | cost of blue label (C I, 1900) | pending (GSC: Chrome account has no access to the property 30 Dec; IndexNow 200) |
 | /blog/hard-rated-10-pack-vodka-premix-guide/ | 2026-12-30 | hard rated 10 pack (C, 3600) | pending (GSC: Chrome account has no access to the property 30 Dec; IndexNow 200) |
 | /blog/budweiser-beer-guide/ | 2026-12-30 | budweiser beer (I T, 880) | pending (GSC: Chrome account has no access to the property 30 Dec; IndexNow 200) |
