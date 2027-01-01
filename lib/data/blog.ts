@@ -23,6 +23,7 @@ import { NEW_GUIDES_18 } from '@/lib/data/blog-new-18';
 import { NEW_GUIDES_19 } from '@/lib/data/blog-new-19';
 import { NEW_GUIDES_20 } from '@/lib/data/blog-new-20';
 import { NEW_GUIDES_21 } from '@/lib/data/blog-new-21';
+import { NEW_GUIDES_24 } from '@/lib/data/blog-new-24';
 import { NEW_GUIDES_23 } from '@/lib/data/blog-new-23';
 import { NEW_GUIDES_22 } from '@/lib/data/blog-new-22';
 
@@ -1551,7 +1552,7 @@ function withExtras(post: BlogPost): BlogPost {
   return merged;
 }
 
-export const BLOG_POSTS: BlogPost[] = [...NEW_GUIDES_23, ...NEW_GUIDES_22, ...NEW_GUIDES_21, ...NEW_GUIDES_20, ...NEW_GUIDES_19, ...NEW_GUIDES_18, ...NEW_GUIDES_17, ...NEW_GUIDES_16, ...NEW_GUIDES_15, ...NEW_GUIDES_14, ...NEW_GUIDES_13, ...NEW_GUIDES_12, ...NEW_GUIDES_11, ...NEW_GUIDES_10, ...NEW_GUIDES_9, ...NEW_GUIDES_8, ...NEW_GUIDES_7, ...NEW_GUIDES_6, ...NEW_GUIDES_5, ...NEW_GUIDES_4, ...BASE_POSTS, ...NEW_GUIDES_1, ...NEW_GUIDES_2, ...NEW_GUIDES_3].map(withExtras);
+export const BLOG_POSTS: BlogPost[] = [...NEW_GUIDES_24, ...NEW_GUIDES_23, ...NEW_GUIDES_22, ...NEW_GUIDES_21, ...NEW_GUIDES_20, ...NEW_GUIDES_19, ...NEW_GUIDES_18, ...NEW_GUIDES_17, ...NEW_GUIDES_16, ...NEW_GUIDES_15, ...NEW_GUIDES_14, ...NEW_GUIDES_13, ...NEW_GUIDES_12, ...NEW_GUIDES_11, ...NEW_GUIDES_10, ...NEW_GUIDES_9, ...NEW_GUIDES_8, ...NEW_GUIDES_7, ...NEW_GUIDES_6, ...NEW_GUIDES_5, ...NEW_GUIDES_4, ...BASE_POSTS, ...NEW_GUIDES_1, ...NEW_GUIDES_2, ...NEW_GUIDES_3].map(withExtras);
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {
   return BLOG_POSTS.find((p) => p.slug === slug);

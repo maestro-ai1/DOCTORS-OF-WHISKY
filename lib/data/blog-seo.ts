@@ -3873,5 +3873,30 @@ export const BLOG_SEO: Record<string, { primaryKeyword: string; secondaryKeyword
   "primaryKeyword": "butterscotch schnapps",
   "secondaryKeywords": [],
   "tags": []
+ },
+ "lagavulin-16-islay-guide": {
+  "primaryKeyword": "lagavulin 16 islay",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "champagne-delivery-australia-guide": {
+  "primaryKeyword": "champagne delivery",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "lambrusco-wine-guide": {
+  "primaryKeyword": "lambrusco wine",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "glenfiddich-price-guide": {
+  "primaryKeyword": "glenfiddich price",
+  "secondaryKeywords": [],
+  "tags": []
+ },
+ "somersby-pear-cider-guide": {
+  "primaryKeyword": "somersby pear cider",
+  "secondaryKeywords": [],
+  "tags": []
  }
 };
